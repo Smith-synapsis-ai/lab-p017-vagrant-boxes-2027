@@ -190,6 +190,15 @@ def test_a_file_that_already_has_the_trap(case):
     assert ("without an error" if "file" in case else "Vagrant then stops") in " ".join(results[1]["why"])
 
 
+def test_a_file_where_only_the_top_was_changed():
+    """The box_url at the top is not taken for the box_url of the machine below."""
+    results, _ = check(wrap('config.vm.box = "ubuntu/trusty64"', 'config.vm.box_url = "https://example.org/trusty.box"', 'config.vm.define "db" do |db|', '  db.vm.box = "almalinux/9"', "end",
+                            'config.vm.define "web" do |web|', '  web.vm.box = "centos/7"', "end"))
+    assert [r["state"] for r in results] == ["ok", "replace", "replace"]
+    assert results[1]["lines"][1:] == ['db.vm.box_server_url = "https://vagrant.almalinux.org"', "db.vm.box_url = nil"] and "line 3" in results[1]["why"][0]
+    assert results[2]["lines"][1].startswith("web.vm.box_url = ") and len(results[2]["lines"]) == 2      # it gets its own box_url
+
+
 def test_a_pinned_version_of_another_box_stays_where_it_is():
     before = wrap('config.vm.box = "almalinux/9"', 'config.vm.box_version = "9.4.20240805"', 'config.vm.define "db" do |db|', '  db.vm.box = "centos/7"', "end")
     top, machine = check(before)[0]

@@ -428,7 +428,7 @@ def errors_page(d) -> str:
 <p>With <code>db.vm.box_url = nil</code> in the block of the machine, Vagrant asked AlmaLinux's server and the right download started, in the same run:</p>
 {pre(chr(10).join(d["case"]["machines-file-at-top-fixed"]["config"]))}{pre(shown(d, "machines-file-at-top-fixed"), "msg")}
 <p>If the address at the top is a catalog file (<code>.json</code>), Vagrant stops instead, with “{NAME_ERROR}”. The same line with <code>nil</code> fixed that too.</p>
-<p>A <code>box_version</code> at the top is also used by each machine. If the box at the top needs it, write <code>db.vm.box_version = nil</code> in the block of a machine with a direct <code>.box</code> file. Without that line Vagrant stopped, and with it the download started: cases <code>machines-version-at-top</code> and <code>machines-version-at-top-fixed</code> in {link(REPO + "/blob/main/data/results.json", "the output")}.</p>
+<p>A <code>box_version</code> at the top is also used by each machine that has none of its own. If the box at the top needs it, write <code>db.vm.box_version = nil</code> in the block of a machine with a direct <code>.box</code> file. Without that line Vagrant stopped, and with it the download started: cases <code>machines-version-at-top</code> and <code>machines-version-at-top-fixed</code> in {link(REPO + "/blob/main/data/results.json", "the output")}.</p>
 <h3>A pinned version that still works</h3>
 <p>AlmaLinux's server has old versions too. This was accepted, and the download started:</p>
 {pre(chr(10).join(pin["config"]))}

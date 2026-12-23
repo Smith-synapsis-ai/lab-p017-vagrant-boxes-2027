@@ -250,6 +250,8 @@ def test_old_systems_are_marked_beside_the_line(site):
     assert len(marked) == 31 and {"ubuntu/trusty64", "centos/7", "debian/bullseye64", "centos/stream8", "gusztavvargadr/windows-10"} <= set(marked)
     assert not {"ubuntu/jammy64", "debian/bookworm64", "centos/stream9", "rockylinux/8", "almalinux/8"} & set(marked)
     assert "31 of the 50 boxes with a line are marked" in shown(pages[""]) and shown(pages[""]).index("Use them only for machines") < shown(pages[""]).index("trusty-server-cloudimg")
+    table = pages[""].split('id="boxes"')[1].split("</table>")[0]
+    assert table.count("Old: no standard updates") == sum(bool(b.ended(r, D["about"])) for r in D["rows"]) == 33
     for r in D["rows"]:
         section = pages[b.PAGE_OF[r["family"]]].split(f'<h2 id="{b.anchor(r["box"])}">')[1].split("<h2")[0]
         assert ("Old: no standard updates" in section) == bool(b.ended(r, D["about"])), r["box"]

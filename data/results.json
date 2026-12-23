@@ -1,14 +1,14 @@
 {
- "run": "https://github.com/Smith-synapsis-ai/lab-p017-vagrant-boxes-2027/actions/runs/51326001977",
+ "run": "https://github.com/Smith-synapsis-ai/lab-p017-vagrant-boxes-2027/actions/runs/51359541259",
  "vagrant": "Vagrant 2.4.9",
- "finished": "2026-12-23T11:57:40Z",
- "cases": 94,
+ "finished": "2026-12-23T14:47:03Z",
+ "cases": 103,
  "wrong": [],
  "results": [
   {
    "id": "standin-404",
    "group": "standin",
-   "at": "2026-12-23T11:56:11Z",
+   "at": "2026-12-23T14:45:07Z",
    "end": "failed",
    "status": 1,
    "output": "The box 'ubuntu/jammy64' could not be found or could not be accessed in the remote catalog.\nIf this is a private box on the HashiCorp Vagrant Public Registry, please verify\nyou're logged in via `vagrant cloud auth login`. Also, please double-check the name.\nThe expanded URL and error message are shown below:\n\nURL: [\"http://127.0.0.1:8404/ubuntu/jammy64\"]\nError: The requested URL returned error: 404",
@@ -43,7 +43,7 @@
   {
    "id": "standin-410",
    "group": "standin",
-   "at": "2026-12-23T11:56:12Z",
+   "at": "2026-12-23T14:45:08Z",
    "end": "failed",
    "status": 1,
    "output": "The box 'ubuntu/jammy64' could not be found or could not be accessed in the remote catalog.\nIf this is a private box on the HashiCorp Vagrant Public Registry, please verify\nyou're logged in via `vagrant cloud auth login`. Also, please double-check the name.\nThe expanded URL and error message are shown below:\n\nURL: [\"http://127.0.0.1:8410/ubuntu/jammy64\"]\nError: The requested URL returned error: 410",
@@ -78,7 +78,7 @@
   {
    "id": "standin-nothing-listens",
    "group": "standin",
-   "at": "2026-12-23T11:56:14Z",
+   "at": "2026-12-23T14:45:10Z",
    "end": "failed",
    "status": 1,
    "output": "The box 'ubuntu/jammy64' could not be found or could not be accessed in the remote catalog.\nIf this is a private box on the HashiCorp Vagrant Public Registry, please verify\nyou're logged in via `vagrant cloud auth login`. Also, please double-check the name.\nThe expanded URL and error message are shown below:\n\nURL: [\"http://127.0.0.1:8499/ubuntu/jammy64\"]\nError: Failed to connect to 127.0.0.1 port 8499 after 0 ms: Could not connect to server",
@@ -100,7 +100,7 @@
   {
    "id": "standin-no-such-name",
    "group": "standin",
-   "at": "2026-12-23T11:56:15Z",
+   "at": "2026-12-23T14:45:12Z",
    "end": "failed",
    "status": 1,
    "output": "The box 'ubuntu/jammy64' could not be found or could not be accessed in the remote catalog.\nIf this is a private box on the HashiCorp Vagrant Public Registry, please verify\nyou're logged in via `vagrant cloud auth login`. Also, please double-check the name.\nThe expanded URL and error message are shown below:\n\nURL: [\"http://registry.invalid/ubuntu/jammy64\"]\nError: Could not resolve host: registry.invalid",
@@ -122,7 +122,7 @@
   {
    "id": "standin-web-page",
    "group": "standin",
-   "at": "2026-12-23T11:56:17Z",
+   "at": "2026-12-23T14:45:13Z",
    "end": "failed",
    "status": 1,
    "output": "==> box: Box file was not detected as metadata. Adding it directly...\nA name is required when adding a box file directly. Please pass\nthe `--name` parameter to `vagrant box add`. See\n`vagrant box add -h` for more help.",
@@ -157,7 +157,7 @@
   {
    "id": "standin-works",
    "group": "standin",
-   "at": "2026-12-23T11:56:18Z",
+   "at": "2026-12-23T14:45:15Z",
    "end": "added",
    "status": 0,
    "output": "==> box: Loading metadata for box 'ubuntu/jammy64'\n    box: URL: http://127.0.0.1:8201/api/v2/vagrant/ubuntu/jammy64\n==> box: Adding box 'ubuntu/jammy64' (v1.0.0) for provider: virtualbox\n    box: Downloading: http://127.0.0.1:8201/tiny.box\n\n    box: Calculating and comparing box checksum...\n==> box: Successfully added box 'ubuntu/jammy64' (v1.0.0) for 'virtualbox'!",
@@ -204,7 +204,7 @@
   {
    "id": "up-404",
    "group": "standin",
-   "at": "2026-12-23T11:56:20Z",
+   "at": "2026-12-23T14:45:16Z",
    "end": "failed",
    "status": 1,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'ubuntu/jammy64' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\nThe box 'ubuntu/jammy64' could not be found or could not be accessed in the remote catalog.\nIf this is a private box on the HashiCorp Vagrant Public Registry, please verify\nyou're logged in via `vagrant cloud auth login`. Also, please double-check the name.\nThe expanded URL and error message are shown below:\n\nURL: [\"http://127.0.0.1:8404/ubuntu/jammy64\"]\nError: The requested URL returned error: 404",
@@ -234,7 +234,7 @@
   {
    "id": "up-web-page",
    "group": "standin",
-   "at": "2026-12-23T11:56:22Z",
+   "at": "2026-12-23T14:45:18Z",
    "end": "failed",
    "status": 1,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'ubuntu/jammy64' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'ubuntu/jammy64' (v0) for provider: virtualbox (amd64)\n    default: Downloading: http://127.0.0.1:8200/ubuntu/jammy64\n\nThe box failed to unpackage properly. Please verify that the box\nfile you're trying to add is not corrupted and that enough disk space\nis available and then try again.\nThe output from attempting to unpackage (if any):\n\nbsdtar: Error opening archive: Unrecognized archive format",
@@ -270,7 +270,7 @@
   {
    "id": "up-works",
    "group": "standin",
-   "at": "2026-12-23T11:56:23Z",
+   "at": "2026-12-23T14:45:20Z",
    "end": "added",
    "status": 0,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'ubuntu/jammy64' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'ubuntu/jammy64'\n    default: URL: http://127.0.0.1:8201/api/v2/vagrant/ubuntu/jammy64\n==> default: Adding box 'ubuntu/jammy64' (v1.0.0) for provider: virtualbox\n    default: Downloading: http://127.0.0.1:8201/tiny.box\n\n    default: Calculating and comparing box checksum...\n==> default: Successfully added box 'ubuntu/jammy64' (v1.0.0) for 'virtualbox'!",
@@ -312,7 +312,7 @@
   {
    "id": "up-registry-blocked",
    "group": "standin",
-   "at": "2026-12-23T11:56:25Z",
+   "at": "2026-12-23T14:45:21Z",
    "end": "failed",
    "status": 1,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'ubuntu/jammy64' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\nThe box 'ubuntu/jammy64' could not be found or could not be accessed in the remote catalog.\nIf this is a private box on the HashiCorp Vagrant Public Registry, please verify\nyou're logged in via `vagrant cloud auth login`. Also, please double-check the name.\nThe expanded URL and error message are shown below:\n\nURL: [\"https://vagrantcloud.com/ubuntu/jammy64\"]\nError: Failed to connect to vagrantcloud.com port 443 after 0 ms: Could not connect to server",
@@ -326,7 +326,7 @@
   {
    "id": "trap-version-with-direct-file",
    "group": "trap",
-   "at": "2026-12-23T11:56:26Z",
+   "at": "2026-12-23T14:45:23Z",
    "end": "failed",
    "status": 1,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'ubuntu/trusty64' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: 20191107.0.0\n==> default: Box file was not detected as metadata. Adding it directly...\nYou specified a box version constraint with a direct box file\npath. Box version constraints only work with boxes from Vagrant\nCloud or a custom box host. Please remove the version constraint\nand try again.",
@@ -340,7 +340,7 @@
   {
    "id": "full-direct-file",
    "group": "full",
-   "at": "2026-12-23T11:56:28Z",
+   "at": "2026-12-23T14:45:24Z",
    "end": "added",
    "status": 0,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'ubuntu/trusty64' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'ubuntu/trusty64' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box\n\n==> default: Successfully added box 'ubuntu/trusty64' (v0) for 'virtualbox (amd64)'!",
@@ -349,12 +349,13 @@
     "config.vm.box_url = \"https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box\""
    ],
    "box_list": "ubuntu/trusty64 (virtualbox, 0, (amd64))",
+   "system_in_box": "ubuntu-cloudimg-trusty-vagrant-amd64",
    "wrong": []
   },
   {
    "id": "trap-old-name-with-catalog",
    "group": "trap",
-   "at": "2026-12-23T11:56:33Z",
+   "at": "2026-12-23T14:45:29Z",
    "end": "failed",
    "status": 1,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'bento/debian-12' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json\nThe box you're adding has a name different from the name you\nrequested. For boxes with metadata, you cannot override the name.\nIf you're adding a box using `vagrant box add`, don't specify\nthe `--name` parameter. If the box is being added via a Vagrantfile,\nchange the `config.vm.box` value to match the name below.\n\nRequested name: bento/debian-12\nActual name: cloud-image/debian-12",
@@ -367,7 +368,7 @@
   {
    "id": "full-catalog",
    "group": "full",
-   "at": "2026-12-23T11:56:34Z",
+   "at": "2026-12-23T14:45:30Z",
    "end": "added",
    "status": 0,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/debian-12' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json\n==> default: Adding box 'cloud-image/debian-12' (v20261217.2695.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com\n\n    default: Calculating and comparing box checksum...\n==> default: Successfully added box 'cloud-image/debian-12' (v20261217.2695.0) for 'virtualbox (amd64)'!",
@@ -376,12 +377,13 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json\""
    ],
    "box_list": "cloud-image/debian-12 (virtualbox, 20261217.2695.0, (amd64))",
+   "system_in_box": "debian-12-amd64",
    "wrong": []
   },
   {
    "id": "trap-environment-wins",
    "group": "trap",
-   "at": "2026-12-23T11:56:47Z",
+   "at": "2026-12-23T14:45:47Z",
    "end": "failed",
    "status": 1,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'almalinux/9' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\nThe box 'almalinux/9' could not be found or could not be accessed in the remote catalog.\nIf this is a private box on the HashiCorp Vagrant Public Registry, please verify\nyou're logged in via `vagrant cloud auth login`. Also, please double-check the name.\nThe expanded URL and error message are shown below:\n\nURL: [\"http://127.0.0.1:8404/almalinux/9\"]\nError: The requested URL returned error: 404",
@@ -397,7 +399,7 @@
   {
    "id": "full-server",
    "group": "full",
-   "at": "2026-12-23T11:56:48Z",
+   "at": "2026-12-23T14:45:48Z",
    "end": "added",
    "status": 0,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'almalinux/9' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'almalinux/9'\n    default: URL: https://vagrant.almalinux.org/almalinux/9\n==> default: Adding box 'almalinux/9' (v9.9.20261130) for provider: libvirt (amd64)\n    default: Downloading: https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-libvirt-9.9-20261130.x86_64.box\n\n    default: Calculating and comparing box checksum...\n==> default: Successfully added box 'almalinux/9' (v9.9.20261130) for 'libvirt (amd64)'!",
@@ -412,7 +414,7 @@
   {
    "id": "pinned-version-at-almalinux",
    "group": "trap",
-   "at": "2026-12-23T11:57:01Z",
+   "at": "2026-12-23T14:46:02Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'almalinux/9' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: 9.4.20240805\n==> default: Loading metadata for box 'almalinux/9'\n    default: URL: https://vagrant.almalinux.org/almalinux/9\n==> default: Adding box 'almalinux/9' (v9.4.20240805) for provider: virtualbox (amd64)\n    default: Downloading: https://almalinux-cloud.s3.amazonaws.com/images/9/9.4/vagrant/20240805000000/AlmaLinux-9-Vagrant-virtualbox-9.4-20240805.x86_64.box",
@@ -421,15 +423,192 @@
     "config.vm.box_version = \"9.4.20240805\"",
     "config.vm.box_server_url = \"https://vagrant.almalinux.org\""
    ],
-   "received": 19857408,
+   "received": 16773120,
    "archive": "tar.gz",
    "provider": null,
    "wrong": []
   },
   {
+   "id": "machines-file-at-top",
+   "group": "machines",
+   "at": "2026-12-23T14:46:04Z",
+   "end": "added",
+   "status": 0,
+   "output": "Bringing machine 'db' up with 'lab' provider...\n==> db: Box 'almalinux/9' could not be found. Attempting to find and install...\n    db: Box Provider: virtualbox\n    db: Box Version: >= 0\n==> db: Box file was not detected as metadata. Adding it directly...\n==> db: Adding box 'almalinux/9' (v0) for provider: virtualbox (amd64)\n    db: Downloading: https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box\n\n==> db: Successfully added box 'almalinux/9' (v0) for 'virtualbox (amd64)'!",
+   "config": [
+    "config.vm.box = \"ubuntu/trusty64\"",
+    "config.vm.box_url = \"https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"almalinux/9\"",
+    "  db.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "end"
+   ],
+   "machine": "db",
+   "box_list": "almalinux/9 (virtualbox, 0, (amd64))",
+   "system_in_box": "ubuntu-cloudimg-trusty-vagrant-amd64",
+   "wrong": []
+  },
+  {
+   "id": "machines-file-at-top-fixed",
+   "group": "machines",
+   "at": "2026-12-23T14:46:09Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'db' up with 'lab' provider...\n==> db: Box 'almalinux/9' could not be found. Attempting to find and install...\n    db: Box Provider: virtualbox\n    db: Box Version: >= 0\n==> db: Loading metadata for box 'almalinux/9'\n    db: URL: https://vagrant.almalinux.org/almalinux/9\n==> db: Adding box 'almalinux/9' (v9.9.20261130) for provider: virtualbox (amd64)\n    db: Downloading: https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-virtualbox-9.9-20261130.x86_64.box",
+   "config": [
+    "config.vm.box = \"ubuntu/trusty64\"",
+    "config.vm.box_url = \"https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"almalinux/9\"",
+    "  db.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "  db.vm.box_url = nil",
+    "end"
+   ],
+   "machine": "db",
+   "received": 18411520,
+   "archive": "tar.gz",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "machines-catalog-at-top",
+   "group": "machines",
+   "at": "2026-12-23T14:46:11Z",
+   "end": "failed",
+   "status": 1,
+   "output": "Bringing machine 'db' up with 'lab' provider...\n==> db: Box 'almalinux/8' could not be found. Attempting to find and install...\n    db: Box Provider: virtualbox\n    db: Box Version: >= 0\n==> db: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json'\n    db: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json\nThe box you're adding has a name different from the name you\nrequested. For boxes with metadata, you cannot override the name.\nIf you're adding a box using `vagrant box add`, don't specify\nthe `--name` parameter. If the box is being added via a Vagrantfile,\nchange the `config.vm.box` value to match the name below.\n\nRequested name: almalinux/8\nActual name: cloud-image/ubuntu-22.04",
+   "config": [
+    "config.vm.box = \"cloud-image/ubuntu-22.04\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"almalinux/8\"",
+    "  db.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "end"
+   ],
+   "machine": "db",
+   "wrong": []
+  },
+  {
+   "id": "machines-catalog-at-top-fixed",
+   "group": "machines",
+   "at": "2026-12-23T14:46:12Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'db' up with 'lab' provider...\n==> db: Box 'almalinux/8' could not be found. Attempting to find and install...\n    db: Box Provider: virtualbox\n    db: Box Version: >= 0\n==> db: Loading metadata for box 'almalinux/8'\n    db: URL: https://vagrant.almalinux.org/almalinux/8\n==> db: Adding box 'almalinux/8' (v8.10.20261123) for provider: virtualbox (amd64)\n    db: Downloading: https://almalinux-cloud.s3.amazonaws.com/images/8/8.10/vagrant/20261123122834/AlmaLinux-8-Vagrant-8.10-20261123.x86_64.virtualbox.box",
+   "config": [
+    "config.vm.box = \"cloud-image/ubuntu-22.04\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"almalinux/8\"",
+    "  db.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "  db.vm.box_url = nil",
+    "end"
+   ],
+   "machine": "db",
+   "received": 10743808,
+   "archive": "tar.gz",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "machines-version-at-top",
+   "group": "machines",
+   "at": "2026-12-23T14:46:13Z",
+   "end": "failed",
+   "status": 1,
+   "output": "Bringing machine 'db' up with 'lab' provider...\n==> db: Box 'centos/7' could not be found. Attempting to find and install...\n    db: Box Provider: virtualbox\n    db: Box Version: 9.4.20240805\n==> db: Box file was not detected as metadata. Adding it directly...\nYou specified a box version constraint with a direct box file\npath. Box version constraints only work with boxes from Vagrant\nCloud or a custom box host. Please remove the version constraint\nand try again.",
+   "config": [
+    "config.vm.box = \"almalinux/9\"",
+    "config.vm.box_version = \"9.4.20240805\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"centos/7\"",
+    "  db.vm.box_url = \"https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VirtualBox.box\"",
+    "end"
+   ],
+   "machine": "db",
+   "wrong": []
+  },
+  {
+   "id": "machines-version-at-top-fixed",
+   "group": "machines",
+   "at": "2026-12-23T14:46:15Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'db' up with 'lab' provider...\n==> db: Box 'centos/7' could not be found. Attempting to find and install...\n    db: Box Provider: virtualbox\n    db: Box Version: >= 0\n==> db: Box file was not detected as metadata. Adding it directly...\n==> db: Adding box 'centos/7' (v0) for provider: virtualbox (amd64)\n    db: Downloading: https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VirtualBox.box",
+   "config": [
+    "config.vm.box = \"almalinux/9\"",
+    "config.vm.box_version = \"9.4.20240805\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"centos/7\"",
+    "  db.vm.box_url = \"https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VirtualBox.box\"",
+    "  db.vm.box_version = nil",
+    "end"
+   ],
+   "machine": "db",
+   "received": 3420160,
+   "archive": "tar",
+   "provider": null,
+   "wrong": []
+  },
+  {
+   "id": "machines-unknown-below-file",
+   "group": "machines",
+   "at": "2026-12-23T14:46:16Z",
+   "end": "failed",
+   "status": 1,
+   "output": "Bringing machine 'db' up with 'lab' provider...\n==> db: Box 'kalilinux/rolling' could not be found. Attempting to find and install...\n    db: Box Provider: virtualbox\n    db: Box Version: >= 0\nThe box 'kalilinux/rolling' could not be found or could not be accessed in the remote catalog.\nIf this is a private box on the HashiCorp Vagrant Public Registry, please verify\nyou're logged in via `vagrant cloud auth login`. Also, please double-check the name.\nThe expanded URL and error message are shown below:\n\nURL: [\"https://vagrantcloud.com/kalilinux/rolling\"]\nError: Failed to connect to vagrantcloud.com port 443 after 0 ms: Could not connect to server",
+   "config": [
+    "config.vm.box = \"ubuntu/trusty64\"",
+    "config.vm.box_url = \"https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"kalilinux/rolling\"",
+    "  db.vm.box_url = nil",
+    "end"
+   ],
+   "machine": "db",
+   "wrong": []
+  },
+  {
+   "id": "machines-unknown-below-server",
+   "group": "machines",
+   "at": "2026-12-23T14:46:17Z",
+   "end": "failed",
+   "status": 1,
+   "output": "Bringing machine 'db' up with 'lab' provider...\n==> db: Box 'kalilinux/rolling' could not be found. Attempting to find and install...\n    db: Box Provider: virtualbox\n    db: Box Version: >= 0\nThe box 'kalilinux/rolling' could not be found or could not be accessed in the remote catalog.\nIf this is a private box on the HashiCorp Vagrant Public Registry, please verify\nyou're logged in via `vagrant cloud auth login`. Also, please double-check the name.\nThe expanded URL and error message are shown below:\n\nURL: [\"https://vagrant.almalinux.org/kalilinux/rolling\"]\nError: The requested URL returned error: 403",
+   "config": [
+    "config.vm.box = \"almalinux/9\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"kalilinux/rolling\"",
+    "end"
+   ],
+   "machine": "db",
+   "wrong": []
+  },
+  {
+   "id": "machines-unknown-below-server-fixed",
+   "group": "machines",
+   "at": "2026-12-23T14:46:19Z",
+   "end": "failed",
+   "status": 1,
+   "output": "Bringing machine 'db' up with 'lab' provider...\n==> db: Box 'kalilinux/rolling' could not be found. Attempting to find and install...\n    db: Box Provider: virtualbox\n    db: Box Version: >= 0\nThe box 'kalilinux/rolling' could not be found or could not be accessed in the remote catalog.\nIf this is a private box on the HashiCorp Vagrant Public Registry, please verify\nyou're logged in via `vagrant cloud auth login`. Also, please double-check the name.\nThe expanded URL and error message are shown below:\n\nURL: [\"https://vagrantcloud.com/kalilinux/rolling\"]\nError: Failed to connect to vagrantcloud.com port 443 after 0 ms: Could not connect to server",
+   "config": [
+    "config.vm.box = \"almalinux/9\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"kalilinux/rolling\"",
+    "  db.vm.box_server_url = nil",
+    "end"
+   ],
+   "machine": "db",
+   "wrong": []
+  },
+  {
    "id": "ubuntu/trusty64 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:03Z",
+   "at": "2026-12-23T14:46:20Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'ubuntu/trusty64' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'ubuntu/trusty64' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box",
@@ -438,7 +617,7 @@
     "config.vm.box_url = \"https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box\""
    ],
    "format": "virtualbox",
-   "received": 13533184,
+   "received": 5865472,
    "archive": "tar",
    "provider": null,
    "wrong": []
@@ -446,7 +625,7 @@
   {
    "id": "cloud-image/ubuntu-14.04 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:03Z",
+   "at": "2026-12-23T14:46:20Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/ubuntu-14.04' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-14.04.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-14.04.json\n==> default: Adding box 'cloud-image/ubuntu-14.04' (v20191107.0.1) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-14.04-20191107.0.1/ubuntu-14.04-20191107.0.1-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -455,7 +634,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-14.04.json\""
    ],
    "format": "virtualbox",
-   "received": 25141248,
+   "received": 66924544,
    "archive": "tar.gz",
    "provider": "virtualbox",
    "wrong": []
@@ -463,7 +642,7 @@
   {
    "id": "cloud-image/ubuntu-14.04 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:03Z",
+   "at": "2026-12-23T14:46:20Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/ubuntu-14.04' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-14.04.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-14.04.json\n==> default: Adding box 'cloud-image/ubuntu-14.04' (v20191107.0.1) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-14.04-20191107.0.1/ubuntu-14.04-20191107.0.1-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -472,7 +651,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-14.04.json\""
    ],
    "format": "libvirt",
-   "received": 20967424,
+   "received": 73400320,
    "archive": "tar.gz",
    "provider": "libvirt",
    "wrong": []
@@ -480,7 +659,7 @@
   {
    "id": "centos/7 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:03Z",
+   "at": "2026-12-23T14:46:20Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/7' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/7' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VirtualBox.box",
@@ -489,7 +668,7 @@
     "config.vm.box_url = \"https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VirtualBox.box\""
    ],
    "format": "virtualbox",
-   "received": 14942208,
+   "received": 25452544,
    "archive": "tar",
    "provider": null,
    "wrong": []
@@ -497,7 +676,7 @@
   {
    "id": "centos/7 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:04Z",
+   "at": "2026-12-23T14:46:22Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/7' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/7' (v0) for provider: libvirt (amd64)\n    default: Downloading: https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.LibVirt.box",
@@ -506,7 +685,7 @@
     "config.vm.box_url = \"https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.LibVirt.box\""
    ],
    "format": "libvirt",
-   "received": 3604480,
+   "received": 29741056,
    "archive": "tar.gz",
    "provider": null,
    "wrong": []
@@ -514,7 +693,7 @@
   {
    "id": "centos/7 hyperv",
    "group": "replacement",
-   "at": "2026-12-23T11:57:05Z",
+   "at": "2026-12-23T14:46:22Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/7' could not be found. Attempting to find and install...\n    default: Box Provider: hyperv\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/7' (v0) for provider: hyperv (amd64)\n    default: Downloading: https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.HyperV.box",
@@ -523,7 +702,7 @@
     "config.vm.box_url = \"https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.HyperV.box\""
    ],
    "format": "hyperv",
-   "received": 26927104,
+   "received": 6844416,
    "archive": "tar.gz",
    "provider": null,
    "wrong": []
@@ -531,7 +710,7 @@
   {
    "id": "centos/7 vmware_desktop",
    "group": "replacement",
-   "at": "2026-12-23T11:57:05Z",
+   "at": "2026-12-23T14:46:22Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/7' could not be found. Attempting to find and install...\n    default: Box Provider: vmware_desktop\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/7' (v0) for provider: vmware_desktop (amd64)\n    default: Downloading: https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VMwareFusion.box",
@@ -540,7 +719,7 @@
     "config.vm.box_url = \"https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VMwareFusion.box\""
    ],
    "format": "vmware_desktop",
-   "received": 30142464,
+   "received": 3485696,
    "archive": "tar.gz",
    "provider": null,
    "wrong": []
@@ -548,7 +727,7 @@
   {
    "id": "cloud-image/centos-7 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:05Z",
+   "at": "2026-12-23T14:46:22Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/centos-7' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json\n==> default: Adding box 'cloud-image/centos-7' (v2211.0.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-7-2211.0.0/centos-7-2211.0.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -557,7 +736,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json\""
    ],
    "format": "virtualbox",
-   "received": 73400320,
+   "received": 82571264,
    "archive": "tar.gz",
    "provider": "virtualbox",
    "wrong": []
@@ -565,7 +744,7 @@
   {
    "id": "cloud-image/centos-7 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:06Z",
+   "at": "2026-12-23T14:46:24Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/centos-7' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json\n==> default: Adding box 'cloud-image/centos-7' (v2211.0.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-7-2211.0.0/centos-7-2211.0.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -574,7 +753,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json\""
    ],
    "format": "libvirt",
-   "received": 30736384,
+   "received": 62910464,
    "archive": "tar.gz",
    "provider": "libvirt",
    "wrong": []
@@ -582,7 +761,7 @@
   {
    "id": "ubuntu/xenial64 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:07Z",
+   "at": "2026-12-23T14:46:24Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'ubuntu/xenial64' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'ubuntu/xenial64' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud-images.ubuntu.com/xenial/current/xenial-server-cloudimg-amd64-vagrant.box",
@@ -591,7 +770,7 @@
     "config.vm.box_url = \"https://cloud-images.ubuntu.com/xenial/current/xenial-server-cloudimg-amd64-vagrant.box\""
    ],
    "format": "virtualbox",
-   "received": 47104000,
+   "received": 6897664,
    "archive": "tar",
    "provider": "virtualbox",
    "wrong": []
@@ -599,7 +778,7 @@
   {
    "id": "cloud-image/ubuntu-16.04 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:07Z",
+   "at": "2026-12-23T14:46:24Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/ubuntu-16.04' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-16.04.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-16.04.json\n==> default: Adding box 'cloud-image/ubuntu-16.04' (v20211001.0.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-16.04-20211001.0.0/ubuntu-16.04-20211001.0.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -608,7 +787,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-16.04.json\""
    ],
    "format": "virtualbox",
-   "received": 42647552,
+   "received": 72118272,
    "archive": "tar.gz",
    "provider": "virtualbox",
    "wrong": []
@@ -616,7 +795,7 @@
   {
    "id": "cloud-image/ubuntu-16.04 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:08Z",
+   "at": "2026-12-23T14:46:25Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/ubuntu-16.04' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-16.04.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-16.04.json\n==> default: Adding box 'cloud-image/ubuntu-16.04' (v20211001.0.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-16.04-20211001.0.0/ubuntu-16.04-20211001.0.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -625,7 +804,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-16.04.json\""
    ],
    "format": "libvirt",
-   "received": 41943040,
+   "received": 59867136,
    "archive": "tar.gz",
    "provider": "libvirt",
    "wrong": []
@@ -633,7 +812,7 @@
   {
    "id": "ubuntu/bionic64 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:08Z",
+   "at": "2026-12-23T14:46:26Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'ubuntu/bionic64' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'ubuntu/bionic64' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud-images.ubuntu.com/bionic/current/bionic-server-cloudimg-amd64-vagrant.box",
@@ -642,7 +821,7 @@
     "config.vm.box_url = \"https://cloud-images.ubuntu.com/bionic/current/bionic-server-cloudimg-amd64-vagrant.box\""
    ],
    "format": "virtualbox",
-   "received": 72941568,
+   "received": 19124224,
    "archive": "tar",
    "provider": "virtualbox",
    "wrong": []
@@ -650,7 +829,7 @@
   {
    "id": "cloud-image/ubuntu-18.04 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:09Z",
+   "at": "2026-12-23T14:46:27Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/ubuntu-18.04' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json\n==> default: Adding box 'cloud-image/ubuntu-18.04' (v20230607.0.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-18.04-20230607.0.0/ubuntu-18.04-20230607.0.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -659,7 +838,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json\""
    ],
    "format": "virtualbox",
-   "received": 83886080,
+   "received": 105508864,
    "archive": "tar.gz",
    "provider": "virtualbox",
    "wrong": []
@@ -667,7 +846,7 @@
   {
    "id": "cloud-image/ubuntu-18.04 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:09Z",
+   "at": "2026-12-23T14:46:27Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/ubuntu-18.04' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json\n==> default: Adding box 'cloud-image/ubuntu-18.04' (v20230607.0.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-18.04-20230607.0.0/ubuntu-18.04-20230607.0.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -676,7 +855,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json\""
    ],
    "format": "libvirt",
-   "received": 31612928,
+   "received": 54521856,
    "archive": "tar.gz",
    "provider": "libvirt",
    "wrong": []
@@ -684,7 +863,7 @@
   {
    "id": "ubuntu/focal64 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:09Z",
+   "at": "2026-12-23T14:46:27Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'ubuntu/focal64' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'ubuntu/focal64' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud-images.ubuntu.com/focal/current/focal-server-cloudimg-amd64-vagrant.box",
@@ -693,7 +872,7 @@
     "config.vm.box_url = \"https://cloud-images.ubuntu.com/focal/current/focal-server-cloudimg-amd64-vagrant.box\""
    ],
    "format": "virtualbox",
-   "received": 33243136,
+   "received": 40275968,
    "archive": "tar",
    "provider": "virtualbox",
    "wrong": []
@@ -701,7 +880,7 @@
   {
    "id": "cloud-image/ubuntu-20.04 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:10Z",
+   "at": "2026-12-23T14:46:29Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/ubuntu-20.04' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-20.04.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-20.04.json\n==> default: Adding box 'cloud-image/ubuntu-20.04' (v20250624.0.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-20.04-20250624.0.0/ubuntu-20.04-20250624.0.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -710,7 +889,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-20.04.json\""
    ],
    "format": "virtualbox",
-   "received": 41943040,
+   "received": 48214016,
    "archive": "tar.gz",
    "provider": "virtualbox",
    "wrong": []
@@ -718,7 +897,7 @@
   {
    "id": "cloud-image/ubuntu-20.04 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:11Z",
+   "at": "2026-12-23T14:46:29Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/ubuntu-20.04' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-20.04.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-20.04.json\n==> default: Adding box 'cloud-image/ubuntu-20.04' (v20250624.0.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-20.04-20250624.0.0/ubuntu-20.04-20250624.0.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -727,7 +906,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-20.04.json\""
    ],
    "format": "libvirt",
-   "received": 52428800,
+   "received": 52850688,
    "archive": "tar.gz",
    "provider": "libvirt",
    "wrong": []
@@ -735,7 +914,7 @@
   {
    "id": "ubuntu/jammy64 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:11Z",
+   "at": "2026-12-23T14:46:29Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'ubuntu/jammy64' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'ubuntu/jammy64' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud-images.ubuntu.com/jammy/current/jammy-server-cloudimg-amd64-vagrant.box",
@@ -744,7 +923,7 @@
     "config.vm.box_url = \"https://cloud-images.ubuntu.com/jammy/current/jammy-server-cloudimg-amd64-vagrant.box\""
    ],
    "format": "virtualbox",
-   "received": 7077888,
+   "received": 6569984,
    "archive": "tar",
    "provider": "virtualbox",
    "wrong": []
@@ -752,7 +931,7 @@
   {
    "id": "cloud-image/ubuntu-22.04 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:12Z",
+   "at": "2026-12-23T14:46:29Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/ubuntu-22.04' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json\n==> default: Adding box 'cloud-image/ubuntu-22.04' (v20261216.0.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-22.04-20261216.0.0/ubuntu-22.04-20261216.0.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -761,7 +940,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json\""
    ],
    "format": "virtualbox",
-   "received": 8777728,
+   "received": 50900992,
    "archive": "tar.gz",
    "provider": "virtualbox",
    "wrong": []
@@ -769,7 +948,7 @@
   {
    "id": "cloud-image/ubuntu-22.04 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:12Z",
+   "at": "2026-12-23T14:46:31Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/ubuntu-22.04' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json\n==> default: Adding box 'cloud-image/ubuntu-22.04' (v20261216.0.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-22.04-20261216.0.0/ubuntu-22.04-20261216.0.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -778,7 +957,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json\""
    ],
    "format": "libvirt",
-   "received": 70098944,
+   "received": 103018496,
    "archive": "tar.gz",
    "provider": "libvirt",
    "wrong": []
@@ -786,7 +965,7 @@
   {
    "id": "cloud-image/ubuntu-24.04 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:12Z",
+   "at": "2026-12-23T14:46:31Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/ubuntu-24.04' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-24.04.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-24.04.json\n==> default: Adding box 'cloud-image/ubuntu-24.04' (v20261215.0.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-24.04-20261215.0.0/ubuntu-24.04-20261215.0.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -795,7 +974,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-24.04.json\""
    ],
    "format": "virtualbox",
-   "received": 10022912,
+   "received": 115257344,
    "archive": "tar.gz",
    "provider": "virtualbox",
    "wrong": []
@@ -803,7 +982,7 @@
   {
    "id": "cloud-image/ubuntu-24.04 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:13Z",
+   "at": "2026-12-23T14:46:32Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/ubuntu-24.04' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-24.04.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-24.04.json\n==> default: Adding box 'cloud-image/ubuntu-24.04' (v20261215.0.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-24.04-20261215.0.0/ubuntu-24.04-20261215.0.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -812,7 +991,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-24.04.json\""
    ],
    "format": "libvirt",
-   "received": 83980288,
+   "received": 54849536,
    "archive": "tar.gz",
    "provider": "libvirt",
    "wrong": []
@@ -820,7 +999,7 @@
   {
    "id": "gusztavvargadr/ubuntu-server-2404-lts virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:14Z",
+   "at": "2026-12-23T14:46:32Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'gusztavvargadr/ubuntu-server-2404-lts' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'gusztavvargadr/ubuntu-server-2404-lts'\n    default: URL: https://registry.vagrant.gusztavvargadr.me/api/v2/vagrant/gusztavvargadr/ubuntu-server-2404-lts\n==> default: Adding box 'gusztavvargadr/ubuntu-server-2404-lts' (v2611.0.0) for provider: virtualbox (amd64)\n    default: Downloading: https://images.packer.gusztavvargadr.me/ubuntu-server-2404-lts/2611.0.0/virtualbox/amd64/vagrant.box",
@@ -829,7 +1008,7 @@
     "config.vm.box_server_url = \"https://registry.vagrant.gusztavvargadr.me\""
    ],
    "format": "virtualbox",
-   "received": 12533760,
+   "received": 23195648,
    "archive": "tar.gz",
    "provider": "virtualbox",
    "wrong": []
@@ -837,7 +1016,7 @@
   {
    "id": "gusztavvargadr/ubuntu-server-2404-lts libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:14Z",
+   "at": "2026-12-23T14:46:33Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'gusztavvargadr/ubuntu-server-2404-lts' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'gusztavvargadr/ubuntu-server-2404-lts'\n    default: URL: https://registry.vagrant.gusztavvargadr.me/api/v2/vagrant/gusztavvargadr/ubuntu-server-2404-lts\n==> default: Adding box 'gusztavvargadr/ubuntu-server-2404-lts' (v2611.0.0) for provider: libvirt (amd64)\n    default: Downloading: https://images.packer.gusztavvargadr.me/ubuntu-server-2404-lts/2611.0.0/libvirt/amd64/vagrant.box",
@@ -846,7 +1025,7 @@
     "config.vm.box_server_url = \"https://registry.vagrant.gusztavvargadr.me\""
    ],
    "format": "libvirt",
-   "received": 8929280,
+   "received": 46088192,
    "archive": "tar.gz",
    "provider": null,
    "wrong": []
@@ -854,7 +1033,7 @@
   {
    "id": "cloud-image/debian-12 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:14Z",
+   "at": "2026-12-23T14:46:34Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/debian-12' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json\n==> default: Adding box 'cloud-image/debian-12' (v20261217.2695.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -863,7 +1042,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json\""
    ],
    "format": "virtualbox",
-   "received": 40534016,
+   "received": 160329728,
    "archive": "tar.gz",
    "provider": "virtualbox",
    "wrong": []
@@ -871,7 +1050,7 @@
   {
    "id": "cloud-image/debian-12 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:15Z",
+   "at": "2026-12-23T14:46:34Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/debian-12' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json\n==> default: Adding box 'cloud-image/debian-12' (v20261217.2695.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -880,7 +1059,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json\""
    ],
    "format": "libvirt",
-   "received": 81973248,
+   "received": 62910464,
    "archive": "tar.gz",
    "provider": "libvirt",
    "wrong": []
@@ -888,7 +1067,7 @@
   {
    "id": "ubuntu/precise64 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:16Z",
+   "at": "2026-12-23T14:46:35Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'ubuntu/precise64' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'ubuntu/precise64' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-amd64-vagrant-disk1.box",
@@ -897,7 +1076,7 @@
     "config.vm.box_url = \"https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-amd64-vagrant-disk1.box\""
    ],
    "format": "virtualbox",
-   "received": 60473344,
+   "received": 8011776,
    "archive": "tar",
    "provider": null,
    "wrong": []
@@ -905,7 +1084,7 @@
   {
    "id": "cloud-image/debian-11 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:16Z",
+   "at": "2026-12-23T14:46:36Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/debian-11' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-11.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-11.json\n==> default: Adding box 'cloud-image/debian-11' (v20260618.2513.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-11-20260618.2513.0/debian-11-20260618.2513.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -914,7 +1093,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-11.json\""
    ],
    "format": "virtualbox",
-   "received": 41943040,
+   "received": 40005632,
    "archive": "tar.gz",
    "provider": "virtualbox",
    "wrong": []
@@ -922,7 +1101,7 @@
   {
    "id": "cloud-image/debian-11 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:16Z",
+   "at": "2026-12-23T14:46:36Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/debian-11' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-11.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-11.json\n==> default: Adding box 'cloud-image/debian-11' (v20260618.2513.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-11-20260618.2513.0/debian-11-20260618.2513.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -931,7 +1110,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-11.json\""
    ],
    "format": "libvirt",
-   "received": 28221440,
+   "received": 52424704,
    "archive": "tar.gz",
    "provider": "libvirt",
    "wrong": []
@@ -939,7 +1118,7 @@
   {
    "id": "centos/8 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:17Z",
+   "at": "2026-12-23T14:46:36Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/8' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/8' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-virtualbox.box",
@@ -948,7 +1127,7 @@
     "config.vm.box_url = \"https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-virtualbox.box\""
    ],
    "format": "virtualbox",
-   "received": 17395712,
+   "received": 28647424,
    "archive": "tar",
    "provider": null,
    "wrong": []
@@ -956,7 +1135,7 @@
   {
    "id": "centos/8 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:18Z",
+   "at": "2026-12-23T14:46:38Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/8' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/8' (v0) for provider: libvirt (amd64)\n    default: Downloading: https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-libvirt.box",
@@ -965,7 +1144,7 @@
     "config.vm.box_url = \"https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-libvirt.box\""
    ],
    "format": "libvirt",
-   "received": 32391168,
+   "received": 30220288,
    "archive": "tar.gz",
    "provider": null,
    "wrong": []
@@ -973,7 +1152,7 @@
   {
    "id": "cloud-image/centos-8 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:18Z",
+   "at": "2026-12-23T14:46:38Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/centos-8' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8.json\n==> default: Adding box 'cloud-image/centos-8' (v8.4.2105) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-8.4.2105/centos-8-8.4.2105-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -982,7 +1161,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8.json\""
    ],
    "format": "virtualbox",
-   "received": 18362368,
+   "received": 32911360,
    "archive": "tar.gz",
    "provider": "virtualbox",
    "wrong": []
@@ -990,7 +1169,7 @@
   {
    "id": "cloud-image/centos-8 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:19Z",
+   "at": "2026-12-23T14:46:38Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/centos-8' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8.json\n==> default: Adding box 'cloud-image/centos-8' (v8.4.2105) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-8.4.2105/centos-8-8.4.2105-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -999,7 +1178,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8.json\""
    ],
    "format": "libvirt",
-   "received": 67993600,
+   "received": 83881984,
    "archive": "tar.gz",
    "provider": "libvirt",
    "wrong": []
@@ -1007,7 +1186,7 @@
   {
    "id": "ubuntu/trusty32 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:19Z",
+   "at": "2026-12-23T14:46:39Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'ubuntu/trusty32' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'ubuntu/trusty32' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-i386-vagrant-disk1.box",
@@ -1016,7 +1195,7 @@
     "config.vm.box_url = \"https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-i386-vagrant-disk1.box\""
    ],
    "format": "virtualbox",
-   "received": 73138176,
+   "received": 41811968,
    "archive": "tar",
    "provider": null,
    "wrong": []
@@ -1024,7 +1203,7 @@
   {
    "id": "ubuntu/precise32 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:20Z",
+   "at": "2026-12-23T14:46:40Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'ubuntu/precise32' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'ubuntu/precise32' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box",
@@ -1033,7 +1212,7 @@
     "config.vm.box_url = \"https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box\""
    ],
    "format": "virtualbox",
-   "received": 49119232,
+   "received": 9633792,
    "archive": "tar",
    "provider": null,
    "wrong": []
@@ -1041,7 +1220,7 @@
   {
    "id": "cloud-image/debian-10 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:20Z",
+   "at": "2026-12-23T14:46:40Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/debian-10' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-10.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-10.json\n==> default: Adding box 'cloud-image/debian-10' (v20240703.1797.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-10-20240703.1797.0/debian-10-20240703.1797.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -1050,7 +1229,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-10.json\""
    ],
    "format": "virtualbox",
-   "received": 54525952,
+   "received": 19005440,
    "archive": "tar.gz",
    "provider": "virtualbox",
    "wrong": []
@@ -1058,7 +1237,7 @@
   {
    "id": "cloud-image/debian-10 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:20Z",
+   "at": "2026-12-23T14:46:40Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/debian-10' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-10.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-10.json\n==> default: Adding box 'cloud-image/debian-10' (v20240703.1797.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-10-20240703.1797.0/debian-10-20240703.1797.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -1067,7 +1246,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-10.json\""
    ],
    "format": "libvirt",
-   "received": 46137344,
+   "received": 21491712,
    "archive": "tar.gz",
    "provider": "libvirt",
    "wrong": []
@@ -1075,7 +1254,7 @@
   {
    "id": "gusztavvargadr/windows-10 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:21Z",
+   "at": "2026-12-23T14:46:42Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'gusztavvargadr/windows-10' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'gusztavvargadr/windows-10'\n    default: URL: https://registry.vagrant.gusztavvargadr.me/api/v2/vagrant/gusztavvargadr/windows-10\n==> default: Adding box 'gusztavvargadr/windows-10' (v2511.0.0) for provider: virtualbox (amd64)\n    default: Downloading: https://images.packer.gusztavvargadr.me/windows-10-22h2-enterprise/2511.0.0/virtualbox/amd64/vagrant.box",
@@ -1084,7 +1263,7 @@
     "config.vm.box_server_url = \"https://registry.vagrant.gusztavvargadr.me\""
    ],
    "format": "virtualbox",
-   "received": 36700160,
+   "received": 9027584,
    "archive": "tar.gz",
    "provider": null,
    "wrong": []
@@ -1092,7 +1271,7 @@
   {
    "id": "gusztavvargadr/windows-10 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:22Z",
+   "at": "2026-12-23T14:46:42Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'gusztavvargadr/windows-10' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'gusztavvargadr/windows-10'\n    default: URL: https://registry.vagrant.gusztavvargadr.me/api/v2/vagrant/gusztavvargadr/windows-10\n==> default: Adding box 'gusztavvargadr/windows-10' (v2511.0.0) for provider: libvirt (amd64)\n    default: Downloading: https://images.packer.gusztavvargadr.me/windows-10-22h2-enterprise/2511.0.0/libvirt/amd64/vagrant.box",
@@ -1109,12 +1288,573 @@
   {
    "id": "almalinux/9 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:22Z",
+   "at": "2026-12-23T14:46:42Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'almalinux/9' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'almalinux/9'\n    default: URL: https://vagrant.almalinux.org/almalinux/9\n==> default: Adding box 'almalinux/9' (v9.9.20261130) for provider: virtualbox (amd64)\n    default: Downloading: https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-virtualbox-9.9-20261130.x86_64.box",
    "config": [
     "config.vm.box = \"almalinux/9\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\""
+   ],
+   "format": "virtualbox",
+   "received": 25161728,
+   "archive": "tar.gz",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "almalinux/9 libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:42Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'almalinux/9' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'almalinux/9'\n    default: URL: https://vagrant.almalinux.org/almalinux/9\n==> default: Adding box 'almalinux/9' (v9.9.20261130) for provider: libvirt (amd64)\n    default: Downloading: https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-libvirt-9.9-20261130.x86_64.box",
+   "config": [
+    "config.vm.box = \"almalinux/9\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\""
+   ],
+   "format": "libvirt",
+   "received": 25161728,
+   "archive": "tar.gz",
+   "provider": null,
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/almalinux-9 virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:44Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/almalinux-9' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json\n==> default: Adding box 'cloud-image/almalinux-9' (v9.9.20261130) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/almalinux-9\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json\""
+   ],
+   "format": "virtualbox",
+   "received": 73527296,
+   "archive": "tar.gz",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/almalinux-9 libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:44Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/almalinux-9' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json\n==> default: Adding box 'cloud-image/almalinux-9' (v9.9.20261130) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/almalinux-9\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json\""
+   ],
+   "format": "libvirt",
+   "received": 83886080,
+   "archive": "tar.gz",
+   "provider": "libvirt",
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/arch-linux virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:45Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/arch-linux' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json\n==> default: Adding box 'cloud-image/arch-linux' (v20261215.640028.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/arch-linux-20261215.640028.0/arch-linux-20261215.640028.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/arch-linux\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json\""
+   ],
+   "format": "virtualbox",
+   "received": 57286656,
+   "archive": "tar.gz",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/arch-linux libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:45Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/arch-linux' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json\n==> default: Adding box 'cloud-image/arch-linux' (v20261215.640028.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/arch-linux-20261215.640028.0/arch-linux-20261215.640028.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/arch-linux\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json\""
+   ],
+   "format": "libvirt",
+   "received": 58847232,
+   "archive": "tar.gz",
+   "provider": "libvirt",
+   "wrong": []
+  },
+  {
+   "id": "almalinux/8 virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:46Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'almalinux/8' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'almalinux/8'\n    default: URL: https://vagrant.almalinux.org/almalinux/8\n==> default: Adding box 'almalinux/8' (v8.10.20261123) for provider: virtualbox (amd64)\n    default: Downloading: https://almalinux-cloud.s3.amazonaws.com/images/8/8.10/vagrant/20261123122834/AlmaLinux-8-Vagrant-8.10-20261123.x86_64.virtualbox.box",
+   "config": [
+    "config.vm.box = \"almalinux/8\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\""
+   ],
+   "format": "virtualbox",
+   "received": 41938944,
+   "archive": "tar.gz",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "almalinux/8 libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:46Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'almalinux/8' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'almalinux/8'\n    default: URL: https://vagrant.almalinux.org/almalinux/8\n==> default: Adding box 'almalinux/8' (v8.10.20261123) for provider: libvirt (amd64)\n    default: Downloading: https://almalinux-cloud.s3.amazonaws.com/images/8/8.10/vagrant/20261123122834/AlmaLinux-8-Vagrant-8.10-20261123.x86_64.libvirt.box",
+   "config": [
+    "config.vm.box = \"almalinux/8\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\""
+   ],
+   "format": "libvirt",
+   "received": 14872576,
+   "archive": "tar.gz",
+   "provider": null,
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/almalinux-8 virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:47Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/almalinux-8' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json\n==> default: Adding box 'cloud-image/almalinux-8' (v8.10.20261123) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/almalinux-8\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json\""
+   ],
+   "format": "virtualbox",
+   "received": 75493376,
+   "archive": "tar.gz",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/almalinux-8 libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:48Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/almalinux-8' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json\n==> default: Adding box 'cloud-image/almalinux-8' (v8.10.20261123) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/almalinux-8\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json\""
+   ],
+   "format": "libvirt",
+   "received": 62914560,
+   "archive": "tar.gz",
+   "provider": "libvirt",
+   "wrong": []
+  },
+  {
+   "id": "centos/6 virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:48Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/6' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/6' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.box",
+   "config": [
+    "config.vm.box = \"centos/6\"",
+    "config.vm.box_url = \"https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.box\""
+   ],
+   "format": "virtualbox",
+   "received": 3485696,
+   "archive": "tar",
+   "provider": null,
+   "wrong": []
+  },
+  {
+   "id": "centos/6 libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:48Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/6' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/6' (v0) for provider: libvirt (amd64)\n    default: Downloading: https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.LibVirt.box",
+   "config": [
+    "config.vm.box = \"centos/6\"",
+    "config.vm.box_url = \"https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.LibVirt.box\""
+   ],
+   "format": "libvirt",
+   "received": 26923008,
+   "archive": "tar.gz",
+   "provider": null,
+   "wrong": []
+  },
+  {
+   "id": "centos/6 hyperv",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:49Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/6' could not be found. Attempting to find and install...\n    default: Box Provider: hyperv\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/6' (v0) for provider: hyperv (amd64)\n    default: Downloading: https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.HyperV.box",
+   "config": [
+    "config.vm.box = \"centos/6\"",
+    "config.vm.box_url = \"https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.HyperV.box\""
+   ],
+   "format": "hyperv",
+   "received": 13508608,
+   "archive": "tar.gz",
+   "provider": null,
+   "wrong": []
+  },
+  {
+   "id": "centos/6 vmware_desktop",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:50Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/6' could not be found. Attempting to find and install...\n    default: Box Provider: vmware_desktop\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/6' (v0) for provider: vmware_desktop (amd64)\n    default: Downloading: https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.VMwarFusion.box",
+   "config": [
+    "config.vm.box = \"centos/6\"",
+    "config.vm.box_url = \"https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.VMwarFusion.box\""
+   ],
+   "format": "vmware_desktop",
+   "received": 26206208,
+   "archive": "tar.gz",
+   "provider": "vmware_desktop",
+   "wrong": []
+  },
+  {
+   "id": "rockylinux/9 virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:50Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'rockylinux/9' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'rockylinux/9' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Vbox.latest.x86_64.vagrant.virtualbox.box",
+   "config": [
+    "config.vm.box = \"rockylinux/9\"",
+    "config.vm.box_url = \"https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Vbox.latest.x86_64.vagrant.virtualbox.box\""
+   ],
+   "format": "virtualbox",
+   "received": 43986944,
+   "archive": "tar.gz",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "rockylinux/9 libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:51Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'rockylinux/9' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'rockylinux/9' (v0) for provider: libvirt (amd64)\n    default: Downloading: https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Libvirt.latest.x86_64.vagrant.libvirt.box",
+   "config": [
+    "config.vm.box = \"rockylinux/9\"",
+    "config.vm.box_url = \"https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Libvirt.latest.x86_64.vagrant.libvirt.box\""
+   ],
+   "format": "libvirt",
+   "received": 8482816,
+   "archive": "tar.gz",
+   "provider": "libvirt",
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/rocky-9 virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:51Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/rocky-9' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json\n==> default: Adding box 'cloud-image/rocky-9' (v9.9.20261112.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/rocky-9\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json\""
+   ],
+   "format": "virtualbox",
+   "received": 59322368,
+   "archive": "tar.gz",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/rocky-9 libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:52Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/rocky-9' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json\n==> default: Adding box 'cloud-image/rocky-9' (v9.9.20261112.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/rocky-9\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json\""
+   ],
+   "format": "libvirt",
+   "received": 46903296,
+   "archive": "tar.gz",
+   "provider": "libvirt",
+   "wrong": []
+  },
+  {
+   "id": "rockylinux/8 virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:52Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'rockylinux/8' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'rockylinux/8' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Vbox.latest.x86_64.box",
+   "config": [
+    "config.vm.box = \"rockylinux/8\"",
+    "config.vm.box_url = \"https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Vbox.latest.x86_64.box\""
+   ],
+   "format": "virtualbox",
+   "received": 17629184,
+   "archive": "tar.gz",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "rockylinux/8 libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:53Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'rockylinux/8' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'rockylinux/8' (v0) for provider: libvirt (amd64)\n    default: Downloading: https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Libvirt.latest.x86_64.box",
+   "config": [
+    "config.vm.box = \"rockylinux/8\"",
+    "config.vm.box_url = \"https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Libvirt.latest.x86_64.box\""
+   ],
+   "format": "libvirt",
+   "received": 60813312,
+   "archive": "tar.gz",
+   "provider": "libvirt",
+   "wrong": []
+  },
+  {
+   "id": "rockylinux/8 vmware_desktop",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:54Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'rockylinux/8' could not be found. Attempting to find and install...\n    default: Box Provider: vmware_desktop\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'rockylinux/8' (v0) for provider: vmware_desktop (amd64)\n    default: Downloading: https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-VMware.latest.x86_64.box",
+   "config": [
+    "config.vm.box = \"rockylinux/8\"",
+    "config.vm.box_url = \"https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-VMware.latest.x86_64.box\""
+   ],
+   "format": "vmware_desktop",
+   "received": 4190208,
+   "archive": "tar.gz",
+   "provider": "vmware_desktop",
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/rocky-8 virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:54Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/rocky-8' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json\n==> default: Adding box 'cloud-image/rocky-8' (v8.10.20240528.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/rocky-8\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json\""
+   ],
+   "format": "virtualbox",
+   "received": 41938944,
+   "archive": "tar.gz",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/rocky-8 libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:54Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/rocky-8' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json\n==> default: Adding box 'cloud-image/rocky-8' (v8.10.20240528.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/rocky-8\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json\""
+   ],
+   "format": "libvirt",
+   "received": 89468928,
+   "archive": "tar.gz",
+   "provider": "libvirt",
+   "wrong": []
+  },
+  {
+   "id": "centos/stream9 virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:55Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/stream9' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/stream9' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-VirtualBox-9-latest.x86_64.vagrant-virtualbox.box",
+   "config": [
+    "config.vm.box = \"centos/stream9\"",
+    "config.vm.box_url = \"https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-VirtualBox-9-latest.x86_64.vagrant-virtualbox.box\""
+   ],
+   "format": "virtualbox",
+   "received": 18620416,
+   "archive": "tar",
+   "provider": null,
+   "wrong": []
+  },
+  {
+   "id": "centos/stream9 libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:55Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/stream9' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/stream9' (v0) for provider: libvirt (amd64)\n    default: Downloading: https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-Libvirt-9-latest.x86_64.vagrant-libvirt.box",
+   "config": [
+    "config.vm.box = \"centos/stream9\"",
+    "config.vm.box_url = \"https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-Libvirt-9-latest.x86_64.vagrant-libvirt.box\""
+   ],
+   "format": "libvirt",
+   "received": 23724032,
+   "archive": "tar",
+   "provider": "libvirt",
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/centos-9-stream virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:56Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/centos-9-stream' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json\n==> default: Adding box 'cloud-image/centos-9-stream' (v20261215.0.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/centos-9-stream\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json\""
+   ],
+   "format": "virtualbox",
+   "received": 83886080,
+   "archive": "tar.gz",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/centos-9-stream libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:56Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/centos-9-stream' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json\n==> default: Adding box 'cloud-image/centos-9-stream' (v20261215.0.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/centos-9-stream\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json\""
+   ],
+   "format": "libvirt",
+   "received": 52424704,
+   "archive": "tar.gz",
+   "provider": "libvirt",
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/debian-13 virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:57Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/debian-13' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json\n==> default: Adding box 'cloud-image/debian-13' (v20261217.2695.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/debian-13\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json\""
+   ],
+   "format": "virtualbox",
+   "received": 54525952,
+   "archive": "tar.gz",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/debian-13 libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:57Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/debian-13' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json\n==> default: Adding box 'cloud-image/debian-13' (v20261217.2695.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/debian-13\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json\""
+   ],
+   "format": "libvirt",
+   "received": 73396224,
+   "archive": "tar.gz",
+   "provider": "libvirt",
+   "wrong": []
+  },
+  {
+   "id": "centos/stream8 virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:58Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/stream8' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/stream8' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-virtualbox.box",
+   "config": [
+    "config.vm.box = \"centos/stream8\"",
+    "config.vm.box_url = \"https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-virtualbox.box\""
+   ],
+   "format": "virtualbox",
+   "received": 27586560,
+   "archive": "tar",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "centos/stream8 libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:58Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/stream8' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/stream8' (v0) for provider: libvirt (amd64)\n    default: Downloading: https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-libvirt.box",
+   "config": [
+    "config.vm.box = \"centos/stream8\"",
+    "config.vm.box_url = \"https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-libvirt.box\""
+   ],
+   "format": "libvirt",
+   "received": 22884352,
+   "archive": "tar.gz",
+   "provider": "libvirt",
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/centos-8-stream virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:59Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/centos-8-stream' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json\n==> default: Adding box 'cloud-image/centos-8-stream' (v20240603.0.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-stream-20240603.0.0/centos-8-stream-20240603.0.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/centos-8-stream\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json\""
+   ],
+   "format": "virtualbox",
+   "received": 4190208,
+   "archive": "tar.gz",
+   "provider": "virtualbox",
+   "wrong": []
+  },
+  {
+   "id": "cloud-image/centos-8-stream libvirt",
+   "group": "replacement",
+   "at": "2026-12-23T14:46:59Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/centos-8-stream' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json\n==> default: Adding box 'cloud-image/centos-8-stream' (v20240603.0.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-stream-20240603.0.0/centos-8-stream-20240603.0.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
+   "config": [
+    "config.vm.box = \"cloud-image/centos-8-stream\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json\""
+   ],
+   "format": "libvirt",
+   "received": 39071744,
+   "archive": "tar.gz",
+   "provider": "libvirt",
+   "wrong": []
+  },
+  {
+   "id": "almalinux/10 virtualbox",
+   "group": "replacement",
+   "at": "2026-12-23T14:47:00Z",
+   "end": "downloading",
+   "status": null,
+   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'almalinux/10' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'almalinux/10'\n    default: URL: https://vagrant.almalinux.org/almalinux/10\n==> default: Adding box 'almalinux/10' (v10.3.20261207) for provider: virtualbox (amd64)\n    default: Downloading: https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-virtualbox-10.3-20261207.0.x86_64.box",
+   "config": [
+    "config.vm.box = \"almalinux/10\"",
     "config.vm.box_server_url = \"https://vagrant.almalinux.org\""
    ],
    "format": "virtualbox",
@@ -1124,570 +1864,9 @@
    "wrong": []
   },
   {
-   "id": "almalinux/9 libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:22Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'almalinux/9' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'almalinux/9'\n    default: URL: https://vagrant.almalinux.org/almalinux/9\n==> default: Adding box 'almalinux/9' (v9.9.20261130) for provider: libvirt (amd64)\n    default: Downloading: https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-libvirt-9.9-20261130.x86_64.box",
-   "config": [
-    "config.vm.box = \"almalinux/9\"",
-    "config.vm.box_server_url = \"https://vagrant.almalinux.org\""
-   ],
-   "format": "libvirt",
-   "received": 8830976,
-   "archive": "tar.gz",
-   "provider": null,
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/almalinux-9 virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:23Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/almalinux-9' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json\n==> default: Adding box 'cloud-image/almalinux-9' (v9.9.20261130) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/almalinux-9\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json\""
-   ],
-   "format": "virtualbox",
-   "received": 71303168,
-   "archive": "tar.gz",
-   "provider": "virtualbox",
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/almalinux-9 libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:24Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/almalinux-9' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json\n==> default: Adding box 'cloud-image/almalinux-9' (v9.9.20261130) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/almalinux-9\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json\""
-   ],
-   "format": "libvirt",
-   "received": 43704320,
-   "archive": "tar.gz",
-   "provider": "libvirt",
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/arch-linux virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:24Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/arch-linux' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json\n==> default: Adding box 'cloud-image/arch-linux' (v20261215.640028.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/arch-linux-20261215.640028.0/arch-linux-20261215.640028.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/arch-linux\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json\""
-   ],
-   "format": "virtualbox",
-   "received": 20967424,
-   "archive": "tar.gz",
-   "provider": "virtualbox",
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/arch-linux libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:24Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/arch-linux' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json\n==> default: Adding box 'cloud-image/arch-linux' (v20261215.640028.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/arch-linux-20261215.640028.0/arch-linux-20261215.640028.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/arch-linux\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json\""
-   ],
-   "format": "libvirt",
-   "received": 31404032,
-   "archive": "tar.gz",
-   "provider": "libvirt",
-   "wrong": []
-  },
-  {
-   "id": "almalinux/8 virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:25Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'almalinux/8' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'almalinux/8'\n    default: URL: https://vagrant.almalinux.org/almalinux/8\n==> default: Adding box 'almalinux/8' (v8.10.20261123) for provider: virtualbox (amd64)\n    default: Downloading: https://almalinux-cloud.s3.amazonaws.com/images/8/8.10/vagrant/20261123122834/AlmaLinux-8-Vagrant-8.10-20261123.x86_64.virtualbox.box",
-   "config": [
-    "config.vm.box = \"almalinux/8\"",
-    "config.vm.box_server_url = \"https://vagrant.almalinux.org\""
-   ],
-   "format": "virtualbox",
-   "received": 25161728,
-   "archive": "tar.gz",
-   "provider": "virtualbox",
-   "wrong": []
-  },
-  {
-   "id": "almalinux/8 libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:25Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'almalinux/8' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'almalinux/8'\n    default: URL: https://vagrant.almalinux.org/almalinux/8\n==> default: Adding box 'almalinux/8' (v8.10.20261123) for provider: libvirt (amd64)\n    default: Downloading: https://almalinux-cloud.s3.amazonaws.com/images/8/8.10/vagrant/20261123122834/AlmaLinux-8-Vagrant-8.10-20261123.x86_64.libvirt.box",
-   "config": [
-    "config.vm.box = \"almalinux/8\"",
-    "config.vm.box_server_url = \"https://vagrant.almalinux.org\""
-   ],
-   "format": "libvirt",
-   "received": 25161728,
-   "archive": "tar.gz",
-   "provider": null,
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/almalinux-8 virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:26Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/almalinux-8' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json\n==> default: Adding box 'cloud-image/almalinux-8' (v8.10.20261123) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/almalinux-8\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json\""
-   ],
-   "format": "virtualbox",
-   "received": 52424704,
-   "archive": "tar.gz",
-   "provider": "virtualbox",
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/almalinux-8 libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:26Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/almalinux-8' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json\n==> default: Adding box 'cloud-image/almalinux-8' (v8.10.20261123) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/almalinux-8\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json\""
-   ],
-   "format": "libvirt",
-   "received": 41943040,
-   "archive": "tar.gz",
-   "provider": "libvirt",
-   "wrong": []
-  },
-  {
-   "id": "centos/6 virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:27Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/6' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/6' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.box",
-   "config": [
-    "config.vm.box = \"centos/6\"",
-    "config.vm.box_url = \"https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.box\""
-   ],
-   "format": "virtualbox",
-   "received": 11132928,
-   "archive": "tar",
-   "provider": null,
-   "wrong": []
-  },
-  {
-   "id": "centos/6 libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:27Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/6' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/6' (v0) for provider: libvirt (amd64)\n    default: Downloading: https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.LibVirt.box",
-   "config": [
-    "config.vm.box = \"centos/6\"",
-    "config.vm.box_url = \"https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.LibVirt.box\""
-   ],
-   "format": "libvirt",
-   "received": 10870784,
-   "archive": "tar.gz",
-   "provider": null,
-   "wrong": []
-  },
-  {
-   "id": "centos/6 hyperv",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:27Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/6' could not be found. Attempting to find and install...\n    default: Box Provider: hyperv\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/6' (v0) for provider: hyperv (amd64)\n    default: Downloading: https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.HyperV.box",
-   "config": [
-    "config.vm.box = \"centos/6\"",
-    "config.vm.box_url = \"https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.HyperV.box\""
-   ],
-   "format": "hyperv",
-   "received": 10739712,
-   "archive": "tar.gz",
-   "provider": null,
-   "wrong": []
-  },
-  {
-   "id": "centos/6 vmware_desktop",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:27Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/6' could not be found. Attempting to find and install...\n    default: Box Provider: vmware_desktop\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/6' (v0) for provider: vmware_desktop (amd64)\n    default: Downloading: https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.VMwarFusion.box",
-   "config": [
-    "config.vm.box = \"centos/6\"",
-    "config.vm.box_url = \"https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.VMwarFusion.box\""
-   ],
-   "format": "vmware_desktop",
-   "received": 14422016,
-   "archive": "tar.gz",
-   "provider": "vmware_desktop",
-   "wrong": []
-  },
-  {
-   "id": "rockylinux/9 virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:29Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'rockylinux/9' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'rockylinux/9' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Vbox.latest.x86_64.vagrant.virtualbox.box",
-   "config": [
-    "config.vm.box = \"rockylinux/9\"",
-    "config.vm.box_url = \"https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Vbox.latest.x86_64.vagrant.virtualbox.box\""
-   ],
-   "format": "virtualbox",
-   "received": 59305984,
-   "archive": "tar.gz",
-   "provider": "virtualbox",
-   "wrong": []
-  },
-  {
-   "id": "rockylinux/9 libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:30Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'rockylinux/9' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'rockylinux/9' (v0) for provider: libvirt (amd64)\n    default: Downloading: https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Libvirt.latest.x86_64.vagrant.libvirt.box",
-   "config": [
-    "config.vm.box = \"rockylinux/9\"",
-    "config.vm.box_url = \"https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Libvirt.latest.x86_64.vagrant.libvirt.box\""
-   ],
-   "format": "libvirt",
-   "received": 38793216,
-   "archive": "tar.gz",
-   "provider": "libvirt",
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/rocky-9 virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:30Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/rocky-9' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json\n==> default: Adding box 'cloud-image/rocky-9' (v9.9.20261112.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/rocky-9\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json\""
-   ],
-   "format": "virtualbox",
-   "received": 30564352,
-   "archive": "tar.gz",
-   "provider": "virtualbox",
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/rocky-9 libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:30Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/rocky-9' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json\n==> default: Adding box 'cloud-image/rocky-9' (v9.9.20261112.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/rocky-9\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json\""
-   ],
-   "format": "libvirt",
-   "received": 41938944,
-   "archive": "tar.gz",
-   "provider": "libvirt",
-   "wrong": []
-  },
-  {
-   "id": "rockylinux/8 virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:31Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'rockylinux/8' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'rockylinux/8' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Vbox.latest.x86_64.box",
-   "config": [
-    "config.vm.box = \"rockylinux/8\"",
-    "config.vm.box_url = \"https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Vbox.latest.x86_64.box\""
-   ],
-   "format": "virtualbox",
-   "received": 49344512,
-   "archive": "tar.gz",
-   "provider": "virtualbox",
-   "wrong": []
-  },
-  {
-   "id": "rockylinux/8 libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:31Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'rockylinux/8' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'rockylinux/8' (v0) for provider: libvirt (amd64)\n    default: Downloading: https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Libvirt.latest.x86_64.box",
-   "config": [
-    "config.vm.box = \"rockylinux/8\"",
-    "config.vm.box_url = \"https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Libvirt.latest.x86_64.box\""
-   ],
-   "format": "libvirt",
-   "received": 49803264,
-   "archive": "tar.gz",
-   "provider": "libvirt",
-   "wrong": []
-  },
-  {
-   "id": "rockylinux/8 vmware_desktop",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:31Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'rockylinux/8' could not be found. Attempting to find and install...\n    default: Box Provider: vmware_desktop\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'rockylinux/8' (v0) for provider: vmware_desktop (amd64)\n    default: Downloading: https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-VMware.latest.x86_64.box",
-   "config": [
-    "config.vm.box = \"rockylinux/8\"",
-    "config.vm.box_url = \"https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-VMware.latest.x86_64.box\""
-   ],
-   "format": "vmware_desktop",
-   "received": 40943616,
-   "archive": "tar.gz",
-   "provider": "vmware_desktop",
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/rocky-8 virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:31Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/rocky-8' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json\n==> default: Adding box 'cloud-image/rocky-8' (v8.10.20240528.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/rocky-8\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json\""
-   ],
-   "format": "virtualbox",
-   "received": 52428800,
-   "archive": "tar.gz",
-   "provider": "virtualbox",
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/rocky-8 libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:32Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/rocky-8' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json\n==> default: Adding box 'cloud-image/rocky-8' (v8.10.20240528.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/rocky-8\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json\""
-   ],
-   "format": "libvirt",
-   "received": 57016320,
-   "archive": "tar.gz",
-   "provider": "libvirt",
-   "wrong": []
-  },
-  {
-   "id": "centos/stream9 virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:33Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/stream9' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/stream9' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-VirtualBox-9-latest.x86_64.vagrant-virtualbox.box",
-   "config": [
-    "config.vm.box = \"centos/stream9\"",
-    "config.vm.box_url = \"https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-VirtualBox-9-latest.x86_64.vagrant-virtualbox.box\""
-   ],
-   "format": "virtualbox",
-   "received": 10870784,
-   "archive": "tar",
-   "provider": null,
-   "wrong": []
-  },
-  {
-   "id": "centos/stream9 libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:33Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/stream9' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/stream9' (v0) for provider: libvirt (amd64)\n    default: Downloading: https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-Libvirt-9-latest.x86_64.vagrant-libvirt.box",
-   "config": [
-    "config.vm.box = \"centos/stream9\"",
-    "config.vm.box_url = \"https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-Libvirt-9-latest.x86_64.vagrant-libvirt.box\""
-   ],
-   "format": "libvirt",
-   "received": 116768768,
-   "archive": "tar",
-   "provider": "libvirt",
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/centos-9-stream virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:33Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/centos-9-stream' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json\n==> default: Adding box 'cloud-image/centos-9-stream' (v20261215.0.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/centos-9-stream\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json\""
-   ],
-   "format": "virtualbox",
-   "received": 52424704,
-   "archive": "tar.gz",
-   "provider": "virtualbox",
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/centos-9-stream libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:34Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/centos-9-stream' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json\n==> default: Adding box 'cloud-image/centos-9-stream' (v20261215.0.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/centos-9-stream\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json\""
-   ],
-   "format": "libvirt",
-   "received": 41938944,
-   "archive": "tar.gz",
-   "provider": "libvirt",
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/debian-13 virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:35Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/debian-13' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json\n==> default: Adding box 'cloud-image/debian-13' (v20261217.2695.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/debian-13\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json\""
-   ],
-   "format": "virtualbox",
-   "received": 73400320,
-   "archive": "tar.gz",
-   "provider": "virtualbox",
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/debian-13 libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:35Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/debian-13' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json\n==> default: Adding box 'cloud-image/debian-13' (v20261217.2695.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/debian-13\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json\""
-   ],
-   "format": "libvirt",
-   "received": 52424704,
-   "archive": "tar.gz",
-   "provider": "libvirt",
-   "wrong": []
-  },
-  {
-   "id": "centos/stream8 virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:35Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/stream8' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/stream8' (v0) for provider: virtualbox (amd64)\n    default: Downloading: https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-virtualbox.box",
-   "config": [
-    "config.vm.box = \"centos/stream8\"",
-    "config.vm.box_url = \"https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-virtualbox.box\""
-   ],
-   "format": "virtualbox",
-   "received": 10719232,
-   "archive": "tar",
-   "provider": "virtualbox",
-   "wrong": []
-  },
-  {
-   "id": "centos/stream8 libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:36Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'centos/stream8' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Box file was not detected as metadata. Adding it directly...\n==> default: Adding box 'centos/stream8' (v0) for provider: libvirt (amd64)\n    default: Downloading: https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-libvirt.box",
-   "config": [
-    "config.vm.box = \"centos/stream8\"",
-    "config.vm.box_url = \"https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-libvirt.box\""
-   ],
-   "format": "libvirt",
-   "received": 15028224,
-   "archive": "tar.gz",
-   "provider": "libvirt",
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/centos-8-stream virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:36Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/centos-8-stream' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json\n==> default: Adding box 'cloud-image/centos-8-stream' (v20240603.0.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-stream-20240603.0.0/centos-8-stream-20240603.0.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/centos-8-stream\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json\""
-   ],
-   "format": "virtualbox",
-   "received": 67354624,
-   "archive": "tar.gz",
-   "provider": "virtualbox",
-   "wrong": []
-  },
-  {
-   "id": "cloud-image/centos-8-stream libvirt",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:36Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/centos-8-stream' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json\n==> default: Adding box 'cloud-image/centos-8-stream' (v20240603.0.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-stream-20240603.0.0/centos-8-stream-20240603.0.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
-   "config": [
-    "config.vm.box = \"cloud-image/centos-8-stream\"",
-    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json\""
-   ],
-   "format": "libvirt",
-   "received": 70922240,
-   "archive": "tar.gz",
-   "provider": "libvirt",
-   "wrong": []
-  },
-  {
-   "id": "almalinux/10 virtualbox",
-   "group": "replacement",
-   "at": "2026-12-23T11:57:37Z",
-   "end": "downloading",
-   "status": null,
-   "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'almalinux/10' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'almalinux/10'\n    default: URL: https://vagrant.almalinux.org/almalinux/10\n==> default: Adding box 'almalinux/10' (v10.3.20261207) for provider: virtualbox (amd64)\n    default: Downloading: https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-virtualbox-10.3-20261207.0.x86_64.box",
-   "config": [
-    "config.vm.box = \"almalinux/10\"",
-    "config.vm.box_server_url = \"https://vagrant.almalinux.org\""
-   ],
-   "format": "virtualbox",
-   "received": 30765056,
-   "archive": "tar.gz",
-   "provider": "virtualbox",
-   "wrong": []
-  },
-  {
    "id": "almalinux/10 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:38Z",
+   "at": "2026-12-23T14:47:01Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'almalinux/10' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'almalinux/10'\n    default: URL: https://vagrant.almalinux.org/almalinux/10\n==> default: Adding box 'almalinux/10' (v10.3.20261207) for provider: libvirt (amd64)\n    default: Downloading: https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-libvirt-10.3-20261207.0.x86_64.box",
@@ -1696,7 +1875,7 @@
     "config.vm.box_server_url = \"https://vagrant.almalinux.org\""
    ],
    "format": "libvirt",
-   "received": 16773120,
+   "received": 8384512,
    "archive": "tar.gz",
    "provider": null,
    "wrong": []
@@ -1704,7 +1883,7 @@
   {
    "id": "cloud-image/almalinux-10 virtualbox",
    "group": "replacement",
-   "at": "2026-12-23T11:57:38Z",
+   "at": "2026-12-23T14:47:01Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/almalinux-10' could not be found. Attempting to find and install...\n    default: Box Provider: virtualbox\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-10.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-10.json\n==> default: Adding box 'cloud-image/almalinux-10' (v10.3.20261207.0) for provider: virtualbox (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-10-10.3.20261207.0/almalinux-10-10.3.20261207.0-amd64-virtualbox.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -1713,7 +1892,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-10.json\""
    ],
    "format": "virtualbox",
-   "received": 58720256,
+   "received": 73396224,
    "archive": "tar.gz",
    "provider": "virtualbox",
    "wrong": []
@@ -1721,7 +1900,7 @@
   {
    "id": "cloud-image/almalinux-10 libvirt",
    "group": "replacement",
-   "at": "2026-12-23T11:57:38Z",
+   "at": "2026-12-23T14:47:01Z",
    "end": "downloading",
    "status": null,
    "output": "Bringing machine 'default' up with 'lab' provider...\n==> default: Box 'cloud-image/almalinux-10' could not be found. Attempting to find and install...\n    default: Box Provider: libvirt\n    default: Box Version: >= 0\n==> default: Loading metadata for box 'https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-10.json'\n    default: URL: https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-10.json\n==> default: Adding box 'cloud-image/almalinux-10' (v10.3.20261207.0) for provider: libvirt (amd64)\n    default: Downloading: https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-10-10.3.20261207.0/almalinux-10-10.3.20261207.0-amd64-libvirt.box\n\nDownload redirected to host: release-assets.githubusercontent.com",
@@ -1730,7 +1909,7 @@
     "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-10.json\""
    ],
    "format": "libvirt",
-   "received": 67108864,
+   "received": 73396224,
    "archive": "tar.gz",
    "provider": "libvirt",
    "wrong": []
