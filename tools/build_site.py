@@ -382,7 +382,7 @@ def errors_page(d) -> str:
         env = "".join(f"{k}={v} " for k, v in c.get("env", {}).items())
         return f"<h3>{esc(head)}</h3><p>{text}</p>{pre(chr(10).join(c['config']))}" + (f"<p>With <code>{esc(env.strip())}</code> set:</p>" if env else "") + pre(shown(d, ident), "msg")
     pin = d["case"]["pinned-version-at-almalinux"]
-    body = f"""<h1>“The box could not be found or could not be accessed in the remote catalog”: what you may see after 31 December 2026</h1>
+    body = f"""<h1>Vagrant: “could not be found or could not be accessed in the remote catalog”. What you may see after 31 December 2026</h1>
 <p class="lead">These texts are <strong>stand-ins</strong>. We made them with Vagrant's own program and with our own small servers that answer as a switched-off registry might. The real text will be recorded on the day.</p>
 <p><strong>The fix is the same for each of them:</strong> <a href="../">find your box and copy its line</a>.</p>
 <p class="soft">{AGENT}</p>

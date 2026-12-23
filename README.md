@@ -16,7 +16,7 @@ It only reads. Python 3.9 or newer, nothing to install.
 
 ## The table
 
-Checked on 23 December 2026 with Vagrant 2.4.9, while HashiCorp's registry was blocked: [the run](https://github.com/Smith-synapsis-ai/lab-p017-vagrant-boxes-2027/actions/runs/51324774854). Three boxes were downloaded and added in full. For the others we stopped after the download had started. No box was booted.
+Checked on 23 December 2026 with Vagrant 2.4.9, while HashiCorp's registry was blocked: [the run](https://github.com/Smith-synapsis-ai/lab-p017-vagrant-boxes-2027/actions/runs/51326001977). Three boxes were downloaded and added in full. For the others we stopped after the download had started. No box was booted.
 
 Remove `config.vm.box_version` when you use a `.box` file.
 
