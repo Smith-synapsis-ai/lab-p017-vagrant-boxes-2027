@@ -287,6 +287,16 @@ def test_the_providers_in_the_table_are_those_of_the_catalogs():
                 assert rep["providers"] == checks["catalogs"][rep["box"]]["providers"], rep["box"]
 
 
+def test_what_was_not_run_is_said():
+    """The runs cover each direct file, and VirtualBox and libvirt for the catalogs."""
+    ran = {(tuple(r["config"]), r["format"]) for r in json.loads((ROOT / "data/results.json").read_text(encoding="utf-8"))["results"] if r["group"] == "replacement"}
+    for provider in c.PROVIDERS[:6]:
+        for row in DATA["boxes"]:
+            r = one(wrap(f'config.vm.box = "{row["box"]}"'), provider)
+            if r["state"] == "replace":
+                assert ((tuple(r["lines"]), provider) in ran) == ("We did not run these lines" not in r["text"]), (row["box"], provider)
+
+
 def test_an_override_block_uses_its_own_provider():
     results = check(wrap('config.vm.box = "ubuntu/xenial64"', "config.vm.provider :libvirt do |lv, o|", '  o.vm.box = "centos/7"', "end"))[0]
     assert "LibVirt.box" in results[1]["lines"][1] and "VirtualBox" not in str(results[1]["lines"])

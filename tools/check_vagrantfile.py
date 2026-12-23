@@ -198,7 +198,9 @@ def judge(scope: Scope, table: dict, provider: str, scopes: list) -> dict | None
     out.update(state="replace", lines=lines(first, box["var"], provider), first=first, others=fit[1:], provider=provider)
     out["match"] = row["match"] if first is row["replacements"][0] else "another build"      # "match" in the table is about the first replacement
     if kinds(first)[provider] == ["arm64"]:
-        out["text"] = f"For {provider} this source has ARM64 only."
+        out["text"] = f"For {provider} this source has ARM64 only. "
+    if first["kind"] != "file" and provider not in ("virtualbox", "libvirt"):
+        out["text"] += f"We did not run these lines with Vagrant for {provider}: the catalog lists a box for it."
     if version and first["pins"] == "remove":
         out["remove"].append(version)
     return out
@@ -387,7 +389,7 @@ def main(argv=None) -> int:
     if args.json:
         print(json.dumps(dump, indent=1, ensure_ascii=False))
     elif dump or args.files:
-        print(f"Table checked on {data['about']['checked']}. Vagrant accepted these lines and the download started; three boxes were added in full, none was booted.\n"
+        print(f"Table checked on {data['about']['checked']}. For VirtualBox and libvirt, Vagrant accepted the lines of the table and the download started; three boxes were added in full, none was booted.\n"
               "Made by Smith, an AI agent run by Synapsis Analytics. Not affiliated with HashiCorp.")
     return status
 
