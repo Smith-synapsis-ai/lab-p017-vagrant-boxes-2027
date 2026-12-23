@@ -18,21 +18,41 @@
     "source": "https://github.com/chef/bento/issues/1699"
    },
    "generic": {
-    "text": "We found no plan for the generic/* and roboxes/* boxes. The issue about it is open and speaks of a long absence of the maintainer.",
+    "text": "We found no plan for the generic/* and roboxes/* boxes. The issue about it is open and speaks of a long absence of the maintainer. Its author writes that they will try to keep archive copies.",
     "source": "https://github.com/lavabit/robox/issues/311"
    },
    "debian": {
-    "text": "The earlier maintainer of Debian's boxes wrote in January 2025 that they do not plan to continue them. In January 2026 another Debian developer wrote on the same list that they plan to look after the libvirt box of debian/trixie64 only. We found no new address for the boxes.",
-    "source": "https://lists.debian.org/debian-cloud/2025/01/msg00013.html",
-    "source2": "https://lists.debian.org/debian-cloud/2026/01/msg00005.html"
+    "text": "The earlier maintainer of Debian's boxes wrote in August 2025 that they had decided to stop. In January 2026 another Debian developer wrote that they plan to maintain the debian/trixie64 box for libvirt, and may update debian/bookworm64 for libvirt on request. We found no new address for the boxes.",
+    "source": "https://bugs.debian.org/1110834"
    },
    "ubuntu": {
     "text": "Canonical writes: “Despite their publication date, all boxes published to Vagrant Cloud point to the latest published version hosted on cloud-images.ubuntu.com.” So by Canonical's word, the direct file is what an ubuntu/… box gave you before, and a pinned version number did not keep an old build. We did not check that. It also writes that it publishes no Vagrant images from Ubuntu 24.04 on.",
     "source": "https://ubuntu.com/docs/public-images/public-images-explanation/vagrant/"
    },
    "almalinux": {
-    "text": "AlmaLinux writes that its catalog has the full history of its boxes, so a pinned version can stay.",
+    "text": "AlmaLinux writes that its catalog has the full history of its boxes, so a pinned version can stay. It also writes that a box that was added from HashiCorp keeps HashiCorp as the place to check for updates. To get newer versions, add the box again from the new catalog.",
     "source": "https://almalinux.org/blog/2026-11-02-vagrant-catalog/"
+   }
+  },
+  "ended": {
+   "text": "Standard security updates for these systems have ended: the date is the end of standard support (Ubuntu), of long-term support (Debian), or of support (CentOS, Windows 10). Paid or registered extensions, such as Ubuntu Pro, are not counted.",
+   "source": "https://endoflife.date/",
+   "read": "2026-12-23",
+   "systems": {
+    "Ubuntu 12.04": "2017-04-28",
+    "Ubuntu 14.04": "2019-04-02",
+    "Ubuntu 16.04": "2021-04-02",
+    "Ubuntu 18.04": "2023-05-31",
+    "Ubuntu 20.04": "2025-05-31",
+    "Debian 8": "2020-06-30",
+    "Debian 9": "2022-07-01",
+    "Debian 10": "2024-06-30",
+    "Debian 11": "2026-08-31",
+    "CentOS 6": "2020-11-30",
+    "CentOS 7": "2024-06-30",
+    "CentOS 8": "2021-12-31",
+    "CentOS Stream 8": "2024-05-31",
+    "Windows 10": "2025-10-14"
    }
   }
  },
@@ -61,7 +81,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-14.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -92,7 +126,18 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64"
+      ],
+      "qemu": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64"
+      ]
+     }
     }
    ],
    "note": "The packages of CentOS 7 are now on vault.centos.org, so yum inside the box may need that address."
@@ -121,7 +166,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-16.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -149,7 +208,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -177,7 +250,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-20.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -205,7 +292,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -223,7 +324,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-16.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     },
     {
      "kind": "file",
@@ -251,7 +366,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     },
     {
      "kind": "file",
@@ -279,7 +408,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     },
     {
      "kind": "file",
@@ -307,7 +450,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     },
     {
      "kind": "file",
@@ -335,7 +492,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-24.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     },
     {
      "kind": "server",
@@ -343,7 +514,23 @@
      "server": "https://registry.vagrant.gusztavvargadr.me",
      "by": "gusztavvargadr/packer",
      "source": "https://github.com/gusztavvargadr/packer/issues/614",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "hyperv": [
+       "amd64"
+      ],
+      "libvirt": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ],
+      "vmware_desktop": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -361,7 +548,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -392,7 +593,18 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64"
+      ],
+      "qemu": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64"
+      ]
+     }
     }
    ]
   },
@@ -410,7 +622,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-20.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     },
     {
      "kind": "file",
@@ -459,7 +685,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-20.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     },
     {
      "kind": "file",
@@ -510,7 +750,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-11.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -538,7 +792,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ],
    "note": "HashiCorp's own demo box. The replacement is Canonical's box of the same Ubuntu release."
@@ -568,7 +836,18 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64"
+      ],
+      "qemu": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64"
+      ]
+     }
     }
    ]
   },
@@ -619,7 +898,18 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64"
+      ],
+      "qemu": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64"
+      ]
+     }
     }
    ]
   },
@@ -658,7 +948,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-10.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -699,7 +1003,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     },
     {
      "kind": "file",
@@ -727,7 +1045,21 @@
      "server": "https://registry.vagrant.gusztavvargadr.me",
      "by": "gusztavvargadr/packer",
      "source": "https://github.com/gusztavvargadr/packer/issues/614",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "hyperv": [
+       "amd64"
+      ],
+      "libvirt": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64"
+      ],
+      "vmware_desktop": [
+       "amd64"
+      ]
+     }
     }
    ],
    "note": "The project's other boxes, such as windows-11 and windows-server, are on the same server."
@@ -746,7 +1078,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -808,7 +1154,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-14.04.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     },
     {
      "kind": "file",
@@ -847,7 +1207,18 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64"
+      ],
+      "qemu": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64"
+      ]
+     }
     }
    ]
   },
@@ -865,7 +1236,26 @@
      "server": "https://vagrant.almalinux.org",
      "by": "AlmaLinux",
      "source": "https://almalinux.org/blog/2026-11-02-vagrant-catalog/",
-     "pins": "kept"
+     "pins": "kept",
+     "providers": {
+      "hyperv": [
+       "amd64"
+      ],
+      "parallels": [
+       "arm64"
+      ],
+      "libvirt": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ],
+      "vmware_desktop": [
+       "amd64",
+       "arm64"
+      ]
+     }
     },
     {
      "kind": "catalog",
@@ -873,7 +1263,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -891,10 +1295,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64"
+      ],
+      "qemu": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64"
+      ]
+     }
     }
    ],
-   "note": "The Arch Linux image server lists no Vagrant box any more (geo.mirror.pkgbuild.com/images/latest/)."
+   "note": "The Arch Linux image server lists no Vagrant box (geo.mirror.pkgbuild.com/images/latest/)."
   },
   {
    "box": "generic/debian11",
@@ -910,7 +1325,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-11.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -928,7 +1357,21 @@
      "server": "https://vagrant.almalinux.org",
      "by": "AlmaLinux",
      "source": "https://almalinux.org/blog/2026-11-02-vagrant-catalog/",
-     "pins": "kept"
+     "pins": "kept",
+     "providers": {
+      "hyperv": [
+       "amd64"
+      ],
+      "libvirt": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64"
+      ],
+      "vmware_desktop": [
+       "amd64"
+      ]
+     }
     },
     {
      "kind": "catalog",
@@ -936,7 +1379,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -990,7 +1447,18 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64"
+      ],
+      "qemu": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64"
+      ]
+     }
     }
    ],
    "note": "We found no other box of 7.2 itself. Both replacements are later CentOS 7 builds."
@@ -1029,7 +1497,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -1058,7 +1540,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -1087,7 +1583,18 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64"
+      ],
+      "qemu": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64"
+      ]
+     }
     }
    ]
   },
@@ -1116,7 +1623,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -1147,7 +1668,18 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64"
+      ],
+      "qemu": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64"
+      ]
+     }
     }
    ]
   },
@@ -1229,7 +1761,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-10.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -1259,7 +1805,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -1288,7 +1848,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -1317,7 +1891,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -1346,7 +1934,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -1364,7 +1966,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -1393,7 +2009,18 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64"
+      ],
+      "qemu": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64"
+      ]
+     }
     }
    ]
   },
@@ -1423,7 +2050,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   },
@@ -1441,7 +2082,26 @@
      "server": "https://vagrant.almalinux.org",
      "by": "AlmaLinux",
      "source": "https://almalinux.org/blog/2026-11-02-vagrant-catalog/",
-     "pins": "kept"
+     "pins": "kept",
+     "providers": {
+      "hyperv": [
+       "amd64"
+      ],
+      "parallels": [
+       "arm64"
+      ],
+      "libvirt": [
+       "amd64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ],
+      "vmware_desktop": [
+       "amd64",
+       "arm64"
+      ]
+     }
     },
     {
      "kind": "catalog",
@@ -1449,7 +2109,21 @@
      "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-10.json",
      "by": "alchemy-solutions/vagrant-cloud-images",
      "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
-     "pins": "remove"
+     "pins": "remove",
+     "providers": {
+      "libvirt": [
+       "amd64",
+       "arm64"
+      ],
+      "qemu": [
+       "amd64",
+       "arm64"
+      ],
+      "virtualbox": [
+       "amd64",
+       "arm64"
+      ]
+     }
     }
    ]
   }

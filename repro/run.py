@@ -90,7 +90,7 @@ def run(case: dict) -> dict:
     env.update(VAGRANT_HOME=str(home), VAGRANT_CHECKPOINT_DISABLE="1", VAGRANT_NO_COLOR="1", LAB_BOX_FORMAT=case.get("format", "virtualbox"), **case.get("env", {}))
     if "config" in case:
         (work / "Vagrantfile").write_text(vagrantfile(case["config"]))
-        command = ["vagrant", "up", "--provider=lab", "--no-install-provider"]
+        command = ["vagrant", "up", *([case["machine"]] if "machine" in case else []), "--provider=lab", "--no-install-provider"]
     else:
         command = case["command"]
     want = case["expect"]["end"]
@@ -113,9 +113,12 @@ def run(case: dict) -> dict:
             os.killpg(proc.pid, signal.SIGKILL)
             proc.wait()
     text = clean(log.read_text(errors="replace"), work)
-    listed = ""
+    listed, system = "", None
     if want == "added" or case["group"] == "standin":
         listed = subprocess.run(["vagrant", "box", "list"], cwd=home, env=env, capture_output=True, text=True).stdout.strip()
+    for ovf in sorted((home / "boxes").glob("*/*/**/box.ovf")):      # which system is really in the box that was added
+        found = re.search(r'<VirtualSystem ovf:id="([^"]+)"', ovf.read_text(errors="replace"))
+        system = found[1] if found else None
     has_box = bool(listed) and "no installed boxes" not in listed.lower()
     if stopped:
         end = "downloading"
@@ -127,11 +130,13 @@ def run(case: dict) -> dict:
         end = "failed"
     shutil.rmtree(work, ignore_errors=True)
     out = {"id": case["id"], "group": case["group"], "at": started, "end": end, "status": None if stopped or timed_out else proc.returncode, "output": text}
-    out.update({k: case[k] for k in ("command", "config", "env", "format") if k in case})
+    out.update({k: case[k] for k in ("command", "config", "machine", "env", "format") if k in case})
     if want == "downloading":
         out.update(received=size, **half)
     if listed:
         out["box_list"] = listed
+    if system:
+        out["system_in_box"] = system
     out["wrong"] = [] if end == want else [f"ended: {end}, expected: {want}"]
     out["wrong"] += [f"missing text: {t}" for t in case["expect"].get("contains", []) if flat(t) not in flat(text)]
     return out
@@ -152,6 +157,13 @@ def replacement_cases(data: dict, checks: dict) -> list:
 
 def show(r: dict) -> None:
     print("WRONG" if r["wrong"] else "ok   ", r["id"], "|", r["end"], *[f"{k}={r[k]}" for k in ("received", "archive", "provider") if k in r], *r["wrong"], flush=True)
+    if "machine" in r:      # what the machine got, so that the log of the run shows it too
+        for line in r["output"].split("\n"):
+            if re.search(r"URL: |Adding box|Downloading: |Successfully added|different from|name: |version constraint|returned error|Failed to connect", line):
+                print("         ", line.strip(), flush=True)
+        for k in ("box_list", "system_in_box"):
+            if k in r:
+                print(f"          {k}: {r[k]}", flush=True)
 
 
 def main(out: str) -> int:

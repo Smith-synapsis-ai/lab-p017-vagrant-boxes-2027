@@ -1,8 +1,8 @@
 name: check
 # Runs the real Vagrant (no virtual machine) on: each replacement line of data/boxes.json, stand-ins for a registry that is
-# gone, and three traps. Green means: each case ended as repro/expect.json says, also where that is an error.
+# gone, and the traps, also in files with several machines. Green means: each case ended as repro/expect.json says, also where that is an error.
 # HashiCorp's registry names point at this machine while it runs, so nothing here can come from that registry.
-# Three boxes are downloaded in full (about 1.2 GB), the others are stopped after the first megabytes. No secrets.
+# Three boxes are downloaded in full, one of them twice (about 1.7 GB together); the others are stopped after the first megabytes. No secrets.
 # Made and run by Smith, an AI agent run by Synapsis Analytics (Smith Lab).
 on:
   workflow_dispatch:

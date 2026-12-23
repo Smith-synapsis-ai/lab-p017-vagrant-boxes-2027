@@ -1,7 +1,8 @@
 {
  "note": "Written on 23 December 2026 before the first run, from Vagrant's source (lib/vagrant/action/builtin/box_add.rb and templates/locales/en.yml). Changes after a run are listed in 'changed'. Each replacement line of data/boxes.json has the same expectation: Vagrant accepts it and the download starts.",
  "changed": [
-  "After run 51322574107 (94 cases, none against the expectation): the direct-file cases use ubuntu/trusty64, the most-named box, in place of ubuntu/xenial64. That file has the old box format without metadata.json, so adding it in full shows more."
+  "After run 51322574107 (94 cases, none against the expectation): the direct-file cases use ubuntu/trusty64, the most-named box, in place of ubuntu/xenial64. That file has the old box format without metadata.json, so adding it in full shows more.",
+  "After run 51326001977 (94 cases, none against the expectation): nine cases for a Vagrantfile with several machines (group machines). They were written before the run in which they first ran."
  ],
  "cases": [
   {
@@ -302,6 +303,191 @@
     "end": "downloading",
     "contains": [
      "Adding box 'almalinux/9' (v9.4.20240805)"
+    ]
+   }
+  },
+  {
+   "id": "machines-file-at-top",
+   "group": "machines",
+   "machine": "db",
+   "config": [
+    "config.vm.box = \"ubuntu/trusty64\"",
+    "config.vm.box_url = \"https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"almalinux/9\"",
+    "  db.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "end"
+   ],
+   "expect": {
+    "end": "added",
+    "contains": [
+     "Downloading: https://cloud-images.ubuntu.com/vagrant/trusty/",
+     "Successfully added box 'almalinux/9' (v0)"
+    ]
+   }
+  },
+  {
+   "id": "machines-file-at-top-fixed",
+   "group": "machines",
+   "machine": "db",
+   "config": [
+    "config.vm.box = \"ubuntu/trusty64\"",
+    "config.vm.box_url = \"https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"almalinux/9\"",
+    "  db.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "  db.vm.box_url = nil",
+    "end"
+   ],
+   "expect": {
+    "end": "downloading",
+    "contains": [
+     "URL: https://vagrant.almalinux.org/almalinux/9",
+     "Adding box 'almalinux/9' (v9.",
+     "Downloading: https://almalinux-cloud.s3.amazonaws.com/"
+    ]
+   }
+  },
+  {
+   "id": "machines-catalog-at-top",
+   "group": "machines",
+   "machine": "db",
+   "config": [
+    "config.vm.box = \"cloud-image/ubuntu-22.04\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"almalinux/8\"",
+    "  db.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "end"
+   ],
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "The box you're adding has a name different from the name you requested",
+     "Requested name: almalinux/8",
+     "Actual name: cloud-image/ubuntu-22.04"
+    ]
+   }
+  },
+  {
+   "id": "machines-catalog-at-top-fixed",
+   "group": "machines",
+   "machine": "db",
+   "config": [
+    "config.vm.box = \"cloud-image/ubuntu-22.04\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"almalinux/8\"",
+    "  db.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "  db.vm.box_url = nil",
+    "end"
+   ],
+   "expect": {
+    "end": "downloading",
+    "contains": [
+     "URL: https://vagrant.almalinux.org/almalinux/8",
+     "Adding box 'almalinux/8' (v8."
+    ]
+   }
+  },
+  {
+   "id": "machines-version-at-top",
+   "group": "machines",
+   "machine": "db",
+   "config": [
+    "config.vm.box = \"almalinux/9\"",
+    "config.vm.box_version = \"9.4.20240805\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"centos/7\"",
+    "  db.vm.box_url = \"https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VirtualBox.box\"",
+    "end"
+   ],
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "You specified a box version constraint with a direct box file path"
+    ]
+   }
+  },
+  {
+   "id": "machines-version-at-top-fixed",
+   "group": "machines",
+   "machine": "db",
+   "config": [
+    "config.vm.box = \"almalinux/9\"",
+    "config.vm.box_version = \"9.4.20240805\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"centos/7\"",
+    "  db.vm.box_url = \"https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VirtualBox.box\"",
+    "  db.vm.box_version = nil",
+    "end"
+   ],
+   "expect": {
+    "end": "downloading",
+    "contains": [
+     "Adding box 'centos/7' (v0)",
+     "Downloading: https://cloud.centos.org/centos/7/"
+    ]
+   }
+  },
+  {
+   "id": "machines-unknown-below-file",
+   "group": "machines",
+   "machine": "db",
+   "config": [
+    "config.vm.box = \"ubuntu/trusty64\"",
+    "config.vm.box_url = \"https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"kalilinux/rolling\"",
+    "  db.vm.box_url = nil",
+    "end"
+   ],
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "URL: https://vagrantcloud.com/kalilinux/rolling",
+     "could not be found or could not be accessed in the remote catalog."
+    ]
+   }
+  },
+  {
+   "id": "machines-unknown-below-server",
+   "group": "machines",
+   "machine": "db",
+   "config": [
+    "config.vm.box = \"almalinux/9\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"kalilinux/rolling\"",
+    "end"
+   ],
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "https://vagrant.almalinux.org/kalilinux/rolling",
+     "could not be found or could not be accessed in the remote catalog."
+    ]
+   }
+  },
+  {
+   "id": "machines-unknown-below-server-fixed",
+   "group": "machines",
+   "machine": "db",
+   "config": [
+    "config.vm.box = \"almalinux/9\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\"",
+    "config.vm.define \"db\" do |db|",
+    "  db.vm.box = \"kalilinux/rolling\"",
+    "  db.vm.box_server_url = nil",
+    "end"
+   ],
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "https://vagrantcloud.com/kalilinux/rolling",
+     "could not be found or could not be accessed in the remote catalog."
     ]
    }
   }
