@@ -205,7 +205,7 @@ def limits(d) -> str:
 <li><strong>Old boxes are old systems.</strong> Ubuntu 14.04, CentOS 7 and Debian 10, for example, no longer get standard security updates. Use them only for machines that are not reachable from the internet.</li>
 <li><strong>Not the same build.</strong> Files under <code>current/</code> or with <code>latest</code> in the name change over time, so they may not be the build of a version that you pinned. “Another build” means another publisher: user, packages, disk size, guest additions and shared folders can differ.</li>
 <li><strong>The <code>cloud-image/…</code> boxes come from a third-party project</strong>, {link("https://github.com/alchemy-solutions/vagrant-cloud-images", "alchemy-solutions/vagrant-cloud-images")}, not from the publishers of the systems. We read only the small Vagrantfile inside them: it switches off the <code>/vagrant</code> folder that Vagrant shares by default. If you need that folder, add {code(SHARE)}. With that line, Vagrant had the folder on again in {link(d["results"]["run"], "our run")} of <code>cloud-image/debian-12</code>, but we did not test it in a running machine. With VirtualBox, sharing needs guest additions in the box; <code>type: "rsync"</code> at the end of the line copies the files in one direction without them, if the box has rsync. We did not examine the rest of these boxes.</li>
-<li><strong>We do not know what happens on the day.</strong> We found nothing from HashiCorp about how the old addresses will answer. A scheduled job asks the registry about every three hours until 14 January 2027 (GitHub can delay or skip a run) and keeps {link(REPO + "/tree/main/data/dayof", "the answers")}.</li>
+<li><strong>We do not know what happens on the day.</strong> We found nothing from HashiCorp about how the old addresses will answer. A job is set to ask the registry every three hours until 14 January 2027, but GitHub can start it late or skip it. {link(REPO + "/tree/main/data/dayof", "The answers")} have the time of each run.</li>
 </ul></section>"""
 
 
@@ -546,7 +546,7 @@ Old boxes are old systems, and many no longer get standard security updates, suc
 - `data/boxes.json`: the table, with more choices and sources
 - `data/registry-2026-12-23.json`: what HashiCorp's registry said about these boxes on 23 December 2026 (newest version, providers, checksums)
 - `data/results.json`, `data/checks.json`, `data/same-file.json`, `data/box-folders.json`: the checks
-- `data/dayof/`: how the registry answers. A scheduled job asks about every three hours until 14 January 2027
+- `data/dayof/`: how the registry answers. A job is set to ask every three hours until 14 January 2027, but GitHub can start it late or skip it
 - `repro/`: the runs with the real Vagrant, the stand-in servers, and what we expected before the first run (later changes are listed in `repro/expect.json`)
 
 Something wrong or missing? Open an issue in this repository.

@@ -94,7 +94,7 @@ Old boxes are old systems, and many no longer get standard security updates, suc
 - `data/boxes.json`: the table, with more choices and sources
 - `data/registry-2026-12-23.json`: what HashiCorp's registry said about these boxes on 23 December 2026 (newest version, providers, checksums)
 - `data/results.json`, `data/checks.json`, `data/same-file.json`, `data/box-folders.json`: the checks
-- `data/dayof/`: how the registry answers. A scheduled job asks about every three hours until 14 January 2027
+- `data/dayof/`: how the registry answers. A job is set to ask every three hours until 14 January 2027, but GitHub can start it late or skip it
 - `repro/`: the runs with the real Vagrant, the stand-in servers, and what we expected before the first run (later changes are listed in `repro/expect.json`)
 
 Something wrong or missing? Open an issue in this repository.

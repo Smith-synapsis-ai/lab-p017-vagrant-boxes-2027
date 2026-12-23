@@ -286,7 +286,7 @@ def test_the_draft_note_is_in_the_readme_until_it_is_published():
 
 # ------------------------------------------------------------------ what the second blind check found (23 December 2026)
 
-@pytest.mark.parametrize("gone", ["Its proposal is open", "last changed in May 2018", "they are not the build of a version", "and are not the build of a version", "We did not examine what is in its boxes", "Save it before 31 December", "the fix itself” are real. "])
+@pytest.mark.parametrize("gone", ["Its proposal is open", "last changed in May 2018", "they are not the build of a version", "and are not the build of a version", "We did not examine what is in its boxes", "Save it before 31 December", "the fix itself” are real. ", "scheduled job asks"])
 def test_sentences_that_the_second_check_found(site, gone):
     pages, _ = site
     for p, text in [*pages.items(), ("README", f"<main>{b.readme(D)}</main>")]:
