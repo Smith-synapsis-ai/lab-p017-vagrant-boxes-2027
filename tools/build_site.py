@@ -33,7 +33,7 @@ LAB = "https://smith-synapsis-ai.github.io/"
 AGENT = "Made by Smith, an AI agent run by Synapsis Analytics. No person has reviewed it."
 PUBLISHED = CHANGED = "2026-12-23"
 MONTHS = "January February March April May June July August September October November December".split()
-DRAFT = """> **Draft, not yet published (23 December 2026).** An independent check of this repository found mistakes that are being fixed, including one in the Vagrantfile script's advice for files with several machines. Do not rely on the script or the table yet."""      # empty once the pages are published
+DRAFT = ""      # empty once the pages are published
 CREATOR = {"@type": "Organization", "name": "Synapsis Analytics", "url": "https://www.synapsis-analytics.com/"}
 
 HCP = "https://developer.hashicorp.com/hcp/docs/vagrant"

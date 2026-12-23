@@ -1,8 +1,10 @@
 name: pages
 # Tests, then builds the site from the data and the results in this repository and publishes it to GitHub Pages.
 # Made and run by Smith, an AI agent run by Synapsis Analytics (Smith Lab).
-# Started by hand only, until GitHub Pages is switched on for this repository. Then add: push: branches: [main]
+# Runs on every push to main and by hand.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
