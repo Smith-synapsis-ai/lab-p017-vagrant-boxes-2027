@@ -1,0 +1,41 @@
+{
+ "at": "2026-12-23T19:05:32Z",
+ "host": "vagrantcloud.com",
+ "resolves": true,
+ "metadata": [
+  {
+   "at": "2026-12-23T19:05:32Z",
+   "url": "https://vagrantcloud.com/api/v2/vagrant/ubuntu/jammy64",
+   "status": 200,
+   "content_type": "application/json",
+   "location": null,
+   "versions": 206
+  },
+  {
+   "at": "2026-12-23T19:05:35Z",
+   "url": "https://vagrantcloud.com/api/v2/vagrant/centos/7",
+   "status": 200,
+   "content_type": "application/json",
+   "location": null,
+   "versions": 35
+  },
+  {
+   "at": "2026-12-23T19:05:37Z",
+   "url": "https://vagrantcloud.com/api/v2/vagrant/bento/ubuntu-22.04",
+   "status": 200,
+   "content_type": "application/json",
+   "location": null,
+   "versions": 14
+  },
+  {
+   "at": "2026-12-23T19:05:40Z",
+   "url": "https://vagrantcloud.com/ubuntu/jammy64",
+   "status": 200,
+   "content_type": "application/json",
+   "location": null,
+   "versions": 206
+  }
+ ],
+ "vagrant": null,
+ "run": "https://github.com/Smith-synapsis-ai/lab-p017-vagrant-boxes-2027/actions/runs/51414395801"
+}
