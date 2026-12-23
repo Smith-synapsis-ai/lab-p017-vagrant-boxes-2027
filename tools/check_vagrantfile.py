@@ -220,6 +220,10 @@ def check(text: str, data: dict, provider: str = "virtualbox"):
     table = {r["box"].lower(): r for r in data["boxes"]}
     scopes, strings = read(text)
     results = [r for r in (judge(s, table, provider) for s in scopes) if r]
+    top = next((r for r in results if not r["machine"] and r["state"] == "replace"), None)
+    others = [r["machine"] for r in results if r["machine"] and r["state"] in ("none", "unknown")]
+    if top and others:
+        top["text"] = (top["text"] + " Careful: a setting at this level is also used by the machines below that do not have their own one: " + ", ".join(others) + ". Write these lines inside a machine's own block instead.").strip()
     return results, mentions(strings, results, table)
 
 

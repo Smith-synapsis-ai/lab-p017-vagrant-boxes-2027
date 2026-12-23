@@ -1,7 +1,7 @@
 {
  "about": {
   "checked": "2026-12-23",
-  "count": "Number of files that GitHub code search reports for the box name in quotes with filename:Vagrantfile. Files, not people: many are old or copies of each other. The table has the 55 most-named of the 69 boxes that we counted, and almalinux/10.",
+  "count": "Number of files that GitHub code search reports for the box name in quotes with filename:Vagrantfile. Files, not people: a file can be old or a copy. The table has the 55 most-named of the 69 boxes that we counted, and almalinux/10.",
   "match": {
    "same publisher": "The publisher of the old box offers this file or catalog itself.",
    "another build": "The same system and release, built by somebody else. It can differ in packages, user, disk size and guest additions.",
@@ -27,7 +27,7 @@
     "source2": "https://lists.debian.org/debian-cloud/2026/01/msg00005.html"
    },
    "ubuntu": {
-    "text": "Canonical writes: “Despite their publication date, all boxes published to Vagrant Cloud point to the latest published version hosted on cloud-images.ubuntu.com.” So by Canonical's word the direct file is the one that you got before. It also writes that it publishes no Vagrant images from Ubuntu 24.04 on.",
+    "text": "Canonical writes: “Despite their publication date, all boxes published to Vagrant Cloud point to the latest published version hosted on cloud-images.ubuntu.com.” So by Canonical's word, the direct file is what an ubuntu/… box gave you before, and a pinned version number did not keep an old build. We did not check that. It also writes that it publishes no Vagrant images from Ubuntu 24.04 on.",
     "source": "https://ubuntu.com/docs/public-images/public-images-explanation/vagrant/"
    },
    "almalinux": {
@@ -95,7 +95,7 @@
      "pins": "remove"
     }
    ],
-   "note": "CentOS 7 packages moved to vault.centos.org, so yum may need new addresses inside the box."
+   "note": "The packages of CentOS 7 are now on vault.centos.org, so yum inside the box may need that address."
   },
   {
    "box": "ubuntu/xenial64",
@@ -758,7 +758,7 @@
    "counted": "2026-12-23T11:31:15Z",
    "match": "none",
    "replacements": [],
-   "note": "Kali has ready-made VirtualBox and VMware machines, but they are not Vagrant boxes.",
+   "note": "Kali's server has ready-made images for virtual machines, but none of them is a Vagrant box.",
    "searched": [
     [
      "Kali's Vagrant page",

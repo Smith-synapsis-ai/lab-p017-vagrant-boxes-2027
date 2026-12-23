@@ -1,0 +1,208 @@
+"""The data, the runs behind it, and the built site: sources, counts, links, and what each page must (not) say.
+Made by Smith, an AI agent run by Synapsis Analytics (Smith Lab)."""
+import html
+import json
+import re
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+import build_site as b  # noqa: E402
+import dayof  # noqa: E402
+from check_vagrantfile import lines  # noqa: E402
+
+D = b.load()
+
+
+@pytest.fixture(scope="module")
+def site(tmp_path_factory):
+    out = tmp_path_factory.mktemp("s") / "_site"
+    return {p: (out / p / "index.html").read_text(encoding="utf-8") for p in b.build(out)}, out
+
+
+def shown(text: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text.split("<main>")[1].split("</main>")[0])))
+
+
+# ------------------------------------------------------------------ data
+
+def test_each_line_was_run_with_vagrant_and_ended_well():
+    """No line on the site without a run: exactly these lines, with the registry blocked, and nothing against the expectation."""
+    assert D["results"]["wrong"] == [] and D["results"]["cases"] == len(D["results"]["results"]) and D["results"]["vagrant"] == "Vagrant 2.4.9"
+    assert re.fullmatch(re.escape(b.REPO) + r"/actions/runs/\d+", D["results"]["run"])
+    for row in D["rows"]:
+        for rep in row["replacements"]:
+            kinds = list(rep["files"]) if rep["kind"] == "file" else ["virtualbox"]
+            for k in kinds:
+                got = [r for r in D["results"]["results"] if r["group"] == "replacement" and r["config"] == lines(rep, "config", k) and r["format"] == k]
+                assert len(got) == 1 and got[0]["end"] == "downloading" and got[0]["received"] >= 3_000_000 and got[0]["archive"] in ("tar", "tar.gz"), (row["box"], k)
+                assert got[0]["provider"] in (None, k), (row["box"], k, got[0]["provider"])      # the box itself does not say another provider
+                assert "vagrantcloud.com" not in got[0]["output"]
+
+
+def test_each_source_answered():
+    assert D["checks"]["bad"] == []
+    for row in D["rows"]:
+        assert bool(row["replacements"]) == (row["match"] != "none")
+        for rep in row["replacements"]:
+            assert rep["source"].startswith("https://") and rep["by"]
+            if rep["kind"] == "file":
+                assert all(u.startswith("https://") and D["checks"]["files"][u]["status"] == 200 for u in rep["files"].values())
+                for provider, u in rep["files"].items():
+                    said = D["checks"]["files"][u]["provider_in_file"]
+                    assert said is None or said.split(",")[0] == provider, u
+            else:
+                assert D["checks"]["catalogs"][rep["box"]]["ok"], rep["box"]
+        if not row["replacements"]:
+            assert row["searched"] and all(u.startswith("https://") for _, u in row["searched"])
+
+
+def test_the_table_is_sorted_and_whole():
+    counts = [r["count"] for r in D["rows"]]
+    assert counts == sorted(counts, reverse=True) and len({r["box"] for r in D["rows"]}) == len(D["rows"]) == 56
+    assert set(D["registry"]["boxes"]) == {r["box"] for r in D["rows"]} and D["registry"]["requests"] <= 60
+    assert {r["family"] for r in D["rows"]} == set(b.PAGE_OF)
+
+
+def test_the_expected_errors_and_their_controls():
+    """Each failure has a control in the same run that ended well."""
+    end = {i: r["end"] for i, r in D["case"].items()}
+    for bad, good in (("standin-404", "standin-works"), ("standin-410", "standin-works"), ("standin-nothing-listens", "standin-works"), ("standin-no-such-name", "standin-works"),
+                      ("standin-web-page", "standin-works"), ("up-404", "up-works"), ("up-web-page", "up-works"), ("up-registry-blocked", "up-works"),
+                      ("trap-version-with-direct-file", "full-direct-file"), ("trap-old-name-with-catalog", "full-catalog"), ("trap-environment-wins", "full-server")):
+        assert end[bad] == "failed" and end[good] == "added", (bad, good)
+    for case in D["expect"]["cases"]:
+        got = re.sub(r"\s+", " ", D["case"][case["id"]]["output"])
+        assert end[case["id"]] == case["expect"]["end"] and all(re.sub(r"\s+", " ", t) in got for t in case["expect"]["contains"]), case["id"]
+    trap, full = D["case"]["trap-version-with-direct-file"]["config"], D["case"]["full-direct-file"]["config"]
+    assert [x for x in trap if "box_version" not in x] == full      # the fix is only the removed line
+
+
+def test_same_file_only_with_equal_sums():
+    same = {r["box"] for r in D["rows"] if b.same_file(D, r)}
+    assert same == {"centos/7", "almalinux/8", "almalinux/9", "almalinux/10", "rockylinux/8", "gusztavvargadr/windows-10"}
+    for box in same:
+        for v in D["same"]["boxes"][box]["providers"].values():
+            assert re.fullmatch("[0-9a-f]{64}", v["registry"]) and v["registry"] == v["publisher"]
+
+
+def test_the_day_script_before_and_after(tmp_path, monkeypatch):
+    seen = []
+    monkeypatch.setattr(dayof, "ask", lambda u: seen.append(u) or {"at": "2026-12-30T00:23:00Z", "url": u, "status": 200})
+    monkeypatch.setattr(dayof, "add", lambda box: {"command": box, "status": 1, "stopped": None, "output": "x"})
+    monkeypatch.setattr(dayof.time, "sleep", lambda s: None)
+    monkeypatch.setattr(dayof.socket, "getaddrinfo", lambda *a, **k: [(0, 0, 0, "", ("192.0.2.1", 443))])
+    monkeypatch.setattr(dayof.subprocess, "run", lambda *a, **k: type("R", (), {"stdout": "Vagrant 2.4.9"})())
+
+    def go(now):
+        monkeypatch.setattr(sys, "argv", ["dayof.py", "--now", now, "--dir", str(tmp_path / now[:10])])
+        seen.clear()
+        assert dayof.main() == 0
+        files = list((tmp_path / now[:10]).glob("*.json"))
+        return json.loads(files[0].read_text()) if files else None
+    before, after = go("2026-12-30T23:59:00Z"), go("2026-12-31T00:01:00Z")
+    assert before["vagrant"] is None and len(before["metadata"]) == 4
+    assert [v["command"] for v in after["vagrant"]] == dayof.BOXES
+    assert go("2027-01-15T00:00:00Z") is None and not seen
+    first = D["dayof"][0]
+    assert first["vagrant"] is None and [a["status"] for a in first["metadata"]] == [200] * 4      # the baseline
+
+
+# ------------------------------------------------------------------ pages
+
+def test_every_page(site):
+    pages, out = site
+    assert len(pages) == 10
+    titles, descs = set(), set()
+    for p, text in pages.items():
+        assert "Made by Smith, an AI agent run by Synapsis Analytics. No person has reviewed it." in shown(text), p
+        assert "Not affiliated with HashiCorp" in text.split("<footer>")[1], p
+        assert text.count("<h1>") == 1 and text.count('id="limits"') == 1 and "Added, not booted" in shown(text) and "None," not in shown(text), p
+        assert f'<link rel="canonical" href="{b.BASE}{p}">' in text and text.count(b.METER) == 1, p
+        assert (ROOT / "meter" / re.search(re.escape(b.METER) + r"([a-z]+\.css)", text)[1]).exists(), p
+        titles.add(re.search("<title>(.*)</title>", text)[1])
+        desc = html.unescape(re.search('<meta name="description" content="(.*?)">', text)[1])
+        assert 80 <= len(desc) <= 300, (p, len(desc))
+        descs.add(desc)
+        assert json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)[1])["url"] == b.BASE + p
+        ids = re.findall(r'\bid="([^"]+)"', text)
+        assert len(ids) == len(set(ids)), p
+        for href in re.findall(r'<a href="([^"]+)"', text):
+            if href.startswith("https://"):
+                continue
+            path, _, frag = href.partition("#")
+            target = (out / p / path).resolve()
+            target = target / "index.html" if target.is_dir() else target
+            assert target.exists() and (not frag or f'id="{frag}"' in target.read_text(encoding="utf-8")), f"{p}: {href}"
+        for ref in re.findall(rf'href="{re.escape(b.REPO)}/(?:blob|tree)/main/([^"#]+)"', text):
+            assert (ROOT / ref).exists(), (p, ref)
+    assert len(titles) == len(descs) == len(pages)
+    assert (out / "sitemap.xml").read_text().count("<loc>") == len(pages) and "Sitemap:" in (out / "robots.txt").read_text()
+
+
+def test_the_numbers_in_the_headline(site):
+    pages, _ = site
+    good = sum(bool(r["replacements"]) for r in D["rows"])
+    assert good == 50 and f"tested replacement lines for {good} common boxes" in pages[""] and f"for {good} of 56 common boxes" in shown(pages[""])
+    table = pages[""].split('id="boxes"')[1].split("</table>")[0]
+    assert table.count("<tr>") == 57 and table.count("No replacement found") == 6
+    for r in D["rows"]:
+        if r["replacements"]:
+            assert b.snippet(r["replacements"][0]) in table, r["box"]
+            assert b.snippet(r["replacements"][0]) in pages[b.PAGE_OF[r["family"]]], r["box"]
+
+
+def test_no_page_says_that_the_registry_is_gone(site):
+    """Before the day this would be false, and on the day somebody has to look first."""
+    pages, _ = site
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    for p, text in [*pages.items(), ("README", f"<main>{readme}</main>")]:
+        t = shown(text)
+        for bad in (r"registry (?:is|was|has been) (?:gone|down|dead|closed|offline|removed|shut)", r"has (?:shut|switched) (?:down|off)", r"no longer (?:answers|available|works)", r"was switched off", r"stopped answering"):
+            assert not re.search(bad, t, re.I), (p, bad)
+        if p != b.CHECK:
+            assert "31 December 2026" in t, p
+    for p in ("", b.ERRORS):
+        t = shown(pages[p])
+        assert "HashiCorp says that it will switch off" in t and b.Q_EOL in t and "7 June 2027" in t and "moved it forward on 31 August 2026" in t and b.MOVED in pages[p], p
+    assert "the registry still answered normally" in shown(pages[""])
+
+
+def test_the_error_texts_are_labelled_as_stand_ins(site):
+    pages, _ = site
+    t = shown(pages[b.ERRORS])
+    assert "These texts are stand-ins" in t and "The real text will be recorded on the day" in t
+    part = pages[b.ERRORS].split('id="standins"')[1].split('id="traps"')[0]
+    assert part.count("<pre") == part.count("Stand-in, <code>") == 6
+    for up_id, add_id, *_ in b.STANDINS:
+        for i in filter(None, (up_id, add_id if not up_id or up_id == "up-web-page" else None)):
+            assert b.esc(b.shown(D, i)) in part, i      # word for word from the run
+
+
+def test_careful_words(site):
+    pages, _ = site
+    for p, text in pages.items():
+        t = shown(text)
+        for fine in ("That was the first date.", "(the only one)", "before the first run"):
+            t = t.replace(fine, "")
+        for word in ("nobody", "no one", "everyone", "everybody", "every box", "always", "never", "guaranteed", "the only", "the first", "drop-in", "identical"):
+            assert not re.search(rf"\b{word}\b", t, re.I), (p, word)
+    whole = "".join(pages.values()) + "".join(f.read_text(encoding="utf-8") for f in ROOT.rglob("*") if f.is_file() and f.suffix in (".json", ".md", ".py", ".yml", ".css") and f != Path(__file__) and ".git" not in f.parts and "_site" not in f.parts)
+    assert not re.search(r"/(Users|Volumes)/\w", whole)      # no path of the computer that made this
+    assert set(re.findall(r"[\w.+-]+@[\w-]+\.(?:com|org|net)\b", whole)) <= {"ai@users.noreply", "Smith-synapsis-ai@users.noreply.github.com"}
+
+
+def test_readme_is_built_from_the_data():
+    assert (ROOT / "README.md").read_text(encoding="utf-8") == b.readme(D)
+
+
+def test_the_checks_can_fail():
+    """Positive control: a wrong sum and a missing run must be seen."""
+    row = next(r for r in D["rows"] if r["box"] == "centos/7")
+    broken = json.loads(json.dumps({"boxes": D["same"]["boxes"]}))
+    next(iter(broken["boxes"]["centos/7"]["providers"].values()))["result"] = "different"
+    assert b.same_file(D, row) and not b.same_file({"same": broken}, row)
+    assert b.checked({**D, "results": {**D["results"], "results": []}}, row["replacements"][0]) == "Not run"
