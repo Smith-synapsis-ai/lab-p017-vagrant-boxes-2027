@@ -77,10 +77,12 @@ def test_the_expected_errors_and_their_controls():
     for case in D["expect"]["cases"]:
         got = re.sub(r"\s+", " ", D["case"][case["id"]]["output"])
         assert end[case["id"]] == case["expect"]["end"] and all(re.sub(r"\s+", " ", t) in got for t in case["expect"]["contains"]), case["id"]
-    for bad in ("machines-file-at-top", "machines-catalog-at-top", "machines-version-at-top"):
-        assert end[bad] == ("added" if "file" in bad else "failed") and end[bad + "-fixed"] == "downloading", bad
+    for bad in ("machines-file-at-top", "machines-catalog-at-top", "machines-version-at-top", "machines-same-variable", "machines-same-variable-top", "machines-own-version-below-file"):
+        assert end[bad] == ("added" if bad == "machines-file-at-top" else "failed") and end[bad + "-fixed"] == "downloading", bad
         broken, fixed = D["case"][bad]["config"], D["case"][bad + "-fixed"]["config"]
-        assert [x for x in fixed if not x.endswith("= nil")] == broken and len(fixed) == len(broken) + 1      # the fix is only the added line
+        assert len(fixed) == len(broken) + 1 and any(fixed[:i] + fixed[i + 1:] == broken for i in range(len(fixed))), bad      # the fix is only the added line
+    assert D["case"]["machines-same-variable"]["config"] == D["case"]["machines-same-variable-control"]["config"] and end["machines-same-variable-control"] == "downloading"
+    assert end["windows-newest-version"] == "downloading" and end["windows-other-version"] == "failed"
     wrong_box = D["case"]["machines-file-at-top"]
     assert "almalinux/9" in wrong_box["box_list"] and "trusty" in wrong_box["system_in_box"] and wrong_box["status"] == 0      # the wrong system, and no error
     trap, full = D["case"]["trap-version-with-direct-file"]["config"], D["case"]["full-direct-file"]["config"]
@@ -115,6 +117,18 @@ def test_the_day_script_before_and_after(tmp_path, monkeypatch):
     assert go("2027-01-15T00:00:00Z") is None and not seen
     first = D["dayof"][0]
     assert first["vagrant"] is None and [a["status"] for a in first["metadata"]] == [200] * 4      # the baseline
+
+
+def test_the_vagrant_folder():
+    """In each cloud-image file the folder is off; with the reader's line, Vagrant has it on again."""
+    off, on = D["case"]["full-catalog"], D["case"]["full-direct-file"]
+    assert (off["folder"], off["again"], off["folder_again"], on["folder"]) == ("off", [b.SHARE], "shared", "shared")
+    files = D["folders"]["files"]
+    cloud = [f for f in files if f["box"].startswith("cloud-image/")]
+    assert len(cloud) == 108 and {f["folder"] for f in cloud} == {"off"} and {f["folder"] for f in files} == {"off", "rsync", "default", "unread"}
+    used = {rep["box"] for r in D["rows"] for rep in r["replacements"] if rep["kind"] == "catalog"}
+    assert used == {f["box"] for f in cloud}
+    assert {f["url"] for f in files} == set(D["checks"]["files"]) | {x["url"] for cat in D["checks"]["catalogs"].values() for x in cat["files"].values()}
 
 
 # ------------------------------------------------------------------ pages
@@ -268,3 +282,30 @@ def test_sentences_that_were_wrong_or_too_strong(site, gone):
 
 def test_the_draft_note_is_in_the_readme_until_it_is_published():
     assert bool(b.DRAFT) == ("Draft, not yet published" in (ROOT / "README.md").read_text(encoding="utf-8"))
+
+
+# ------------------------------------------------------------------ what the second blind check found (23 December 2026)
+
+@pytest.mark.parametrize("gone", ["Its proposal is open", "last changed in May 2018", "they are not the build of a version", "and are not the build of a version", "We did not examine what is in its boxes", "Save it before 31 December", "the fix itself” are real. "])
+def test_sentences_that_the_second_check_found(site, gone):
+    pages, _ = site
+    for p, text in [*pages.items(), ("README", f"<main>{b.readme(D)}</main>")]:
+        assert gone not in shown(text), p
+
+
+def test_the_switched_off_folder_is_on_the_pages(site):
+    pages, _ = site
+    for p, text in pages.items():
+        assert "it switches off the /vagrant folder that Vagrant shares by default" in shown(text) and b.SHARE in shown(text) and "we did not test it in a running machine" in shown(text), p
+    assert "switch off the `/vagrant` folder" in b.readme(D) and b.SHARE in b.readme(D)
+    for r in D["rows"]:
+        section = pages[b.PAGE_OF[r["family"]]].split(f'<h2 id="{b.anchor(r["box"])}">')[1].split("<h2")[0]
+        assert section.count("This box switches off the") == sum(rep["kind"] == "catalog" for rep in r["replacements"]), r["box"]
+        first = next(iter(r["replacements"]), None)
+        copies = first and first["kind"] == "file" and r["match"] == "another build" and d_folder(first) == "rsync"
+        assert ("in one direction, made when the machine starts" in section) == bool(copies), r["box"]
+    assert sum(r["replacements"][0]["kind"] == "catalog" for r in D["rows"] if r["replacements"]) == 18
+
+
+def d_folder(rep):
+    return D["folder"][rep["files"]["virtualbox"]]

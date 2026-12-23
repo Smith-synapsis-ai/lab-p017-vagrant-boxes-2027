@@ -4,7 +4,7 @@
   "count": "Number of files that GitHub code search reports for the box name in quotes with filename:Vagrantfile. Files, not people: a file can be old or a copy. The table has the 55 most-named of the 69 boxes that we counted, and almalinux/10.",
   "match": {
    "same publisher": "The publisher of the old box offers this file or catalog itself.",
-   "another build": "The same system and release, built by somebody else. It can differ in packages, user, disk size and guest additions.",
+   "another build": "The same system and release, built by somebody else. It can differ in packages, user, disk size, guest additions and shared folders.",
    "none": "We found no replacement to download."
   },
   "kinds": {
@@ -14,7 +14,7 @@
   },
   "publishers": {
    "bento": {
-    "text": "The bento project had not decided on a new home when we looked. Its proposal is open.",
+    "text": "The bento project had not decided on a new home when we looked. A user's proposal for one is open.",
     "source": "https://github.com/chef/bento/issues/1699"
    },
    "generic": {
@@ -1691,7 +1691,7 @@
    "counted": "2026-12-23T11:32:07Z",
    "match": "none",
    "replacements": [],
-   "note": "The project's repository was last changed in May 2018.",
+   "note": "The newest commit in the project's repository is from March 2018.",
    "searched": [
     [
      "the project's repository",

@@ -249,6 +249,143 @@ def test_a_server_of_our_table_has_only_its_own_boxes():
     assert r["state"] == "replace" and "box_url" in r["lines"][1]
 
 
+# ------------------------------------------------------------------ one variable name for several blocks, and where a block ends
+
+def seen(text):
+    """What the script reads: {machine: its own box}, and whether it is unsure."""
+    scopes, _, doubt = c.read(text)
+    return {s.name: s.own["box"]["value"] for s in scopes if "box" in s.own}, doubt
+
+
+def test_two_machines_with_the_same_variable_name():
+    """config.vm.define "web" do |config|: after its end, config means the top again. Real Vagrant asked HashiCorp's registry for db."""
+    web, db = check(body(CASES["machines-same-variable"]["config"]))[0]
+    assert (web["machine"], web["state"]) == ("web", "ok") and (db["machine"], db["state"]) == ("db", "replace")
+    assert db["lines"] == [x.strip() for x in CASES["machines-same-variable-fixed"]["config"][5:7]]
+    assert [r["state"] for r in check(body(CASES["machines-same-variable-fixed"]["config"]))[0]] == ["ok", "ok"]
+
+
+def test_a_line_at_the_top_below_a_block_with_the_same_variable_name():
+    top, web = check(body(CASES["machines-same-variable-top"]["config"]))[0]
+    assert (top["machine"], top["box"], top["state"]) == ("", "ubuntu/jammy64", "replace") and (web["machine"], web["state"]) == ("web", "ok")
+    assert top["lines"] == CASES["machines-same-variable-top-fixed"]["config"][4:6] and "Careful" not in top["text"]
+
+
+def test_the_exit_status_for_a_reused_name(tmp_path):
+    f = tmp_path / "Vagrantfile"
+    for case, status in (("machines-same-variable", 1), ("machines-same-variable-top", 1), ("machines-same-variable-fixed", 0), ("machines-same-variable-top-fixed", 0)):
+        f.write_text(body(CASES[case]["config"]))
+        assert run(str(f)).returncode == status, case
+
+
+def test_machines_with_the_same_name_are_not_below_each_other():
+    text = "".join(f'  config.vm.define "{n}" do |config|\n    config.vm.box = "{b}"\n  end\n' for n, b in (("a", "ubuntu/jammy64"), ("b", "almalinux/9"), ("d", "centos/7")))
+    results = check('Vagrant.configure("2") do |config|\n' + text + "end\n")[0]
+    assert [r["machine"] for r in results] == ["a", "b", "d"] and not any("Careful" in r["text"] or "nil" in str(r["lines"]) for r in results)
+
+
+INNER = [      # code inside the block of a machine that has an end, a } or a word that looks like one
+    ['config.vm.provision "shell", inline: <<-SHELL', "cat > /etc/nginx/x.conf <<EOF", "server {", "}", "EOF", "if [ -f x ]; then", "  echo end", "fi", "end", "SHELL"],
+    ["$s = <<SCRIPT", "for i in 1 2; do", "done", "}", "SCRIPT"],
+    ["if ENV['X']", "  config.vm.hostname = 'x' if true", "else", "  x = 1", "end"],
+    ["settings = {", "  if: 1,", "  'end' => { :do => 2 }", "}"],
+    ["while x < 3 do", "  x += 1", "end"],
+    ["[1, 2].each { |n| puts n }", "y = if true then 1 else 2 end"],
+    ['config.vm.provider "virtualbox" do |config|', "  config.memory = 1024 unless false", "end"],
+    ["=begin", "end", "=end", "puts 'do' # end"],
+]
+
+
+@pytest.mark.parametrize("inner", INNER)
+@pytest.mark.parametrize("style", ["indented", "flat"])
+def test_the_end_of_a_block_is_found(inner, style):
+    lines = ['Vagrant.configure("2") do |config|', '  config.vm.define "web" do |config|', *("    " + x if x.strip() not in ("=begin", "=end", "SCRIPT", "}") else x for x in inner), '    config.vm.box = "centos/7"', "  end",
+             '  config.vm.box = "ubuntu/jammy64"', '  config.vm.define "db" do |config|', '    config.vm.box = "almalinux/8"', "  end", "end"]
+    text = "\n".join(x.strip() if style == "flat" else x for x in lines) + "\n"
+    assert seen(text) == ({"web": "centos/7", "": "ubuntu/jammy64", "db": "almalinux/8"}, False)
+
+
+def test_when_the_ends_do_not_come_out_even():
+    """A string over several lines hides an if. Then the indentation decides, and a file with a reused name is not called fine."""
+    odd = """Vagrant.configure("2") do |config|
+  config.vm.define "web" do |NAME|
+    NAME.vm.box = "almalinux/9"
+    NAME.vm.box_server_url = "https://vagrant.almalinux.org"
+    NAME.vm.provision "shell", inline: "
+      if [ -f x ]; then echo; fi
+    "
+  end
+  config.vm.define "db" do |NAME|
+    NAME.vm.box = "almalinux/8"
+  end
+end
+"""
+    assert seen(odd.replace("NAME", "config")) == ({"web": "almalinux/9", "db": "almalinux/8"}, True)
+    results = check(odd.replace("NAME", "config"))[0]
+    assert [r["state"] for r in results] == ["unclear", "replace"] and all("check by hand" in r["text"] for r in results)
+    assert seen(odd.replace("NAME", "node")) == ({"web": "almalinux/9", "db": "almalinux/8"}, False)      # node means nothing outside its block
+    flat = "\n".join(x.strip() for x in odd.replace("NAME", "config").splitlines())
+    assert seen(flat)[1] and all(r["state"] != "ok" for r in check(flat)[0])
+    early = flat.replace('config.vm.define "web"', 'config.vm.provider "virtualbox" do |v|\nv.memory = 1024\nend\nconfig.vm.define "web"')      # this end closes too much
+    assert seen(early)[1] and all(r["state"] != "ok" for r in check(early)[0])
+
+
+# ------------------------------------------------------------------ versions: what Vagrant really does with them
+
+def test_a_machine_with_its_own_version_stops():
+    """Below a .box file at the top, Vagrant stops for a machine with a box_version, and stores the wrong box for one without."""
+    text = wrap('config.vm.box = "ubuntu/trusty64"', 'config.vm.define "db" do |db|', '  db.vm.box = "almalinux/9"', '  db.vm.box_version = "9.4.20240805"', "end")
+    why = " ".join(check(text)[0][1]["why"])
+    assert "Vagrant then stops, because a direct .box file has no version, and line 5 asks for one." in why and "without an error" not in why
+    assert "without an error" in " ".join(check(text.replace('  db.vm.box_version = "9.4.20240805"\n', ""))[0][1]["why"])
+    broken = CASES["machines-own-version-below-file"]
+    r = check(body(broken["config"]))[0][1]
+    assert broken["expect"]["end"] == "failed" and (r["state"], r["lines"]) == ("inherits", ["db.vm.box_url = nil"]) and "Vagrant then stops" in r["why"][0]
+    assert [r["state"] for r in check(body(CASES["machines-own-version-below-file-fixed"]["config"]))[0]] == ["ok", "ok"]
+
+
+def test_a_version_line_that_goes_does_not_stop_vagrant():
+    """The version stands at the top, and our advice removes it. After that, a machine without box_url = nil gets the wrong box silently."""
+    text = wrap('config.vm.box = "ubuntu/trusty64"', 'config.vm.box_version = "20191107.0.0"', 'config.vm.define "db" do |db|', '  db.vm.box = "kalilinux/rolling"', "end")
+    assert "without an error" in " ".join(check(text)[0][1]["why"])
+
+
+def test_a_pinned_version_at_a_server_with_one_version():
+    """Vagrant took the version that the server has (case windows-newest-version) and refused another one."""
+    for case in ("windows-newest-version", "windows-other-version"):
+        text = c.explain(one(wrap(*CASES[case]["config"][:2])), "Vagrantfile", DATA["about"])
+        assert "Remove the line, unless it names that version." in text and "would not be found" not in text
+    assert "would not be found" in c.explain(one(wrap('config.vm.box = "bento/debian-12"', 'config.vm.box_version = "202309.08.0"')), "Vagrantfile", DATA["about"])
+
+
+# ------------------------------------------------------------------ boxes that are a replacement themselves, and /vagrant
+
+def test_a_box_that_we_use_as_a_replacement():
+    rows = {r["box"] for r in DATA["boxes"]}
+    own = {rep["box"]: rep for r in DATA["boxes"] for rep in r["replacements"] if rep["box"] not in rows}
+    assert "cloud-image/ubuntu-22.04" in own
+    for box, rep in own.items():
+        r = one(wrap(f'config.vm.box = "{box}"', 'config.vm.box_version = "1.0"'))
+        assert (r["state"], r["match"], r["lines"]) == ("replace", "same publisher", c.lines(rep)), box
+        assert "unless it names" in c.explain(r, "Vagrantfile", DATA["about"]) or rep["kind"] == "file"
+
+
+def test_another_box_of_an_owner_with_a_server():
+    r = one(wrap('config.vm.box = "gusztavvargadr/windows-11"'))
+    assert r["state"] == "unknown" and "https://registry.vagrant.gusztavvargadr.me" in r["text"] and "We did not check whether this one is there" in r["text"]
+    assert "server" not in one(wrap('config.vm.box = "someone/special-box"'))["text"]
+
+
+def test_the_switched_off_folder_is_said():
+    for row in DATA["boxes"]:
+        r = one(wrap(f'config.vm.box = "{row["box"]}"'))
+        if r["state"] == "replace":
+            text = c.explain(r, "Vagrantfile", DATA["about"])
+            assert ('These boxes switch off the /vagrant folder. If you need it, add: config.vm.synced_folder ".", "/vagrant"' in text) == (r["first"]["kind"] == "catalog"), row["box"]
+    results = check(wrap('config.vm.define "x" do |node|', '  node.vm.box = "bento/debian-12"', "end"))[0]
+    assert 'add: node.vm.synced_folder ".", "/vagrant"' in c.explain(results[0], "Vagrantfile", DATA["about"])
+
+
 # ------------------------------------------------------------------ --provider
 
 def test_the_label_belongs_to_the_line_that_is_shown():

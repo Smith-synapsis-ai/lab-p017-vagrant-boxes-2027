@@ -199,7 +199,8 @@ def read(text: str, by_indentation: bool = False) -> tuple[list[Scope], list[tup
             elif "Vagrant.configure" in line or "Vagrant::Config" in line:
                 for a in args:
                     names[a] = top
-            reused = reused or any(meant and names[a] is not meant for a, meant in before)
+            around = {name for b in opened if b[2] is not before for name, _ in b[2]}
+            reused = reused or any(meant and names[a] is not meant and (meant is top or a in around) for a, meant in before)
         rest = line[block.end():] if block else line
         for part in re.split(r";(?=\s*\w+\.vm\.)", rest):
             m = ASSIGN.search(part)
@@ -394,7 +395,7 @@ def explain(result: dict, path: str, about: dict) -> str:
         if result["others"]:
             body.append("Another choice: " + "; ".join(f"{r['box']} from {r['by']}" for r in result["others"]) + ".")
         if result["match"] == "another build":
-            body.append("Not the same build: user, packages, disk size and guest additions can differ.")
+            body.append("Not the same build: user, packages, disk size, guest additions and shared folders can differ.")
         if first["kind"] == "catalog":
             var = result["scope"].get("box")["var"]
             body.append(f"These boxes switch off the /vagrant folder. If you need it, add: {var}.vm.{FOLDER}")
