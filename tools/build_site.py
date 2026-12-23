@@ -221,7 +221,7 @@ def row_by(d, box):
 
 
 def snippet(rep, provider="virtualbox") -> str:
-    return pre("\n".join(lines(rep, "config", provider)))
+    return pre("\n".join(lines(rep, "config", provider)), "wrap")
 
 
 def date_note() -> str:
@@ -252,7 +252,7 @@ def home_page(d) -> str:
 {snippet(trusty)}
 <p><strong><code>centos/7</code></strong> (<a href="centos/">more CentOS</a>): the file from CentOS's own server.</p>
 {snippet(seven)}
-<p><strong><code>bento/…</code>, <code>generic/…</code> and <code>debian/…</code></strong>: we found no new address from these publishers. This is another build of the same system, from the cloud-image project. The name must change too.</p>
+<p><strong><code>bento/…</code>, <code>generic/…</code> and <code>debian/…</code></strong>: we found no new address from these publishers. For <code>bento/ubuntu-22.04</code>, this is another build of the same system, from the cloud-image project. The name changes too. <a href="#table">The table</a> has the line for the others.</p>
 {snippet(bento)}
 <p><strong><code>almalinux/…</code></strong>: the same boxes, from AlmaLinux's own server.</p>
 {snippet(alma)}
@@ -326,7 +326,8 @@ def box_section(d, r) -> str:
             out.append(f"<li>{round(f['bytes'] / 1e6):,} MB, last changed on the server: {esc(' '.join(f['modified'].split()[1:4]))}.</li>")
         else:
             c = d["checks"]["catalogs"][rep["box"]]
-            out.append(f"<li>Newest version in the catalog: {esc(c['newest'])}{" (the only one)" if c["versions"] == 1 else f", of {c['versions']} versions"}.</li>")
+            many = " (the only one)" if c["versions"] == 1 else f", of {c['versions']} versions"
+            out.append(f"<li>Newest version in the catalog: {esc(c['newest'])}{many}.</li>")
         if not i:
             out.append(same_line(d, r))
         out.append(f"<li>{'Remove' if rep['pins'] == 'remove' else 'You can keep'} <code>config.vm.box_version</code>, if you have it" + (": a direct file has no version." if rep["kind"] == "file" else ": the version numbers are not the old ones." if rep["pins"] == "remove" and rep["box"] != r["box"] else ": this server has only recent versions." if rep["pins"] == "remove" else ": this server has the old versions too, AlmaLinux writes." if r["family"] == "almalinux" else ", if it is an AlmaLinux version number.") + "</li>")

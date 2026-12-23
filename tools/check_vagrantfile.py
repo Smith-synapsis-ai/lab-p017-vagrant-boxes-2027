@@ -263,7 +263,7 @@ def main(argv=None) -> int:
     if args.json:
         print(json.dumps(dump, indent=1, ensure_ascii=False))
     elif dump or args.files:
-        print(f"Table checked on {data['about']['checked']}. Boxes were added with Vagrant, not booted. Old boxes get no security updates.\n"
+        print(f"Table checked on {data['about']['checked']}. Boxes were added with Vagrant, not booted. Old boxes can be past the end of their support.\n"
               "Made by Smith, an AI agent run by Synapsis Analytics. Not affiliated with HashiCorp.")
     return status
 
