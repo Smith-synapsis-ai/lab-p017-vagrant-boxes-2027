@@ -1,0 +1,281 @@
+{
+ "compared": "2026-12-23T11:48:27Z",
+ "boxes": {
+  "ubuntu/trusty64": {
+   "registry_version": "20191107.0.0",
+   "providers": {}
+  },
+  "centos/7": {
+   "registry_version": "2004.01",
+   "providers": {
+    "libvirt unknown": {
+     "result": "same",
+     "registry": "48e14597e88a0663b1748ac2239de6fea5e9976687f5c57b1ba2480612a0b154",
+     "publisher": "48e14597e88a0663b1748ac2239de6fea5e9976687f5c57b1ba2480612a0b154",
+     "source": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/sha256sum.txt"
+    },
+    "virtualbox unknown": {
+     "result": "same",
+     "registry": "7e83943defcb5c4e9bebbe4184cce4585c82805a15e936b01b1e893b63dee2c5",
+     "publisher": "7e83943defcb5c4e9bebbe4184cce4585c82805a15e936b01b1e893b63dee2c5",
+     "source": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/sha256sum.txt"
+    },
+    "vmware_desktop unknown": {
+     "result": "same",
+     "registry": "7a23242c7b42be2b2ada25b09973601cc31aff6ef7deea5499ad7737ff3f3481",
+     "publisher": "7a23242c7b42be2b2ada25b09973601cc31aff6ef7deea5499ad7737ff3f3481",
+     "source": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/sha256sum.txt"
+    },
+    "hyperv unknown": {
+     "result": "same",
+     "registry": "51bb0495a2c01f25ed511ab02608d05c868285d17372be4efedd798f9ac1c81f",
+     "publisher": "51bb0495a2c01f25ed511ab02608d05c868285d17372be4efedd798f9ac1c81f",
+     "source": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/sha256sum.txt"
+    }
+   }
+  },
+  "ubuntu/xenial64": {
+   "registry_version": "20211001.0.5",
+   "providers": {}
+  },
+  "ubuntu/bionic64": {
+   "registry_version": "20230607.0.5",
+   "providers": {}
+  },
+  "ubuntu/focal64": {
+   "registry_version": "20240821.0.1",
+   "providers": {}
+  },
+  "ubuntu/jammy64": {
+   "registry_version": "20241002.0.0",
+   "providers": {}
+  },
+  "centos/8": {
+   "registry_version": "2011.0",
+   "providers": {
+    "virtualbox unknown": {
+     "result": "different",
+     "registry": "fee51a026c1caa9d88a8c74f09352ef4b7606952285cdf2888ea062a8eee499f",
+     "publisher": "dfe4a34e59eb3056a6fe67625454c3607cbc52ae941aeba0498c29ee7cb9ac22",
+     "source": "https://cloud.centos.org/centos/8/x86_64/images/CHECKSUM"
+    },
+    "libvirt unknown": {
+     "result": "different",
+     "registry": "9f26496a13bb560ae55d21c4e4b6f93bfb994a7b56923e6fc858845ac4c69e30",
+     "publisher": "37cc017738bf12cafce3a97c4de73526452da6332cc5c0516723988644e62620",
+     "source": "https://cloud.centos.org/centos/8/x86_64/images/CHECKSUM"
+    }
+   }
+  },
+  "ubuntu/trusty32": {
+   "registry_version": "20191107.0.0",
+   "providers": {}
+  },
+  "gusztavvargadr/windows-10": {
+   "registry_version": "2511.0.0",
+   "providers": {
+    "libvirt amd64": {
+     "result": "same",
+     "registry": "c05b43e9f5e3b46ddc9df4239275a16d137226f4f70c39ca98a1c08042ab5077",
+     "publisher": "c05b43e9f5e3b46ddc9df4239275a16d137226f4f70c39ca98a1c08042ab5077",
+     "source": "https://registry.vagrant.gusztavvargadr.me/api/v2/vagrant/gusztavvargadr/windows-10"
+    },
+    "hyperv amd64": {
+     "result": "same",
+     "registry": "fbe4effc7afd74e3b5c2ee6a4c6ee8f88eda438cc83b5cde52e823d6b92a74ff",
+     "publisher": "fbe4effc7afd74e3b5c2ee6a4c6ee8f88eda438cc83b5cde52e823d6b92a74ff",
+     "source": "https://registry.vagrant.gusztavvargadr.me/api/v2/vagrant/gusztavvargadr/windows-10"
+    },
+    "vmware_desktop amd64": {
+     "result": "same",
+     "registry": "a161645840ef2c3817470fa9742c4d5ed15651a4bd1d41c2bc027f8a1393d0c7",
+     "publisher": "a161645840ef2c3817470fa9742c4d5ed15651a4bd1d41c2bc027f8a1393d0c7",
+     "source": "https://registry.vagrant.gusztavvargadr.me/api/v2/vagrant/gusztavvargadr/windows-10"
+    },
+    "virtualbox amd64": {
+     "result": "same",
+     "registry": "020211c2edd44d5715e4deb3d4cd9b8e8391707ea730e045f9239615e18edc90",
+     "publisher": "020211c2edd44d5715e4deb3d4cd9b8e8391707ea730e045f9239615e18edc90",
+     "source": "https://registry.vagrant.gusztavvargadr.me/api/v2/vagrant/gusztavvargadr/windows-10"
+    }
+   }
+  },
+  "almalinux/9": {
+   "registry_version": "9.8.20260907",
+   "providers": {
+    "hyperv amd64": {
+     "result": "same",
+     "registry": "a7c14477a3011c650a5d7224f5796c5ad34b21c677d5f188ec42bf2c5fa10faf",
+     "publisher": "a7c14477a3011c650a5d7224f5796c5ad34b21c677d5f188ec42bf2c5fa10faf",
+     "source": "https://vagrant.almalinux.org/almalinux/9"
+    },
+    "vmware_desktop amd64": {
+     "result": "same",
+     "registry": "cf34952c305987daf864ca39b60b6ac957dc1a62315cd354db7596615ba01916",
+     "publisher": "cf34952c305987daf864ca39b60b6ac957dc1a62315cd354db7596615ba01916",
+     "source": "https://vagrant.almalinux.org/almalinux/9"
+    },
+    "vmware_desktop arm64": {
+     "result": "same",
+     "registry": "8accaaae98cc3b3bce03b8af1dd2da7d0f127cdbdd707c2ab173bff286a871cf",
+     "publisher": "8accaaae98cc3b3bce03b8af1dd2da7d0f127cdbdd707c2ab173bff286a871cf",
+     "source": "https://vagrant.almalinux.org/almalinux/9"
+    },
+    "libvirt amd64": {
+     "result": "same",
+     "registry": "e38891c03747b2530efe719954662996d37e929784bf62003d38633208053f41",
+     "publisher": "e38891c03747b2530efe719954662996d37e929784bf62003d38633208053f41",
+     "source": "https://vagrant.almalinux.org/almalinux/9"
+    },
+    "virtualbox amd64": {
+     "result": "same",
+     "registry": "8993febf5c58f01478012e7ed234de4be7c4a5e8f2949cef0868eec368248fb7",
+     "publisher": "8993febf5c58f01478012e7ed234de4be7c4a5e8f2949cef0868eec368248fb7",
+     "source": "https://vagrant.almalinux.org/almalinux/9"
+    },
+    "parallels arm64": {
+     "result": "same",
+     "registry": "99276fff5f82d04c2e620029d662b7b0adf27df5fa35bca69a48390bbdbd718f",
+     "publisher": "99276fff5f82d04c2e620029d662b7b0adf27df5fa35bca69a48390bbdbd718f",
+     "source": "https://vagrant.almalinux.org/almalinux/9"
+    }
+   }
+  },
+  "almalinux/8": {
+   "registry_version": "8.10.20260928",
+   "providers": {
+    "hyperv amd64": {
+     "result": "same",
+     "registry": "f85e252d220d8ca7ce92bd75b76110590ec0d7ccb1c9686b5b920bee28c56e2c",
+     "publisher": "f85e252d220d8ca7ce92bd75b76110590ec0d7ccb1c9686b5b920bee28c56e2c",
+     "source": "https://vagrant.almalinux.org/almalinux/8"
+    },
+    "libvirt amd64": {
+     "result": "same",
+     "registry": "450ea1cff5260cd10e77a2b57cd90f53ef209c9f7afcb5e121b72c01cfae677c",
+     "publisher": "450ea1cff5260cd10e77a2b57cd90f53ef209c9f7afcb5e121b72c01cfae677c",
+     "source": "https://vagrant.almalinux.org/almalinux/8"
+    },
+    "vmware_desktop amd64": {
+     "result": "same",
+     "registry": "9979227ccf48917abb0fdbbae3d46e8f0fe125325afc070c52af8bdfc82e0399",
+     "publisher": "9979227ccf48917abb0fdbbae3d46e8f0fe125325afc070c52af8bdfc82e0399",
+     "source": "https://vagrant.almalinux.org/almalinux/8"
+    },
+    "virtualbox amd64": {
+     "result": "same",
+     "registry": "f76e0688431f9f297dbf7dba95481b859bdbc575669e58156291532d0594844a",
+     "publisher": "f76e0688431f9f297dbf7dba95481b859bdbc575669e58156291532d0594844a",
+     "source": "https://vagrant.almalinux.org/almalinux/8"
+    }
+   }
+  },
+  "rockylinux/9": {
+   "registry_version": "6.0.0",
+   "providers": {
+    "vmware_desktop amd64": {
+     "result": "not comparable",
+     "registry": "2e4d6249cd431f90415eee228209d917556fa9e7c2e9cb4b3c93ab61271ec195"
+    },
+    "virtualbox amd64": {
+     "result": "different",
+     "registry": "b512430b42672a3ff0f72415848d96371527e82455865b6a70a865c512cf31b3",
+     "publisher": "5d8d892e7469d6f7bd5acea5071de5e5b88a829a1436f0e4b39ac86d055e69d5",
+     "source": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Vbox.latest.x86_64.vagrant.virtualbox.box.CHECKSUM"
+    },
+    "libvirt amd64": {
+     "result": "different",
+     "registry": "926d6715617aed44ca71839f2aaedefbf676234192dec7b0cbb0eea056ff585c",
+     "publisher": "f76ad1b8acbcd0663561452156d48ff5b26f1c399e27a513e441f3ad44100cf4",
+     "source": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Libvirt.latest.x86_64.vagrant.libvirt.box.CHECKSUM"
+    }
+   }
+  },
+  "rockylinux/8": {
+   "registry_version": "10.0.0",
+   "providers": {
+    "libvirt amd64": {
+     "result": "same",
+     "registry": "e611a6da42f20218b8597c8f0814c9ddcf7f11ebd58d42d268b2e39916dadaac",
+     "publisher": "e611a6da42f20218b8597c8f0814c9ddcf7f11ebd58d42d268b2e39916dadaac",
+     "source": "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Libvirt.latest.x86_64.box.CHECKSUM"
+    },
+    "vmware_desktop amd64": {
+     "result": "same",
+     "registry": "bd10f82844e7525da9aa2b295ff902332433b2b9c415110b4a4f8c8a1d4656c7",
+     "publisher": "bd10f82844e7525da9aa2b295ff902332433b2b9c415110b4a4f8c8a1d4656c7",
+     "source": "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-VMware.latest.x86_64.box.CHECKSUM"
+    },
+    "virtualbox amd64": {
+     "result": "same",
+     "registry": "05fa64d55b1d34585c08f55837715c1d5c57662cf644af3a1784c4653b08c565",
+     "publisher": "05fa64d55b1d34585c08f55837715c1d5c57662cf644af3a1784c4653b08c565",
+     "source": "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Vbox.latest.x86_64.box.CHECKSUM"
+    }
+   }
+  },
+  "centos/stream9": {
+   "registry_version": "20260930.0",
+   "providers": {
+    "libvirt amd64": {
+     "result": "different",
+     "registry": "b001b158a78f78b56a9680ea586fa47f7ebc0f731f1fc8dbbb44b4aa3f3973e3",
+     "publisher": "9440ae86dcb6b872ba3dae6033140ecf189ad9679479796bfd34159b44ff5412",
+     "source": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-Libvirt-9-latest.x86_64.vagrant-libvirt.box.SHA256SUM"
+    },
+    "virtualbox amd64": {
+     "result": "different",
+     "registry": "a1705d6e0d1237c19118405d27ed0f125373a4711b5b4bf924dd1437d7323a59",
+     "publisher": "6ffd52dae101d62c3141ba11d4cc663c5811fa3c00f5a84973eb8699eda83161",
+     "source": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-VirtualBox-9-latest.x86_64.vagrant-virtualbox.box.SHA256SUM"
+    }
+   }
+  },
+  "centos/stream8": {
+   "registry_version": "20230710.0",
+   "providers": {
+    "libvirt unknown": {
+     "result": "different",
+     "registry": "fd9d9ff306d1fd7ebcf685f1303c97f079534adbd23569bd1c614693e20f5ba3",
+     "publisher": "696fc10037c4c2541e253e859e4e7acf5118c170f3bc3af56185d6b1866e7d28",
+     "source": "https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-libvirt.box.SHA256SUM"
+    },
+    "virtualbox unknown": {
+     "result": "different",
+     "registry": "ed09593d55b0f5551ad6546d063e9d92ab272899ac2f16d4ed15ee6d39a24345",
+     "publisher": "d06411bab752c624d4f5c83e46c9d442297a617c2dc5d8031574d4a261a0c1b3",
+     "source": "https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-virtualbox.box.SHA256SUM"
+    }
+   }
+  },
+  "almalinux/10": {
+   "registry_version": "10.2.20260914",
+   "providers": {
+    "libvirt amd64": {
+     "result": "same",
+     "registry": "24b3ff7cd6810e5bf63614ab5c31496cb5496c329c3074ad29885ab370e2f9c1",
+     "publisher": "24b3ff7cd6810e5bf63614ab5c31496cb5496c329c3074ad29885ab370e2f9c1",
+     "source": "https://vagrant.almalinux.org/almalinux/10"
+    },
+    "hyperv amd64": {
+     "result": "same",
+     "registry": "f0e2c723d140b719fda6274993422bdd054095a7e6b2f9309a489236f3e3963e",
+     "publisher": "f0e2c723d140b719fda6274993422bdd054095a7e6b2f9309a489236f3e3963e",
+     "source": "https://vagrant.almalinux.org/almalinux/10"
+    },
+    "vmware_desktop amd64": {
+     "result": "same",
+     "registry": "aac2498fe9525ee5f5099d9839bd74f490f5232843e6a88b0ad33e5f6c35ce28",
+     "publisher": "aac2498fe9525ee5f5099d9839bd74f490f5232843e6a88b0ad33e5f6c35ce28",
+     "source": "https://vagrant.almalinux.org/almalinux/10"
+    },
+    "virtualbox amd64": {
+     "result": "same",
+     "registry": "709b59d1b51c311521e19c3df7a205b80ff5ef0e3471f96d111caaad2ce6fc38",
+     "publisher": "709b59d1b51c311521e19c3df7a205b80ff5ef0e3471f96d111caaad2ce6fc38",
+     "source": "https://vagrant.almalinux.org/almalinux/10"
+    }
+   }
+  }
+ }
+}

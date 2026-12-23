@@ -1,6 +1,8 @@
 {
  "note": "Written on 23 December 2026 before the first run, from Vagrant's source (lib/vagrant/action/builtin/box_add.rb and templates/locales/en.yml). Changes after a run are listed in 'changed'. Each replacement line of data/boxes.json has the same expectation: Vagrant accepts it and the download starts.",
- "changed": [],
+ "changed": [
+  "After run 51322574107 (94 cases, none against the expectation): the direct-file cases use ubuntu/trusty64, the most-named box, in place of ubuntu/xenial64. That file has the old box format without metadata.json, so adding it in full shows more."
+ ],
  "cases": [
   {
    "id": "standin-404",
@@ -200,9 +202,9 @@
    "id": "trap-version-with-direct-file",
    "group": "trap",
    "config": [
-    "config.vm.box = \"ubuntu/xenial64\"",
-    "config.vm.box_version = \"20211001.0.0\"",
-    "config.vm.box_url = \"https://cloud-images.ubuntu.com/xenial/current/xenial-server-cloudimg-amd64-vagrant.box\""
+    "config.vm.box = \"ubuntu/trusty64\"",
+    "config.vm.box_version = \"20191107.0.0\"",
+    "config.vm.box_url = \"https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box\""
    ],
    "expect": {
     "end": "failed",
@@ -215,13 +217,13 @@
    "id": "full-direct-file",
    "group": "full",
    "config": [
-    "config.vm.box = \"ubuntu/xenial64\"",
-    "config.vm.box_url = \"https://cloud-images.ubuntu.com/xenial/current/xenial-server-cloudimg-amd64-vagrant.box\""
+    "config.vm.box = \"ubuntu/trusty64\"",
+    "config.vm.box_url = \"https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box\""
    ],
    "expect": {
     "end": "added",
     "contains": [
-     "Successfully added box 'ubuntu/xenial64' (v0) for 'virtualbox"
+     "Successfully added box 'ubuntu/trusty64' (v0) for 'virtualbox"
     ]
    }
   },

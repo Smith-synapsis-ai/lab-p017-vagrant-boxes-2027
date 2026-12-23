@@ -1,141 +1,168 @@
 {
- "checked": "2026-12-23T11:33:51Z",
+ "checked": "2026-12-23T11:46:48Z",
  "bad": [],
  "files": {
   "https://cloud-images.ubuntu.com/bionic/current/bionic-server-cloudimg-amd64-vagrant.box": {
    "status": 200,
    "bytes": 372920320,
-   "modified": "Wed, 07 Jun 2023 16:35:48 GMT"
+   "modified": "Wed, 07 Jun 2023 16:35:48 GMT",
+   "provider_in_file": "virtualbox"
   },
   "https://cloud-images.ubuntu.com/focal/current/focal-server-cloudimg-amd64-vagrant.box": {
    "status": 200,
    "bytes": 615219200,
-   "modified": "Wed, 25 Jun 2025 01:40:49 GMT"
+   "modified": "Wed, 25 Jun 2025 01:40:49 GMT",
+   "provider_in_file": "virtualbox"
   },
   "https://cloud-images.ubuntu.com/jammy/current/jammy-server-cloudimg-amd64-vagrant.box": {
    "status": 200,
    "bytes": 667146240,
-   "modified": "Wed, 16 Dec 2026 11:28:01 GMT"
+   "modified": "Wed, 16 Dec 2026 11:28:01 GMT",
+   "provider_in_file": "virtualbox"
   },
   "https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-amd64-vagrant-disk1.box": {
    "status": 200,
    "bytes": 353863680,
-   "modified": "Tue, 02 May 2017 16:03:18 GMT"
+   "modified": "Tue, 02 May 2017 16:03:18 GMT",
+   "provider_in_file": "virtualbox, old box format without metadata.json"
   },
   "https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box": {
    "status": 200,
    "bytes": 330936320,
-   "modified": "Tue, 02 May 2017 16:01:54 GMT"
+   "modified": "Tue, 02 May 2017 16:01:54 GMT",
+   "provider_in_file": "virtualbox, old box format without metadata.json"
   },
   "https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box": {
    "status": 200,
    "bytes": 448983040,
-   "modified": "Thu, 07 Nov 2019 18:23:47 GMT"
+   "modified": "Thu, 07 Nov 2019 18:23:47 GMT",
+   "provider_in_file": "virtualbox, old box format without metadata.json"
   },
   "https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-i386-vagrant-disk1.box": {
    "status": 200,
    "bytes": 438773760,
-   "modified": "Thu, 07 Nov 2019 18:21:05 GMT"
+   "modified": "Thu, 07 Nov 2019 18:21:05 GMT",
+   "provider_in_file": "virtualbox, old box format without metadata.json"
   },
   "https://cloud-images.ubuntu.com/xenial/current/xenial-server-cloudimg-amd64-vagrant.box": {
    "status": 200,
    "bytes": 302858240,
-   "modified": "Fri, 01 Oct 2021 19:57:59 GMT"
+   "modified": "Fri, 01 Oct 2021 19:57:59 GMT",
+   "provider_in_file": "virtualbox"
   },
   "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.HyperV.box": {
    "status": 200,
    "bytes": 440890262,
-   "modified": "Fri, 15 May 2020 13:06:21 GMT"
+   "modified": "Fri, 15 May 2020 13:06:21 GMT",
+   "provider_in_file": null
   },
   "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.LibVirt.box": {
    "status": 200,
    "bytes": 440702792,
-   "modified": "Fri, 15 May 2020 13:06:41 GMT"
+   "modified": "Fri, 15 May 2020 13:06:41 GMT",
+   "provider_in_file": null
   },
   "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.VMwarFusion.box": {
    "status": 200,
    "bytes": 440741642,
-   "modified": "Fri, 15 May 2020 13:07:23 GMT"
+   "modified": "Fri, 15 May 2020 13:07:23 GMT",
+   "provider_in_file": null
   },
   "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.box": {
    "status": 200,
    "bytes": 455331840,
-   "modified": "Fri, 15 May 2020 13:07:02 GMT"
+   "modified": "Fri, 15 May 2020 13:07:02 GMT",
+   "provider_in_file": "virtualbox"
   },
-  "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.HyperV.box": {
+  "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.HyperV.box": {
    "status": 200,
    "bytes": 460704091,
-   "modified": "Fri, 15 May 2020 12:19:14 GMT"
+   "modified": "Fri, 15 May 2020 12:19:14 GMT",
+   "provider_in_file": null
   },
-  "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.LibVirt.box": {
+  "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.LibVirt.box": {
    "status": 200,
    "bytes": 460473524,
-   "modified": "Fri, 15 May 2020 12:33:26 GMT"
+   "modified": "Fri, 15 May 2020 12:33:26 GMT",
+   "provider_in_file": null
   },
-  "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.VMwareFusion.box": {
+  "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VMwareFusion.box": {
    "status": 200,
    "bytes": 460483842,
-   "modified": "Fri, 15 May 2020 12:34:25 GMT"
+   "modified": "Fri, 15 May 2020 12:34:25 GMT",
+   "provider_in_file": null
   },
-  "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.box": {
+  "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VirtualBox.box": {
    "status": 200,
    "bytes": 478064640,
-   "modified": "Fri, 15 May 2020 12:34:01 GMT"
+   "modified": "Fri, 15 May 2020 12:34:01 GMT",
+   "provider_in_file": "virtualbox"
   },
   "https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-libvirt.box": {
    "status": 200,
    "bytes": 1475127863,
-   "modified": "Tue, 04 Jun 2024 16:41:19 GMT"
+   "modified": "Tue, 04 Jun 2024 16:41:19 GMT",
+   "provider_in_file": null
   },
   "https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-virtualbox.box": {
    "status": 200,
    "bytes": 1505290240,
-   "modified": "Tue, 04 Jun 2024 16:41:22 GMT"
+   "modified": "Tue, 04 Jun 2024 16:41:22 GMT",
+   "provider_in_file": "virtualbox"
   },
   "https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-libvirt.box": {
    "status": 200,
    "bytes": 976350135,
-   "modified": "Thu, 03 Jun 2021 05:26:26 GMT"
+   "modified": "Thu, 03 Jun 2021 05:26:26 GMT",
+   "provider_in_file": null
   },
   "https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-virtualbox.box": {
    "status": 200,
    "bytes": 999045120,
-   "modified": "Thu, 03 Jun 2021 05:20:26 GMT"
+   "modified": "Thu, 03 Jun 2021 05:20:26 GMT",
+   "provider_in_file": "virtualbox"
   },
   "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-Libvirt-9-latest.x86_64.vagrant-libvirt.box": {
    "status": 200,
    "bytes": 1277706240,
-   "modified": "Wed, 16 Dec 2026 01:50:55 GMT"
+   "modified": "Wed, 16 Dec 2026 01:50:55 GMT",
+   "provider_in_file": "libvirt"
   },
   "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-VirtualBox-9-latest.x86_64.vagrant-virtualbox.box": {
    "status": 200,
    "bytes": 1256386560,
-   "modified": "Wed, 16 Dec 2026 01:50:59 GMT"
+   "modified": "Wed, 16 Dec 2026 01:50:59 GMT",
+   "provider_in_file": "virtualbox"
   },
   "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Libvirt.latest.x86_64.box": {
    "status": 200,
    "bytes": 1627551875,
-   "modified": "Wed, 29 May 2024 14:18:09 GMT"
+   "modified": "Wed, 29 May 2024 14:18:09 GMT",
+   "provider_in_file": null
   },
   "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-VMware.latest.x86_64.box": {
    "status": 200,
    "bytes": 1528332546,
-   "modified": "Wed, 29 May 2024 14:20:07 GMT"
+   "modified": "Wed, 29 May 2024 14:20:07 GMT",
+   "provider_in_file": null
   },
   "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Vbox.latest.x86_64.box": {
    "status": 200,
    "bytes": 1580269116,
-   "modified": "Wed, 29 May 2024 14:19:08 GMT"
+   "modified": "Wed, 29 May 2024 14:19:08 GMT",
+   "provider_in_file": null
   },
   "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Libvirt.latest.x86_64.vagrant.libvirt.box": {
    "status": 200,
    "bytes": 385790569,
-   "modified": "Fri, 13 Nov 2026 00:45:02 GMT"
+   "modified": "Fri, 13 Nov 2026 00:45:02 GMT",
+   "provider_in_file": null
   },
   "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Vbox.latest.x86_64.vagrant.virtualbox.box": {
    "status": 200,
    "bytes": 363051876,
-   "modified": "Fri, 13 Nov 2026 01:05:12 GMT"
+   "modified": "Fri, 13 Nov 2026 01:05:12 GMT",
+   "provider_in_file": null
   }
  },
  "catalogs": {

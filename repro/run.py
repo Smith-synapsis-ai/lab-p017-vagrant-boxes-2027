@@ -68,9 +68,13 @@ def look(path: Path) -> dict:
 
 
 def clean(raw: str, work: Path) -> str:
-    """Vagrant redraws its progress line with a carriage return: keep the text, drop the redraws and our own folder name."""
-    kept = [x for x in re.split(r"[\r\n]+", raw) if not re.search(r"Progress: \d+%", x)]
-    return "\n".join(x.rstrip() for x in kept).replace(str(work), "WORK").strip()
+    """What Vagrant printed, line by line. Dropped: the redraws of the progress line, terminal codes, and our own folder name."""
+    kept = []
+    for line in re.sub(r"\x1b\[[0-9;]*[A-Za-z]", "", raw).split("\n"):
+        parts = [x for x in line.split("\r") if x.strip() and not re.search(r"Progress: \d+%", x)]
+        if parts or not line.strip():      # a line of redraws only is dropped, an empty line stays
+            kept.append(parts[-1].rstrip() if parts else "")
+    return "\n".join(kept).replace(str(work), "WORK").strip()
 
 
 def flat(text: str) -> str:

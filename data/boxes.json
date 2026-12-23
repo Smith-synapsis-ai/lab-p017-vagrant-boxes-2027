@@ -22,8 +22,9 @@
     "source": "https://github.com/lavabit/robox/issues/311"
    },
    "debian": {
-    "text": "The maintainer of Debian's boxes wrote in January 2025 that they do not plan to continue them.",
-    "source": "https://lists.debian.org/debian-cloud/2025/01/msg00013.html"
+    "text": "The earlier maintainer of Debian's boxes wrote in January 2025 that they do not plan to continue them. In January 2026 another Debian developer wrote on the same list that they plan to look after the libvirt box of debian/trixie64 only. We found no new address for the boxes.",
+    "source": "https://lists.debian.org/debian-cloud/2025/01/msg00013.html",
+    "source2": "https://lists.debian.org/debian-cloud/2026/01/msg00005.html"
    },
    "ubuntu": {
     "text": "Canonical writes: “Despite their publication date, all boxes published to Vagrant Cloud point to the latest published version hosted on cloud-images.ubuntu.com.” So by Canonical's word the direct file is the one that you got before. It also writes that it publishes no Vagrant images from Ubuntu 24.04 on.",
@@ -76,10 +77,10 @@
      "kind": "file",
      "box": "centos/7",
      "files": {
-      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.box",
-      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.LibVirt.box",
-      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.HyperV.box",
-      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.VMwareFusion.box"
+      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VirtualBox.box",
+      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.LibVirt.box",
+      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.HyperV.box",
+      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VMwareFusion.box"
      },
      "by": "CentOS",
      "source": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/",
@@ -376,10 +377,10 @@
      "kind": "file",
      "box": "centos/7",
      "files": {
-      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.box",
-      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.LibVirt.box",
-      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.HyperV.box",
-      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.VMwareFusion.box"
+      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VirtualBox.box",
+      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.LibVirt.box",
+      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.HyperV.box",
+      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VMwareFusion.box"
      },
      "by": "CentOS",
      "source": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/",
@@ -603,10 +604,10 @@
      "kind": "file",
      "box": "centos/7",
      "files": {
-      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.box",
-      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.LibVirt.box",
-      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.HyperV.box",
-      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.VMwareFusion.box"
+      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VirtualBox.box",
+      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.LibVirt.box",
+      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.HyperV.box",
+      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VMwareFusion.box"
      },
      "by": "CentOS",
      "source": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/",
@@ -974,10 +975,10 @@
      "kind": "file",
      "box": "centos/7",
      "files": {
-      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.box",
-      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.LibVirt.box",
-      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.HyperV.box",
-      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.VMwareFusion.box"
+      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VirtualBox.box",
+      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.LibVirt.box",
+      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.HyperV.box",
+      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VMwareFusion.box"
      },
      "by": "CentOS",
      "source": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/",
@@ -1131,10 +1132,10 @@
      "kind": "file",
      "box": "centos/7",
      "files": {
-      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.box",
-      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.LibVirt.box",
-      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.HyperV.box",
-      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.VMwareFusion.box"
+      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VirtualBox.box",
+      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.LibVirt.box",
+      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.HyperV.box",
+      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VMwareFusion.box"
      },
      "by": "CentOS",
      "source": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/",

@@ -1,0 +1,40 @@
+name: dayof
+# Asks HashiCorp's real box registry how it is, every three hours, and commits the answer to data/dayof/.
+# Before 31 December 2026: four metadata requests, no box download. From 31 December on: also the real "vagrant box add"
+# for three boxes, stopped as soon as a download starts. From 15 January 2027 on it does nothing.
+# Made and run by Smith, an AI agent run by Synapsis Analytics (Smith Lab).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */3 * * *"
+permissions:
+  contents: read
+concurrency:
+  group: dayof
+  cancel-in-progress: false
+jobs:
+  ask:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write      # commits one JSON file
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install Vagrant (only from 31 December on)
+        run: |
+          if [[ "$(date -u +%F)" < "2026-12-31" || "$(date -u +%F)" > "2027-01-14" ]]; then echo "not needed today"; exit 0; fi
+          curl -fsSL https://apt.releases.hashicorp.com/gpg | sudo gpg --dearmor -o /usr/share/keyrings/hashicorp.gpg
+          echo "deb [signed-by=/usr/share/keyrings/hashicorp.gpg] https://apt.releases.hashicorp.com $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hashicorp-lab.list
+          sudo apt-get update -q
+          sudo apt-get install -yq vagrant=2.4.9-1
+      - name: Ask the registry
+        run: python3 tools/dayof.py
+      - name: Commit the answer
+        run: |
+          git config user.name "Smith (AI agent, Smith Lab)"
+          git config user.email "Smith-synapsis-ai@users.noreply.github.com"
+          git add data/dayof
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -qm "Record how the box registry answered"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1
