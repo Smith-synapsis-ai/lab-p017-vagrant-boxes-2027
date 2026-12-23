@@ -1,0 +1,1856 @@
+{
+ "checked": "2026-12-23T11:33:51Z",
+ "bad": [],
+ "files": {
+  "https://cloud-images.ubuntu.com/bionic/current/bionic-server-cloudimg-amd64-vagrant.box": {
+   "status": 200,
+   "bytes": 372920320,
+   "modified": "Wed, 07 Jun 2023 16:35:48 GMT"
+  },
+  "https://cloud-images.ubuntu.com/focal/current/focal-server-cloudimg-amd64-vagrant.box": {
+   "status": 200,
+   "bytes": 615219200,
+   "modified": "Wed, 25 Jun 2025 01:40:49 GMT"
+  },
+  "https://cloud-images.ubuntu.com/jammy/current/jammy-server-cloudimg-amd64-vagrant.box": {
+   "status": 200,
+   "bytes": 667146240,
+   "modified": "Wed, 16 Dec 2026 11:28:01 GMT"
+  },
+  "https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-amd64-vagrant-disk1.box": {
+   "status": 200,
+   "bytes": 353863680,
+   "modified": "Tue, 02 May 2017 16:03:18 GMT"
+  },
+  "https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box": {
+   "status": 200,
+   "bytes": 330936320,
+   "modified": "Tue, 02 May 2017 16:01:54 GMT"
+  },
+  "https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box": {
+   "status": 200,
+   "bytes": 448983040,
+   "modified": "Thu, 07 Nov 2019 18:23:47 GMT"
+  },
+  "https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-i386-vagrant-disk1.box": {
+   "status": 200,
+   "bytes": 438773760,
+   "modified": "Thu, 07 Nov 2019 18:21:05 GMT"
+  },
+  "https://cloud-images.ubuntu.com/xenial/current/xenial-server-cloudimg-amd64-vagrant.box": {
+   "status": 200,
+   "bytes": 302858240,
+   "modified": "Fri, 01 Oct 2021 19:57:59 GMT"
+  },
+  "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.HyperV.box": {
+   "status": 200,
+   "bytes": 440890262,
+   "modified": "Fri, 15 May 2020 13:06:21 GMT"
+  },
+  "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.LibVirt.box": {
+   "status": 200,
+   "bytes": 440702792,
+   "modified": "Fri, 15 May 2020 13:06:41 GMT"
+  },
+  "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.VMwarFusion.box": {
+   "status": 200,
+   "bytes": 440741642,
+   "modified": "Fri, 15 May 2020 13:07:23 GMT"
+  },
+  "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.box": {
+   "status": 200,
+   "bytes": 455331840,
+   "modified": "Fri, 15 May 2020 13:07:02 GMT"
+  },
+  "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.HyperV.box": {
+   "status": 200,
+   "bytes": 460704091,
+   "modified": "Fri, 15 May 2020 12:19:14 GMT"
+  },
+  "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.LibVirt.box": {
+   "status": 200,
+   "bytes": 460473524,
+   "modified": "Fri, 15 May 2020 12:33:26 GMT"
+  },
+  "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.VMwareFusion.box": {
+   "status": 200,
+   "bytes": 460483842,
+   "modified": "Fri, 15 May 2020 12:34:25 GMT"
+  },
+  "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.box": {
+   "status": 200,
+   "bytes": 478064640,
+   "modified": "Fri, 15 May 2020 12:34:01 GMT"
+  },
+  "https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-libvirt.box": {
+   "status": 200,
+   "bytes": 1475127863,
+   "modified": "Tue, 04 Jun 2024 16:41:19 GMT"
+  },
+  "https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-virtualbox.box": {
+   "status": 200,
+   "bytes": 1505290240,
+   "modified": "Tue, 04 Jun 2024 16:41:22 GMT"
+  },
+  "https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-libvirt.box": {
+   "status": 200,
+   "bytes": 976350135,
+   "modified": "Thu, 03 Jun 2021 05:26:26 GMT"
+  },
+  "https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-virtualbox.box": {
+   "status": 200,
+   "bytes": 999045120,
+   "modified": "Thu, 03 Jun 2021 05:20:26 GMT"
+  },
+  "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-Libvirt-9-latest.x86_64.vagrant-libvirt.box": {
+   "status": 200,
+   "bytes": 1277706240,
+   "modified": "Wed, 16 Dec 2026 01:50:55 GMT"
+  },
+  "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-VirtualBox-9-latest.x86_64.vagrant-virtualbox.box": {
+   "status": 200,
+   "bytes": 1256386560,
+   "modified": "Wed, 16 Dec 2026 01:50:59 GMT"
+  },
+  "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Libvirt.latest.x86_64.box": {
+   "status": 200,
+   "bytes": 1627551875,
+   "modified": "Wed, 29 May 2024 14:18:09 GMT"
+  },
+  "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-VMware.latest.x86_64.box": {
+   "status": 200,
+   "bytes": 1528332546,
+   "modified": "Wed, 29 May 2024 14:20:07 GMT"
+  },
+  "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Vbox.latest.x86_64.box": {
+   "status": 200,
+   "bytes": 1580269116,
+   "modified": "Wed, 29 May 2024 14:19:08 GMT"
+  },
+  "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Libvirt.latest.x86_64.vagrant.libvirt.box": {
+   "status": 200,
+   "bytes": 385790569,
+   "modified": "Fri, 13 Nov 2026 00:45:02 GMT"
+  },
+  "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Vbox.latest.x86_64.vagrant.virtualbox.box": {
+   "status": 200,
+   "bytes": 363051876,
+   "modified": "Fri, 13 Nov 2026 01:05:12 GMT"
+  }
+ },
+ "catalogs": {
+  "almalinux/10": {
+   "url": "https://vagrant.almalinux.org/almalinux/10",
+   "status": 200,
+   "content_type": "application/json",
+   "ok": true,
+   "providers": {
+    "hyperv": [
+     "amd64"
+    ],
+    "parallels": [
+     "arm64"
+    ],
+    "libvirt": [
+     "amd64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ],
+    "vmware_desktop": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "almalinux/10",
+   "versions": 16,
+   "newest": "10.3.20261207",
+   "files": {
+    "hyperv amd64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-hyperv-10.3-20261207.0.x86_64.box",
+     "checksum_type": "sha256",
+     "checksum": "c0aa2fc50a9dc0a8e561fc9518ec47059691389f2ecb8902da78524df2e7f28b",
+     "status": 200,
+     "bytes": 583304689,
+     "modified": "Mon, 07 Dec 2026 12:37:22 GMT"
+    },
+    "parallels arm64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-parallels-10.3-20261207.0.aarch64.box",
+     "checksum_type": "sha256",
+     "checksum": "16d50230baacfe0bfd1d7917b3133d07d48fa5a130896bb3bb8883bbe839aa28",
+     "status": 200,
+     "bytes": 430807310,
+     "modified": "Mon, 07 Dec 2026 12:40:50 GMT"
+    },
+    "libvirt amd64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-libvirt-10.3-20261207.0.x86_64.box",
+     "checksum_type": "sha256",
+     "checksum": "c4b2be2b439e3624c40ca8a30be798a2dc1e8888aa4d8715d70eb65c4a275387",
+     "status": 200,
+     "bytes": 501560634,
+     "modified": "Mon, 07 Dec 2026 12:37:19 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-virtualbox-10.3-20261207.0.x86_64.box",
+     "checksum_type": "sha256",
+     "checksum": "2f35c1392de02cf310a53c9559bbab0d9019711a0ca61ebfb0b7d09a07543e3a",
+     "status": 200,
+     "bytes": 712064565,
+     "modified": "Mon, 07 Dec 2026 12:45:13 GMT"
+    },
+    "vmware_desktop amd64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-vmware-10.3-20261207.0.x86_64.box",
+     "checksum_type": "sha256",
+     "checksum": "967e5430f75cc519255483687c5ff25734fcc30300440f4c89e22abd9f2aa4b8",
+     "status": 200,
+     "bytes": 543204293,
+     "modified": "Mon, 07 Dec 2026 12:44:10 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-virtualbox-10.3-20261207.0.aarch64.box",
+     "checksum_type": "sha256",
+     "checksum": "ff2175b6410806b2b0b32e2de631705441a188c7f2113d6932426b522143e6e6",
+     "status": 200,
+     "bytes": 589321197,
+     "modified": "Mon, 07 Dec 2026 12:40:44 GMT"
+    },
+    "vmware_desktop arm64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-vmware-10.3-20261207.0.aarch64.box",
+     "checksum_type": "sha256",
+     "checksum": "b35bf8cbff22dc44169485d4518a69e69b5ce0c9ccff0e7b8581bb9967be8347",
+     "status": 200,
+     "bytes": 424441347,
+     "modified": "Mon, 07 Dec 2026 12:41:09 GMT"
+    }
+   }
+  },
+  "almalinux/8": {
+   "url": "https://vagrant.almalinux.org/almalinux/8",
+   "status": 200,
+   "content_type": "application/json",
+   "ok": true,
+   "providers": {
+    "hyperv": [
+     "amd64"
+    ],
+    "libvirt": [
+     "amd64"
+    ],
+    "virtualbox": [
+     "amd64"
+    ],
+    "vmware_desktop": [
+     "amd64"
+    ]
+   },
+   "name": "almalinux/8",
+   "versions": 36,
+   "newest": "8.10.20261123",
+   "files": {
+    "hyperv amd64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/8/8.10/vagrant/20261123122834/AlmaLinux-8-Vagrant-8.10-20261123.x86_64.hyperv.box",
+     "checksum_type": "sha256",
+     "checksum": "ba54327290513d2119ef8343668e120454b68068d16f708e69ef2b35d689b4b6",
+     "status": 200,
+     "bytes": 2531553355,
+     "modified": "Mon, 23 Nov 2026 12:41:24 GMT"
+    },
+    "libvirt amd64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/8/8.10/vagrant/20261123122834/AlmaLinux-8-Vagrant-8.10-20261123.x86_64.libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "5dcaf8148bf65a47574f76f8820d9c0a814f71a71e49a31c231b091eb1d73acd",
+     "status": 200,
+     "bytes": 1613991174,
+     "modified": "Mon, 23 Nov 2026 12:40:44 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/8/8.10/vagrant/20261123122834/AlmaLinux-8-Vagrant-8.10-20261123.x86_64.virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "87d8b2cd250e424b8773f6ff6a2b8a931fd3cf2eb6c133a1924b7456ab982952",
+     "status": 200,
+     "bytes": 1625144411,
+     "modified": "Mon, 23 Nov 2026 12:47:54 GMT"
+    },
+    "vmware_desktop amd64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/8/8.10/vagrant/20261123122834/AlmaLinux-8-Vagrant-8.10-20261123.x86_64.vmware.box",
+     "checksum_type": "sha256",
+     "checksum": "2b769c2dc9afcdd6009b3d928993913e7aafb907e16b87b1923e217f136073be",
+     "status": 200,
+     "bytes": 1524315642,
+     "modified": "Mon, 23 Nov 2026 12:47:39 GMT"
+    }
+   }
+  },
+  "almalinux/9": {
+   "url": "https://vagrant.almalinux.org/almalinux/9",
+   "status": 200,
+   "content_type": "application/json",
+   "ok": true,
+   "providers": {
+    "hyperv": [
+     "amd64"
+    ],
+    "parallels": [
+     "arm64"
+    ],
+    "libvirt": [
+     "amd64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ],
+    "vmware_desktop": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "almalinux/9",
+   "versions": 30,
+   "newest": "9.9.20261130",
+   "files": {
+    "hyperv amd64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-hyperv-9.9-20261130.x86_64.box",
+     "checksum_type": "sha256",
+     "checksum": "d003d061f6a5a07f7e9bc707a74e03498a64a5d57bcd4316e70ae228f1f6f2d4",
+     "status": 200,
+     "bytes": 731995240,
+     "modified": "Mon, 30 Nov 2026 12:39:42 GMT"
+    },
+    "parallels arm64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-parallels-9.9-20261130.aarch64.box",
+     "checksum_type": "sha256",
+     "checksum": "316e85b3ce75a805a4fdbb5a7656bd13c75a1e86c8b2d849d5c91cad7abac8b8",
+     "status": 200,
+     "bytes": 415049606,
+     "modified": "Mon, 30 Nov 2026 12:42:35 GMT"
+    },
+    "libvirt amd64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-libvirt-9.9-20261130.x86_64.box",
+     "checksum_type": "sha256",
+     "checksum": "939b6e7e7e0d0ddd34faf7d03604991238605965955014a335141d7f77153201",
+     "status": 200,
+     "bytes": 545424610,
+     "modified": "Mon, 30 Nov 2026 12:39:18 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-virtualbox-9.9-20261130.x86_64.box",
+     "checksum_type": "sha256",
+     "checksum": "72e4a99c20720a0861cfb60977d7bd3cbe83c079ca7714f39fb1137613e0335b",
+     "status": 200,
+     "bytes": 675796229,
+     "modified": "Mon, 30 Nov 2026 12:46:10 GMT"
+    },
+    "vmware_desktop amd64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-vmware-9.9-20261130.x86_64.box",
+     "checksum_type": "sha256",
+     "checksum": "6f3dfe3f2087054146eb7d3b9d4ec4bd0695c85eefc860a1045eae83dcbcd6b0",
+     "status": 200,
+     "bytes": 525159266,
+     "modified": "Mon, 30 Nov 2026 12:47:43 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-virtualbox-9.9-20261130.aarch64.box",
+     "checksum_type": "sha256",
+     "checksum": "a0b42d67b90820218afdc189547b4e1895df2762346d68afc7d10f902a1f3c11",
+     "status": 200,
+     "bytes": 547364064,
+     "modified": "Mon, 30 Nov 2026 12:41:58 GMT"
+    },
+    "vmware_desktop arm64": {
+     "url": "https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-vmware-9.9-20261130.aarch64.box",
+     "checksum_type": "sha256",
+     "checksum": "e5e33a52ce56615fe062917c9c88ff455eea164fc111d54ce98e80f058010d9f",
+     "status": 200,
+     "bytes": 409791840,
+     "modified": "Mon, 30 Nov 2026 12:41:27 GMT"
+    }
+   }
+  },
+  "cloud-image/almalinux-10": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-10.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/almalinux-10",
+   "versions": 2,
+   "newest": "10.3.20261207.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-10-10.3.20261207.0/almalinux-10-10.3.20261207.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "cf4d12a3f4e3f5555b05c3fad6116b11a4bed2ec4761988c866508734306155a",
+     "status": 200,
+     "bytes": 512676202,
+     "modified": "Tue, 08 Dec 2026 08:20:48 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-10-10.3.20261207.0/almalinux-10-10.3.20261207.0-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "9a17f38363278bcb0f2436f46f5738f32bc7426e551f7a4b89020eb723f0f433",
+     "status": 200,
+     "bytes": 457304983,
+     "modified": "Tue, 08 Dec 2026 08:24:03 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-10-10.3.20261207.0/almalinux-10-10.3.20261207.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "eee3f37a58ce5a4183fc400153f635f528b28655db3c35bd660a009bf445a0d1",
+     "status": 200,
+     "bytes": 512676210,
+     "modified": "Tue, 08 Dec 2026 08:19:45 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-10-10.3.20261207.0/almalinux-10-10.3.20261207.0-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "5f44423c08bb5ce3ef4974d46b2cd86169a660cfbba0891bb4f2d5b4e282867d",
+     "status": 200,
+     "bytes": 457305004,
+     "modified": "Tue, 08 Dec 2026 08:23:04 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-10-10.3.20261207.0/almalinux-10-10.3.20261207.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "5e00ac74c8a6ec4f72357cf0ca61e27b9b49b9fff8ff921acdc247cd5a11453f",
+     "status": 200,
+     "bytes": 491172478,
+     "modified": "Tue, 08 Dec 2026 08:18:42 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-10-10.3.20261207.0/almalinux-10-10.3.20261207.0-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "0c38757765cd7d6d03cbff5da631461551842c9f7b9673904794a36b90f6dcaf",
+     "status": 200,
+     "bytes": 437728556,
+     "modified": "Tue, 08 Dec 2026 08:22:03 GMT"
+    }
+   }
+  },
+  "cloud-image/almalinux-8": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/almalinux-8",
+   "versions": 1,
+   "newest": "8.10.20261123",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "8065c741805aa0424cd638d033a1d6ed2abe5d359828eecea2b30022af0482a8",
+     "status": 200,
+     "bytes": 1781441840,
+     "modified": "Mon, 07 Dec 2026 08:23:09 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "8518fc0622af9c7fac98ad6256d445d806f5a6dfd799b5139ba650895f89987a",
+     "status": 200,
+     "bytes": 1489410546,
+     "modified": "Mon, 07 Dec 2026 08:27:09 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "69fc3182ab6656570d2095fc36c4d715886ef79340a4cb201a4cb676ead7b9f5",
+     "status": 200,
+     "bytes": 1781441823,
+     "modified": "Mon, 07 Dec 2026 08:21:05 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "a67b48d2ad3fef6d66cbfd3b4691f51e161cf2ecdbdf51639e41e0d184d64ad5",
+     "status": 200,
+     "bytes": 1489410520,
+     "modified": "Mon, 07 Dec 2026 08:25:25 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "66cb5fa7442286d6c762545a6f1c85a5072fbc8e02e06703e077fa745e7c22e7",
+     "status": 200,
+     "bytes": 1716806872,
+     "modified": "Sat, 05 Dec 2026 17:06:47 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "6bb81f7c2c1b8543f11177809fb316beab9b060528286160cbf2ed34c8e74e9b",
+     "status": 200,
+     "bytes": 1426798049,
+     "modified": "Sat, 05 Dec 2026 17:11:25 GMT"
+    }
+   }
+  },
+  "cloud-image/almalinux-9": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/almalinux-9",
+   "versions": 1,
+   "newest": "9.9.20261130",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "00c00092daf85aa083ef1abcca5200e9a9c6ffb7d8a3ec0126ee7a7a8784201d",
+     "status": 200,
+     "bytes": 575400898,
+     "modified": "Mon, 07 Dec 2026 08:16:55 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "d6f96fa36c2fe5a221734b3b23f5a328edae12673bb4d7a94787a5d46a2e207c",
+     "status": 200,
+     "bytes": 461243119,
+     "modified": "Mon, 07 Dec 2026 08:18:46 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "8145656ce01188c1f99b027d5f500eeb63568773d6a24935a5fc9bd605d32978",
+     "status": 200,
+     "bytes": 575400835,
+     "modified": "Mon, 07 Dec 2026 08:15:56 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "2acdd93464626d5eae42e294f4a951301e3f43d16985601486f7076f002bacc7",
+     "status": 200,
+     "bytes": 461243120,
+     "modified": "Mon, 07 Dec 2026 08:17:52 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "5abe8ed08b3882e34addc5268b67c6cf32b716d66078a5e29c5381b7290a2fbc",
+     "status": 200,
+     "bytes": 554099144,
+     "modified": "Sat, 05 Dec 2026 16:59:52 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "65a72b7464ce4aaff76ce7382038a0eca99cf4e412587b52ece05fb66afe6c89",
+     "status": 200,
+     "bytes": 442493645,
+     "modified": "Sat, 05 Dec 2026 17:02:18 GMT"
+    }
+   }
+  },
+  "cloud-image/arch-linux": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64"
+    ],
+    "qemu": [
+     "amd64"
+    ],
+    "virtualbox": [
+     "amd64"
+    ]
+   },
+   "name": "cloud-image/arch-linux",
+   "versions": 2,
+   "newest": "20261215.640028.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/arch-linux-20261215.640028.0/arch-linux-20261215.640028.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "a560dfcde9f329c55f8adffcfe5494db21cce1c503cba61d8aea508f00cd2939",
+     "status": 200,
+     "bytes": 565981654,
+     "modified": "Tue, 15 Dec 2026 17:01:49 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/arch-linux-20261215.640028.0/arch-linux-20261215.640028.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "4dce11bdcc282434e39e787f1728db56331e72c23cb820c68bb8835217cf604b",
+     "status": 200,
+     "bytes": 565981726,
+     "modified": "Tue, 15 Dec 2026 17:00:05 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/arch-linux-20261215.640028.0/arch-linux-20261215.640028.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "64d7fb8a484b2995d4fe588eb3a1a2f5e41666b14c3788903a115fa8d5adf932",
+     "status": 200,
+     "bytes": 558935975,
+     "modified": "Tue, 15 Dec 2026 16:58:32 GMT"
+    }
+   }
+  },
+  "cloud-image/centos-7": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64"
+    ],
+    "qemu": [
+     "amd64"
+    ],
+    "virtualbox": [
+     "amd64"
+    ]
+   },
+   "name": "cloud-image/centos-7",
+   "versions": 1,
+   "newest": "2211.0.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-7-2211.0.0/centos-7-2211.0.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "8a9f4d389108eba750a6b237e40959f2f70f32fddf4127d2cc1194e6cda20304",
+     "status": 200,
+     "bytes": 383562830,
+     "modified": "Tue, 08 Dec 2026 07:24:44 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-7-2211.0.0/centos-7-2211.0.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "5ae3b2d4e9a72f4d1593ab085729241ee6c641168592825b16150bf388a3b239",
+     "status": 200,
+     "bytes": 383565753,
+     "modified": "Tue, 08 Dec 2026 07:25:06 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-7-2211.0.0/centos-7-2211.0.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "8e72632df5284f417cab8f5f9c1b55a6b1b1f913e16118277633509d0f3f5189",
+     "status": 200,
+     "bytes": 383559486,
+     "modified": "Tue, 08 Dec 2026 07:25:26 GMT"
+    }
+   }
+  },
+  "cloud-image/centos-8": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64"
+    ],
+    "qemu": [
+     "amd64"
+    ],
+    "virtualbox": [
+     "amd64"
+    ]
+   },
+   "name": "cloud-image/centos-8",
+   "versions": 1,
+   "newest": "8.4.2105",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-8.4.2105/centos-8-8.4.2105-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "cab92c1134e91998cab6fb99e55018fd1cb5ab563e1d1170dac4d41af70b7ecb",
+     "status": 200,
+     "bytes": 1247852440,
+     "modified": "Tue, 08 Dec 2026 07:26:26 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-8.4.2105/centos-8-8.4.2105-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "e656c3eb5dcf509f58a684a4b3600b7ce2e28abcbda1a3fcd3b280e486c4ffbc",
+     "status": 200,
+     "bytes": 1247852419,
+     "modified": "Tue, 08 Dec 2026 07:27:40 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-8.4.2105/centos-8-8.4.2105-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "b5dd4be8939d1db585e37ace5ad2d5c9752d1795850fe9013cddfaa80b6cdbca",
+     "status": 200,
+     "bytes": 1245344526,
+     "modified": "Tue, 08 Dec 2026 07:28:43 GMT"
+    }
+   }
+  },
+  "cloud-image/centos-8-stream": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64"
+    ],
+    "qemu": [
+     "amd64"
+    ],
+    "virtualbox": [
+     "amd64"
+    ]
+   },
+   "name": "cloud-image/centos-8-stream",
+   "versions": 1,
+   "newest": "20240603.0.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-stream-20240603.0.0/centos-8-stream-20240603.0.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "76fa8f515b5f58098d5e3c7a9d7347c45f8d420e3d427a13aea962c003a56c97",
+     "status": 200,
+     "bytes": 1949763476,
+     "modified": "Tue, 08 Dec 2026 07:30:25 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-stream-20240603.0.0/centos-8-stream-20240603.0.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "dbf9964719db241cf60738afe25ec45828e1c496581f62c8690d91225cb9d334",
+     "status": 200,
+     "bytes": 1949763383,
+     "modified": "Tue, 08 Dec 2026 07:32:01 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-stream-20240603.0.0/centos-8-stream-20240603.0.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "e150ea8b5bf7fbdc755aa1f090babb87a330c037227f17da6464cfde35a9f40b",
+     "status": 200,
+     "bytes": 1923787951,
+     "modified": "Tue, 08 Dec 2026 07:34:02 GMT"
+    }
+   }
+  },
+  "cloud-image/centos-9-stream": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/centos-9-stream",
+   "versions": 3,
+   "newest": "20261215.0.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "1208fb861902e6b7be7e84453f1b87a492428de386342f58e996c482b2bd48e9",
+     "status": 200,
+     "bytes": 1262777591,
+     "modified": "Wed, 16 Dec 2026 10:55:35 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "c5f9d28ca3b79dfb4262208c16ff61b709634a439e7b7b9bcc2eb2b4cd2eef0e",
+     "status": 200,
+     "bytes": 1176984276,
+     "modified": "Wed, 16 Dec 2026 11:01:21 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "caaa80ebbba9632720156517b2e2dfe507e8a02406c79ec9ac7338d146f33fe2",
+     "status": 200,
+     "bytes": 1262777651,
+     "modified": "Wed, 16 Dec 2026 10:53:40 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "fe90b41a8da95a7544cbf0d598e5cb0b9be8eb732b417abd7cb103c0787f7962",
+     "status": 200,
+     "bytes": 1176984264,
+     "modified": "Wed, 16 Dec 2026 10:59:30 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "fd794e3c5fbdf22ee381cc24b20c32cdaee92c1c245570d16a24b7faea4334a6",
+     "status": 200,
+     "bytes": 1237027520,
+     "modified": "Wed, 16 Dec 2026 10:51:51 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "dc3a8753093d44c1745384f74d7ca1f246e01006d88284790e2050bbb86bc126",
+     "status": 200,
+     "bytes": 1154058949,
+     "modified": "Wed, 16 Dec 2026 10:57:46 GMT"
+    }
+   }
+  },
+  "cloud-image/debian-10": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-10.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/debian-10",
+   "versions": 1,
+   "newest": "20240703.1797.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-10-20240703.1797.0/debian-10-20240703.1797.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "0bf999bc1264e62d3e30388b723925ee9ffa108de04e9021effd048760aa1dcd",
+     "status": 200,
+     "bytes": 310248130,
+     "modified": "Tue, 08 Dec 2026 07:34:39 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-10-20240703.1797.0/debian-10-20240703.1797.0-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "1099ea4bd1825cf0e22698479947389aed434cb228cae5acbfebb6040aa7c13e",
+     "status": 200,
+     "bytes": 298018938,
+     "modified": "Tue, 08 Dec 2026 07:34:21 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-10-20240703.1797.0/debian-10-20240703.1797.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "10631895c8423a5b312d145a1b77919650bccfcdd901e12eb78398566de93379",
+     "status": 200,
+     "bytes": 310248083,
+     "modified": "Tue, 08 Dec 2026 07:35:13 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-10-20240703.1797.0/debian-10-20240703.1797.0-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "a7fd0f1377866e5897556f15dca01e67714f3113c12b69acfc571f236dcfd8cb",
+     "status": 200,
+     "bytes": 298018942,
+     "modified": "Tue, 08 Dec 2026 07:34:55 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-10-20240703.1797.0/debian-10-20240703.1797.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "64cd1fea231f2a15a0ef469c05bdd6677cada8d41138e09ec09c6ce9e22d0899",
+     "status": 200,
+     "bytes": 294422254,
+     "modified": "Tue, 08 Dec 2026 07:35:28 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-10-20240703.1797.0/debian-10-20240703.1797.0-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "0154838024a251c2056683a3251fbaea18b41bc38687ec7b1192b3453dc655d3",
+     "status": 200,
+     "bytes": 281196516,
+     "modified": "Tue, 08 Dec 2026 07:35:44 GMT"
+    }
+   }
+  },
+  "cloud-image/debian-11": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-11.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/debian-11",
+   "versions": 1,
+   "newest": "20260618.2513.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-11-20260618.2513.0/debian-11-20260618.2513.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "56e17f251a7e3d13f7b71c4d810174c44b0c92a7b2069947acbef699a8d567d2",
+     "status": 200,
+     "bytes": 354731276,
+     "modified": "Tue, 08 Dec 2026 07:36:05 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-11-20260618.2513.0/debian-11-20260618.2513.0-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "e32198174b254cdd8164ccbf0c62090fd40c7b0946a0f64b9004627a15f6974d",
+     "status": 200,
+     "bytes": 325711506,
+     "modified": "Tue, 08 Dec 2026 07:36:21 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-11-20260618.2513.0/debian-11-20260618.2513.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "b31afd82c7dbf8602a72da924a9764ab4c704ddb4cded4c35bf2e4a3e09b1c5d",
+     "status": 200,
+     "bytes": 354731262,
+     "modified": "Tue, 08 Dec 2026 07:36:41 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-11-20260618.2513.0/debian-11-20260618.2513.0-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "1ef4b1e0f7618d6c4e58c6c9b7627ffe8cc7ecbc68a0b5b7beb8ec9b7593a749",
+     "status": 200,
+     "bytes": 325711492,
+     "modified": "Tue, 08 Dec 2026 07:36:58 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-11-20260618.2513.0/debian-11-20260618.2513.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "5190a6045cbcd187cd396aaa3c00976f7669b4707ae99da98207641feab71786",
+     "status": 200,
+     "bytes": 337338982,
+     "modified": "Tue, 08 Dec 2026 07:37:15 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-11-20260618.2513.0/debian-11-20260618.2513.0-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "31d3797ef0609d17c3c62f1852f7f48d87ee7518e17e564e245dfcacf6a7d275",
+     "status": 200,
+     "bytes": 306623177,
+     "modified": "Tue, 08 Dec 2026 07:37:33 GMT"
+    }
+   }
+  },
+  "cloud-image/debian-12": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/debian-12",
+   "versions": 3,
+   "newest": "20261217.2695.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "29378c9ea8c718379137281fe48d284253594007e334c600d02b3796bf069ce8",
+     "status": 200,
+     "bytes": 441223889,
+     "modified": "Fri, 18 Dec 2026 02:58:21 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "6dbe9c0a3347b9be1a34bdcdfedbe7aba5df8d8dce9dd06ab93262d4b48f2af5",
+     "status": 200,
+     "bytes": 428698267,
+     "modified": "Fri, 18 Dec 2026 03:02:45 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "02671edbb69e0c05d6901be4608c2d66b313e5e9c7a90bad91f387ec55e12563",
+     "status": 200,
+     "bytes": 441223876,
+     "modified": "Fri, 18 Dec 2026 02:57:04 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "2a5439369b851f5b951cde7a0e09b3b3851b8de4f7049351dc8208eee7ba0c0e",
+     "status": 200,
+     "bytes": 428696629,
+     "modified": "Fri, 18 Dec 2026 03:01:30 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "7e5292b1d679d2a2a38a3ef271bba9172ca41376a6f08f03c64fd5f23a549fc9",
+     "status": 200,
+     "bytes": 416637866,
+     "modified": "Fri, 18 Dec 2026 02:55:39 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "c8c3fa927762056b63f3331efa30c955c95373566f6613d10d932658b0e3c7ec",
+     "status": 200,
+     "bytes": 403146333,
+     "modified": "Fri, 18 Dec 2026 03:00:12 GMT"
+    }
+   }
+  },
+  "cloud-image/debian-13": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/debian-13",
+   "versions": 3,
+   "newest": "20261217.2695.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "d40944c5311f2ba0daeeafce2d6d072d838fd0437b17f53868dc73f21aad3cfc",
+     "status": 200,
+     "bytes": 430652139,
+     "modified": "Fri, 18 Dec 2026 02:49:29 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "7371e4ea68d3e406ab28490137c0c83fbca54c37b4fd0f56b946fffdc21cd4fb",
+     "status": 200,
+     "bytes": 426038863,
+     "modified": "Fri, 18 Dec 2026 02:53:43 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "6827f86b6b7304b209f5d715d4c84c519b04060600f4da85d1b12ff0f18c29ad",
+     "status": 200,
+     "bytes": 430651936,
+     "modified": "Fri, 18 Dec 2026 02:48:06 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "fe879730d565293850ec4820ff3191d4129a1837d5bc093f21bac0d9a9be69a8",
+     "status": 200,
+     "bytes": 426038866,
+     "modified": "Fri, 18 Dec 2026 02:52:24 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "bb4642cf8130700ab202cdb0a8da021772aa4648d0cb146bbc63b155ce097a39",
+     "status": 200,
+     "bytes": 409382962,
+     "modified": "Fri, 18 Dec 2026 02:46:52 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "57e4b35be919870c08f75634f0b65f725dd93f6937c1ba9dfef5531935b9fa88",
+     "status": 200,
+     "bytes": 404957767,
+     "modified": "Fri, 18 Dec 2026 02:51:10 GMT"
+    }
+   }
+  },
+  "cloud-image/rocky-8": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/rocky-8",
+   "versions": 1,
+   "newest": "8.10.20240528.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "fcaccce823409ec98fbe9668befe2a512c3434df6198fe7a9b6c1df6ccb44be4",
+     "status": 200,
+     "bytes": 2006555753,
+     "modified": "Mon, 07 Dec 2026 09:18:26 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "58927026b976abdbc3d59348d752331ccbfa48c20a67c1f6c21eebc6a8553258",
+     "status": 200,
+     "bytes": 1867104936,
+     "modified": "Mon, 07 Dec 2026 09:23:55 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "95b4496f30c7d26ec67cdc626f7b140c76023d0ffd02d7f671604cc9d786ecac",
+     "status": 200,
+     "bytes": 2006555835,
+     "modified": "Mon, 07 Dec 2026 09:15:58 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "19742f7e6636713b18665a13676ede8731aa99cbcf328da50359f9e774422bd8",
+     "status": 200,
+     "bytes": 1867104995,
+     "modified": "Mon, 07 Dec 2026 09:21:42 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "cfbbde07371f63b373ff170ffc0644c054f8a6928368d754f866d44cec283808",
+     "status": 200,
+     "bytes": 1984868590,
+     "modified": "Sat, 05 Dec 2026 19:07:18 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "f89aa6f6fa472f6c770560babb53b07b87a06fae9461047771f0a78e40c88851",
+     "status": 200,
+     "bytes": 1848270283,
+     "modified": "Sat, 05 Dec 2026 19:14:21 GMT"
+    }
+   }
+  },
+  "cloud-image/rocky-9": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/rocky-9",
+   "versions": 1,
+   "newest": "9.9.20261112.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "1a4aa61228c095efea819508333aa3ce63082e56c45f593c6dd08e38a61c4b9f",
+     "status": 200,
+     "bytes": 638946832,
+     "modified": "Mon, 07 Dec 2026 09:11:38 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "ecaaf4efc396d932da18a5de6105de4e8d1043859393a3e073a8a2554b15d680",
+     "status": 200,
+     "bytes": 520366936,
+     "modified": "Mon, 07 Dec 2026 09:13:34 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "60f125143f6928fdd52af7603cf160c2433653aed1efd549d011f27d465cddbb",
+     "status": 200,
+     "bytes": 638946828,
+     "modified": "Mon, 07 Dec 2026 09:10:34 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "7baae7887903aafa7d5f389d038afa5baae85c52ad9fb51ccd4c8554b043532b",
+     "status": 200,
+     "bytes": 520366923,
+     "modified": "Mon, 07 Dec 2026 09:12:39 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "b7aa1d104a37b013aab2b4ea85b0dd63caf55179e482ecee7b0738d24cb624a9",
+     "status": 200,
+     "bytes": 613891834,
+     "modified": "Sat, 05 Dec 2026 18:57:25 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "a5ba43a97cca183d24ee9401d14a409bda277d1f63f7b4ceb0670f80f921b0a6",
+     "status": 200,
+     "bytes": 498938427,
+     "modified": "Sat, 05 Dec 2026 19:00:30 GMT"
+    }
+   }
+  },
+  "cloud-image/ubuntu-14.04": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-14.04.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/ubuntu-14.04",
+   "versions": 1,
+   "newest": "20191107.0.1",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-14.04-20191107.0.1/ubuntu-14.04-20191107.0.1-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "4415e57575ecd76300a694f513d4836372c630e73587b63dc708ca03a7d89ace",
+     "status": 200,
+     "bytes": 260394987,
+     "modified": "Tue, 08 Dec 2026 09:29:22 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-14.04-20191107.0.1/ubuntu-14.04-20191107.0.1-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "01280eefc27408a74886cf275c77abcc5261d2a7c48ce23c5e79df01b34307f3",
+     "status": 200,
+     "bytes": 380557964,
+     "modified": "Tue, 08 Dec 2026 09:29:46 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-14.04-20191107.0.1/ubuntu-14.04-20191107.0.1-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "20b235e5974ffbaa15653ae6dd977ee8ed58529192c7ac6795c58a547b2ae8d0",
+     "status": 200,
+     "bytes": 260395001,
+     "modified": "Tue, 08 Dec 2026 09:30:01 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-14.04-20191107.0.1/ubuntu-14.04-20191107.0.1-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "6af956e04ba3df312ec7c0f71688aa8ffd2e9343f4bb94e0c7b962752d6d2301",
+     "status": 200,
+     "bytes": 380558202,
+     "modified": "Tue, 08 Dec 2026 09:30:25 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-14.04-20191107.0.1/ubuntu-14.04-20191107.0.1-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "4c25247e9bfa5d5f785b9608285dc58ee657dc6a0aecc43fdc1e26c231dd8012",
+     "status": 200,
+     "bytes": 244206631,
+     "modified": "Tue, 08 Dec 2026 09:30:43 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-14.04-20191107.0.1/ubuntu-14.04-20191107.0.1-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "2d126b11433777e0d5080072b4c2eab313cbc1d805cc35ff03130dbfb29f4b0e",
+     "status": 200,
+     "bytes": 357967644,
+     "modified": "Tue, 08 Dec 2026 09:31:04 GMT"
+    }
+   }
+  },
+  "cloud-image/ubuntu-16.04": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-16.04.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/ubuntu-16.04",
+   "versions": 1,
+   "newest": "20211001.0.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-16.04-20211001.0.0/ubuntu-16.04-20211001.0.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "3b45e9678b503a2cab751723191ec4dad0a4f8bdd036f463a4e824e29e241d60",
+     "status": 200,
+     "bytes": 309236262,
+     "modified": "Sat, 05 Dec 2026 20:10:04 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-16.04-20211001.0.0/ubuntu-16.04-20211001.0.0-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "c8904ac6c82e1b2dcd95217da7184af4a2581d8b4928237beb75ba1d7b335d94",
+     "status": 200,
+     "bytes": 462338144,
+     "modified": "Sat, 05 Dec 2026 20:14:12 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-16.04-20211001.0.0/ubuntu-16.04-20211001.0.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "b72c3bb5bd3832972c332a799dba8ca5056de44a93a4651093ad4db73c2f108e",
+     "status": 200,
+     "bytes": 309236237,
+     "modified": "Sat, 05 Dec 2026 20:09:03 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-16.04-20211001.0.0/ubuntu-16.04-20211001.0.0-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "893e026ef067a2c88ef8e4aa82c4015f9e9844db7f38943da9be646a3e3078ba",
+     "status": 200,
+     "bytes": 462338106,
+     "modified": "Sat, 05 Dec 2026 20:13:02 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-16.04-20211001.0.0/ubuntu-16.04-20211001.0.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "2eb3d399d1075d4992a135819a2d659e126409eaf84685f6deb4d2e7f68e5bd6",
+     "status": 200,
+     "bytes": 291704651,
+     "modified": "Sat, 05 Dec 2026 20:08:02 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-16.04-20211001.0.0/ubuntu-16.04-20211001.0.0-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "b1430e0a1dd246d8861c960c0dce63919c0d7ec451c517da2c4a175396841ea0",
+     "status": 200,
+     "bytes": 436269737,
+     "modified": "Sat, 05 Dec 2026 20:11:49 GMT"
+    }
+   }
+  },
+  "cloud-image/ubuntu-18.04": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/ubuntu-18.04",
+   "versions": 1,
+   "newest": "20230607.0.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-18.04-20230607.0.0/ubuntu-18.04-20230607.0.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "c539737b811d719776f6237c61aab1aa041046711d625750e598dee722f5397b",
+     "status": 200,
+     "bytes": 399535877,
+     "modified": "Sat, 05 Dec 2026 20:02:40 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-18.04-20230607.0.0/ubuntu-18.04-20230607.0.0-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "3b6bb2178f56a8421d3b065b9a5eb95a2e91908dc6e9423283ec1e3de4898874",
+     "status": 200,
+     "bytes": 370345774,
+     "modified": "Sat, 05 Dec 2026 20:06:34 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-18.04-20230607.0.0/ubuntu-18.04-20230607.0.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "642d26205686a7357033b16cefa1bc35e6d2d8b2b05e8f591f7c330844efbad1",
+     "status": 200,
+     "bytes": 399535905,
+     "modified": "Sat, 05 Dec 2026 20:01:30 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-18.04-20230607.0.0/ubuntu-18.04-20230607.0.0-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "1fcb12ced8802ac2fc0f0da22f9348354f434ffa8541cd995ea0877c762b014a",
+     "status": 200,
+     "bytes": 370345792,
+     "modified": "Sat, 05 Dec 2026 20:05:27 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-18.04-20230607.0.0/ubuntu-18.04-20230607.0.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "dbd824b6bb0dbbb23665f559a5d98b7f703e29a949f8fbd3200671816e43328f",
+     "status": 200,
+     "bytes": 375097016,
+     "modified": "Sat, 05 Dec 2026 20:00:21 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-18.04-20230607.0.0/ubuntu-18.04-20230607.0.0-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "4fabc8c69df0642244c8432a2eff2d4b4659c1dd1ced66a0db6465e6ba060827",
+     "status": 200,
+     "bytes": 346856902,
+     "modified": "Sat, 05 Dec 2026 20:04:17 GMT"
+    }
+   }
+  },
+  "cloud-image/ubuntu-20.04": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-20.04.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/ubuntu-20.04",
+   "versions": 1,
+   "newest": "20250624.0.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-20.04-20250624.0.0/ubuntu-20.04-20250624.0.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "89bafa5dfaea0b0c833e00bc467dede37f73cd92f9fcaf9a9dfb2fb3a3762b7e",
+     "status": 200,
+     "bytes": 640816036,
+     "modified": "Sat, 05 Dec 2026 19:53:44 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-20.04-20250624.0.0/ubuntu-20.04-20250624.0.0-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "09e9964b4f1fe66691f928a865eb70ec61e6ee5dc75b9002ab31dea22bacfcac",
+     "status": 200,
+     "bytes": 608485187,
+     "modified": "Sat, 05 Dec 2026 19:58:38 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-20.04-20250624.0.0/ubuntu-20.04-20250624.0.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "601cd11a4154053d33ede72746773399858769ad036d15adea0192a57d833e54",
+     "status": 200,
+     "bytes": 640815998,
+     "modified": "Sat, 05 Dec 2026 19:52:13 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-20.04-20250624.0.0/ubuntu-20.04-20250624.0.0-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "c40b1a88a0e82199892632d558db495728b57ed85066d18b114423501051f2c3",
+     "status": 200,
+     "bytes": 608485185,
+     "modified": "Sat, 05 Dec 2026 19:57:11 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-20.04-20250624.0.0/ubuntu-20.04-20250624.0.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "e20e311cff70c00ecfe1ef91d85c2c1e409e126fc3ccf6df42085fe9192a93bd",
+     "status": 200,
+     "bytes": 614128267,
+     "modified": "Sat, 05 Dec 2026 19:50:40 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-20.04-20250624.0.0/ubuntu-20.04-20250624.0.0-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "cfe1f260d6cc8b018b174ef4cef3b96e310abc84cfeccd5bcef717ad97698183",
+     "status": 200,
+     "bytes": 582007273,
+     "modified": "Sat, 05 Dec 2026 19:55:44 GMT"
+    }
+   }
+  },
+  "cloud-image/ubuntu-22.04": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/ubuntu-22.04",
+   "versions": 4,
+   "newest": "20261216.0.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-22.04-20261216.0.0/ubuntu-22.04-20261216.0.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "9cd63b4cb811f91e07ac8baf54983b49fe367ec5a0aeada8952e3967d36ed462",
+     "status": 200,
+     "bytes": 696463606,
+     "modified": "Thu, 17 Dec 2026 03:32:13 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-22.04-20261216.0.0/ubuntu-22.04-20261216.0.0-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "869e1804c6777c6055aa35a1c8068d9c3d0f3b1859f45f15a150e07b1f93c345",
+     "status": 200,
+     "bytes": 668866143,
+     "modified": "Thu, 17 Dec 2026 03:36:37 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-22.04-20261216.0.0/ubuntu-22.04-20261216.0.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "1765bd27920c1ce3d804bff76b3ef61f7f6dc69178fdfd30eea52ec60e868897",
+     "status": 200,
+     "bytes": 696463609,
+     "modified": "Thu, 17 Dec 2026 03:30:51 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-22.04-20261216.0.0/ubuntu-22.04-20261216.0.0-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "6267217114b2004c1212cfa1bda3d00c5a0658253a10376334628baad4fc47a9",
+     "status": 200,
+     "bytes": 668866140,
+     "modified": "Thu, 17 Dec 2026 03:35:20 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-22.04-20261216.0.0/ubuntu-22.04-20261216.0.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "b497b2af97ed3391b57c7117076c81a1038532d254b13c348b7f4eb25c5f3435",
+     "status": 200,
+     "bytes": 666388115,
+     "modified": "Thu, 17 Dec 2026 03:29:31 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-22.04-20261216.0.0/ubuntu-22.04-20261216.0.0-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "1bbc70b48f6497ea2bc6ad385e020c950753ff8f0edcbb5e33294c3f039af615",
+     "status": 200,
+     "bytes": 638299480,
+     "modified": "Thu, 17 Dec 2026 03:34:05 GMT"
+    }
+   }
+  },
+  "cloud-image/ubuntu-24.04": {
+   "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-24.04.json",
+   "status": 200,
+   "content_type": "application/json; charset=utf-8",
+   "ok": true,
+   "providers": {
+    "libvirt": [
+     "amd64",
+     "arm64"
+    ],
+    "qemu": [
+     "amd64",
+     "arm64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "cloud-image/ubuntu-24.04",
+   "versions": 2,
+   "newest": "20261215.0.0",
+   "files": {
+    "libvirt amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-24.04-20261215.0.0/ubuntu-24.04-20261215.0.0-amd64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "c35a88c13f01e3421cd8583c26ed386c34cc62bef36bda53078063da4b48f99a",
+     "status": 200,
+     "bytes": 599339816,
+     "modified": "Wed, 16 Dec 2026 11:20:43 GMT"
+    },
+    "libvirt arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-24.04-20261215.0.0/ubuntu-24.04-20261215.0.0-arm64-libvirt.box",
+     "checksum_type": "sha256",
+     "checksum": "1b4d766ff838e103f6bcca403881faa34f325e5a8f56c4fb2196430cf23462c7",
+     "status": 200,
+     "bytes": 595852494,
+     "modified": "Wed, 16 Dec 2026 11:26:41 GMT"
+    },
+    "qemu amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-24.04-20261215.0.0/ubuntu-24.04-20261215.0.0-amd64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "bed4beca5fb7a2f2ae71bdf0695b6ef59c205c4acf5b8588f5e72a6146bb0539",
+     "status": 200,
+     "bytes": 599339811,
+     "modified": "Wed, 16 Dec 2026 11:19:25 GMT"
+    },
+    "qemu arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-24.04-20261215.0.0/ubuntu-24.04-20261215.0.0-arm64-qemu.box",
+     "checksum_type": "sha256",
+     "checksum": "a8ed17e01473aed21b7d37639d532097ff2b5bc8c5d8721790ba96df295d8723",
+     "status": 200,
+     "bytes": 595851685,
+     "modified": "Wed, 16 Dec 2026 11:25:29 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-24.04-20261215.0.0/ubuntu-24.04-20261215.0.0-amd64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "74b1023fa90840e3cbf86d2dc4cb342dbf89de177f542cb3a9df72f28d04d6c9",
+     "status": 200,
+     "bytes": 556761281,
+     "modified": "Wed, 16 Dec 2026 11:18:07 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-24.04-20261215.0.0/ubuntu-24.04-20261215.0.0-arm64-virtualbox.box",
+     "checksum_type": "sha256",
+     "checksum": "f2d2336d8ce4a0ba464cd3e2e815b42a99aa15f2fc24a95402f32e872fcd1ae5",
+     "status": 200,
+     "bytes": 554211732,
+     "modified": "Wed, 16 Dec 2026 11:24:20 GMT"
+    }
+   }
+  },
+  "gusztavvargadr/ubuntu-server-2404-lts": {
+   "url": "https://registry.vagrant.gusztavvargadr.me/api/v2/vagrant/gusztavvargadr/ubuntu-server-2404-lts",
+   "status": 200,
+   "content_type": "application/json",
+   "ok": true,
+   "providers": {
+    "hyperv": [
+     "amd64"
+    ],
+    "libvirt": [
+     "amd64"
+    ],
+    "virtualbox": [
+     "amd64",
+     "arm64"
+    ],
+    "vmware_desktop": [
+     "amd64",
+     "arm64"
+    ]
+   },
+   "name": "gusztavvargadr/ubuntu-server-2404-lts",
+   "versions": 1,
+   "newest": "2611.0.0",
+   "files": {
+    "hyperv amd64": {
+     "url": "https://images.packer.gusztavvargadr.me/ubuntu-server-2404-lts/2611.0.0/hyperv/amd64/vagrant.box",
+     "checksum_type": "SHA256",
+     "checksum": "cd5ab34bc68d2f8c3adadc5ed6e427fd4ccc47afaffebec188d681cd6af4a52c",
+     "status": 200,
+     "bytes": 1627689778,
+     "modified": "Sun, 29 Nov 2026 23:09:24 GMT"
+    },
+    "libvirt amd64": {
+     "url": "https://images.packer.gusztavvargadr.me/ubuntu-server-2404-lts/2611.0.0/libvirt/amd64/vagrant.box",
+     "checksum_type": "SHA256",
+     "checksum": "fb3f6cd5d8d8b3f3b35532dd7cb7c4fb7d67b29237291ae43f38e39b4ad2dfa4",
+     "status": 200,
+     "bytes": 1580179335,
+     "modified": "Sun, 29 Nov 2026 23:16:08 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://images.packer.gusztavvargadr.me/ubuntu-server-2404-lts/2611.0.0/virtualbox/amd64/vagrant.box",
+     "checksum_type": "SHA256",
+     "checksum": "4292bbabd8c9e80ac096287402b72126e1bb893def9e4f43a4a7e8462a766b24",
+     "status": 200,
+     "bytes": 1582349765,
+     "modified": "Mon, 30 Nov 2026 12:17:55 GMT"
+    },
+    "virtualbox arm64": {
+     "url": "https://images.packer.gusztavvargadr.me/ubuntu-server-2404-lts/2611.0.0/virtualbox/arm64/vagrant.box",
+     "checksum_type": "SHA256",
+     "checksum": "dff4f1e94a6e715e25ab478ec0040889bc37d35e17a9a5c51bd0c10a738f0fc8",
+     "status": 200,
+     "bytes": 1583682064,
+     "modified": "Mon, 30 Nov 2026 12:53:35 GMT"
+    },
+    "vmware_desktop amd64": {
+     "url": "https://images.packer.gusztavvargadr.me/ubuntu-server-2404-lts/2611.0.0/vmware_desktop/amd64/vagrant.box",
+     "checksum_type": "SHA256",
+     "checksum": "98a4898b5fda26d32ad32de5c3440686502734fc6dfb20be39e51138a0591697",
+     "status": 200,
+     "bytes": 1688906912,
+     "modified": "Mon, 30 Nov 2026 12:00:21 GMT"
+    },
+    "vmware_desktop arm64": {
+     "url": "https://images.packer.gusztavvargadr.me/ubuntu-server-2404-lts/2611.0.0/vmware_desktop/arm64/vagrant.box",
+     "checksum_type": "SHA256",
+     "checksum": "6f8623047fabc3ff2976cc841d3e29b210e72c2ab9b5ade80fd86984b41d6450",
+     "status": 200,
+     "bytes": 1576408722,
+     "modified": "Mon, 30 Nov 2026 13:18:19 GMT"
+    }
+   }
+  },
+  "gusztavvargadr/windows-10": {
+   "url": "https://registry.vagrant.gusztavvargadr.me/api/v2/vagrant/gusztavvargadr/windows-10",
+   "status": 200,
+   "content_type": "application/json",
+   "ok": true,
+   "providers": {
+    "hyperv": [
+     "amd64"
+    ],
+    "libvirt": [
+     "amd64"
+    ],
+    "virtualbox": [
+     "amd64"
+    ],
+    "vmware_desktop": [
+     "amd64"
+    ]
+   },
+   "name": "gusztavvargadr/windows-10",
+   "versions": 1,
+   "newest": "2511.0.0",
+   "files": {
+    "hyperv amd64": {
+     "url": "https://images.packer.gusztavvargadr.me/windows-10-22h2-enterprise/2511.0.0/hyperv/amd64/vagrant.box",
+     "checksum_type": "SHA256",
+     "checksum": "fbe4effc7afd74e3b5c2ee6a4c6ee8f88eda438cc83b5cde52e823d6b92a74ff",
+     "status": 200,
+     "bytes": 10243304981,
+     "modified": "Sat, 31 Oct 2026 12:10:46 GMT"
+    },
+    "libvirt amd64": {
+     "url": "https://images.packer.gusztavvargadr.me/windows-10-22h2-enterprise/2511.0.0/libvirt/amd64/vagrant.box",
+     "checksum_type": "SHA256",
+     "checksum": "c05b43e9f5e3b46ddc9df4239275a16d137226f4f70c39ca98a1c08042ab5077",
+     "status": 200,
+     "bytes": 10859893852,
+     "modified": "Sat, 31 Oct 2026 12:10:50 GMT"
+    },
+    "virtualbox amd64": {
+     "url": "https://images.packer.gusztavvargadr.me/windows-10-22h2-enterprise/2511.0.0/virtualbox/amd64/vagrant.box",
+     "checksum_type": "SHA256",
+     "checksum": "020211c2edd44d5715e4deb3d4cd9b8e8391707ea730e045f9239615e18edc90",
+     "status": 200,
+     "bytes": 10393261058,
+     "modified": "Sat, 31 Oct 2026 12:33:39 GMT"
+    },
+    "vmware_desktop amd64": {
+     "url": "https://images.packer.gusztavvargadr.me/windows-10-22h2-enterprise/2511.0.0/vmware_desktop/amd64/vagrant.box",
+     "checksum_type": "SHA256",
+     "checksum": "a161645840ef2c3817470fa9742c4d5ed15651a4bd1d41c2bc027f8a1393d0c7",
+     "status": 200,
+     "bytes": 11623983528,
+     "modified": "Sat, 31 Oct 2026 12:35:39 GMT"
+    }
+   }
+  }
+ }
+}

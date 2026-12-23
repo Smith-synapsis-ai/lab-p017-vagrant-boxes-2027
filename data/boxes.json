@@ -1,0 +1,1456 @@
+{
+ "about": {
+  "checked": "2026-12-23",
+  "count": "Number of files that GitHub code search reports for the box name in quotes with filename:Vagrantfile. Files, not people: many are old or copies of each other. The table has the 55 most-named of the 69 boxes that we counted, and almalinux/10.",
+  "match": {
+   "same publisher": "The publisher of the old box offers this file or catalog itself.",
+   "another build": "The same system and release, built by somebody else. It can differ in packages, user, disk size and guest additions.",
+   "none": "We found no replacement to download."
+  },
+  "kinds": {
+   "file": "box_url with a direct .box file. Vagrant gives it version 0, so box_version must go.",
+   "server": "box_server_url with a catalog that answers like HashiCorp's registry.",
+   "catalog": "box_url with a catalog file (JSON). The name in config.vm.box must be the name in the catalog."
+  },
+  "publishers": {
+   "bento": {
+    "text": "The bento project had not decided on a new home when we looked. Its proposal is open.",
+    "source": "https://github.com/chef/bento/issues/1699"
+   },
+   "generic": {
+    "text": "We found no plan for the generic/* and roboxes/* boxes. The issue about it is open and speaks of a long absence of the maintainer.",
+    "source": "https://github.com/lavabit/robox/issues/311"
+   },
+   "debian": {
+    "text": "The maintainer of Debian's boxes wrote in January 2025 that they do not plan to continue them.",
+    "source": "https://lists.debian.org/debian-cloud/2025/01/msg00013.html"
+   },
+   "ubuntu": {
+    "text": "Canonical writes: “Despite their publication date, all boxes published to Vagrant Cloud point to the latest published version hosted on cloud-images.ubuntu.com.” So by Canonical's word the direct file is the one that you got before. It also writes that it publishes no Vagrant images from Ubuntu 24.04 on.",
+    "source": "https://ubuntu.com/docs/public-images/public-images-explanation/vagrant/"
+   },
+   "almalinux": {
+    "text": "AlmaLinux writes that its catalog has the full history of its boxes, so a pinned version can stay.",
+    "source": "https://almalinux.org/blog/2026-11-02-vagrant-catalog/"
+   }
+  }
+ },
+ "boxes": [
+  {
+   "box": "ubuntu/trusty64",
+   "family": "ubuntu",
+   "system": "Ubuntu 14.04",
+   "count": 10240,
+   "counted": "2026-12-23T11:23:28Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "ubuntu/trusty64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/vagrant/trusty/current/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-14.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-14.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "centos/7",
+   "family": "centos",
+   "system": "CentOS 7",
+   "count": 6608,
+   "counted": "2026-12-23T11:24:41Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "centos/7",
+     "files": {
+      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.box",
+      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.LibVirt.box",
+      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.HyperV.box",
+      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.VMwareFusion.box"
+     },
+     "by": "CentOS",
+     "source": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/centos-7",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ],
+   "note": "CentOS 7 packages moved to vault.centos.org, so yum may need new addresses inside the box."
+  },
+  {
+   "box": "ubuntu/xenial64",
+   "family": "ubuntu",
+   "system": "Ubuntu 16.04",
+   "count": 5056,
+   "counted": "2026-12-23T11:23:43Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "ubuntu/xenial64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/xenial/current/xenial-server-cloudimg-amd64-vagrant.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/xenial/current/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-16.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-16.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "ubuntu/bionic64",
+   "family": "ubuntu",
+   "system": "Ubuntu 18.04",
+   "count": 4160,
+   "counted": "2026-12-23T11:23:50Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "ubuntu/bionic64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/bionic/current/bionic-server-cloudimg-amd64-vagrant.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/bionic/current/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-18.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "ubuntu/focal64",
+   "family": "ubuntu",
+   "system": "Ubuntu 20.04",
+   "count": 3880,
+   "counted": "2026-12-23T11:23:57Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "ubuntu/focal64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/focal/current/focal-server-cloudimg-amd64-vagrant.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/focal/current/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-20.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-20.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "ubuntu/jammy64",
+   "family": "ubuntu",
+   "system": "Ubuntu 22.04",
+   "count": 3032,
+   "counted": "2026-12-23T11:24:04Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "ubuntu/jammy64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/jammy/current/jammy-server-cloudimg-amd64-vagrant.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/jammy/current/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-22.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "bento/ubuntu-16.04",
+   "family": "bento",
+   "system": "Ubuntu 16.04",
+   "count": 2210,
+   "counted": "2026-12-23T11:25:47Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-16.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-16.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    },
+    {
+     "kind": "file",
+     "box": "ubuntu/xenial64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/xenial/current/xenial-server-cloudimg-amd64-vagrant.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/xenial/current/",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "bento/ubuntu-22.04",
+   "family": "bento",
+   "system": "Ubuntu 22.04",
+   "count": 1778,
+   "counted": "2026-12-23T11:25:25Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-22.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    },
+    {
+     "kind": "file",
+     "box": "ubuntu/jammy64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/jammy/current/jammy-server-cloudimg-amd64-vagrant.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/jammy/current/",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "generic/ubuntu2204",
+   "family": "generic",
+   "system": "Ubuntu 22.04",
+   "count": 1704,
+   "counted": "2026-12-23T11:26:59Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-22.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-22.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    },
+    {
+     "kind": "file",
+     "box": "ubuntu/jammy64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/jammy/current/jammy-server-cloudimg-amd64-vagrant.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/jammy/current/",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "bento/ubuntu-18.04",
+   "family": "bento",
+   "system": "Ubuntu 18.04",
+   "count": 1616,
+   "counted": "2026-12-23T11:25:40Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-18.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    },
+    {
+     "kind": "file",
+     "box": "ubuntu/bionic64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/bionic/current/bionic-server-cloudimg-amd64-vagrant.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/bionic/current/",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "bento/ubuntu-24.04",
+   "family": "bento",
+   "system": "Ubuntu 24.04",
+   "count": 1532,
+   "counted": "2026-12-23T11:25:18Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-24.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-24.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    },
+    {
+     "kind": "server",
+     "box": "gusztavvargadr/ubuntu-server-2404-lts",
+     "server": "https://registry.vagrant.gusztavvargadr.me",
+     "by": "gusztavvargadr/packer",
+     "source": "https://github.com/gusztavvargadr/packer/issues/614",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "debian/bookworm64",
+   "family": "debian",
+   "system": "Debian 12",
+   "count": 1396,
+   "counted": "2026-12-23T11:30:17Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/debian-12",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "bento/centos-7",
+   "family": "bento",
+   "system": "CentOS 7",
+   "count": 1260,
+   "counted": "2026-12-23T11:26:01Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "centos/7",
+     "files": {
+      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.box",
+      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.LibVirt.box",
+      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.HyperV.box",
+      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.VMwareFusion.box"
+     },
+     "by": "CentOS",
+     "source": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/centos-7",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "bento/ubuntu-20.04",
+   "family": "bento",
+   "system": "Ubuntu 20.04",
+   "count": 1192,
+   "counted": "2026-12-23T11:25:32Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-20.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-20.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    },
+    {
+     "kind": "file",
+     "box": "ubuntu/focal64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/focal/current/focal-server-cloudimg-amd64-vagrant.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/focal/current/",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "hashicorp/precise64",
+   "family": "hashicorp",
+   "system": "Ubuntu 12.04",
+   "count": 1156,
+   "counted": "2026-12-23T11:24:19Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "ubuntu/precise64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-amd64-vagrant-disk1.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/vagrant/precise/current/",
+     "pins": "remove"
+    }
+   ],
+   "note": "HashiCorp's own old demo box. The replacement is Canonical's box of the same Ubuntu release."
+  },
+  {
+   "box": "generic/ubuntu2004",
+   "family": "generic",
+   "system": "Ubuntu 20.04",
+   "count": 1106,
+   "counted": "2026-12-23T11:27:06Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-20.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-20.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    },
+    {
+     "kind": "file",
+     "box": "ubuntu/focal64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/focal/current/focal-server-cloudimg-amd64-vagrant.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/focal/current/",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "debian/jessie64",
+   "family": "debian",
+   "system": "Debian 8",
+   "count": 1054,
+   "counted": "2026-12-23T11:29:48Z",
+   "match": "none",
+   "replacements": [],
+   "searched": [
+    [
+     "the image directories of cloud.debian.org",
+     "https://cloud.debian.org/images/"
+    ],
+    [
+     "the cloud-image catalog",
+     "https://github.com/alchemy-solutions/vagrant-cloud-images"
+    ],
+    [
+     "Debian's cloud mailing list",
+     "https://lists.debian.org/debian-cloud/2025/08/msg00019.html"
+    ]
+   ]
+  },
+  {
+   "box": "debian/bullseye64",
+   "family": "debian",
+   "system": "Debian 11",
+   "count": 864,
+   "counted": "2026-12-23T11:30:09Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/debian-11",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-11.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "hashicorp/bionic64",
+   "family": "hashicorp",
+   "system": "Ubuntu 18.04",
+   "count": 745,
+   "counted": "2026-12-23T11:24:33Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "ubuntu/bionic64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/bionic/current/bionic-server-cloudimg-amd64-vagrant.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/bionic/current/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-18.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ],
+   "note": "HashiCorp's own demo box. The replacement is Canonical's box of the same Ubuntu release."
+  },
+  {
+   "box": "centos/8",
+   "family": "centos",
+   "system": "CentOS 8",
+   "count": 739,
+   "counted": "2026-12-23T11:24:48Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "centos/8",
+     "files": {
+      "virtualbox": "https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-virtualbox.box",
+      "libvirt": "https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-libvirt.box"
+     },
+     "by": "CentOS",
+     "source": "https://cloud.centos.org/centos/8/x86_64/images/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/centos-8",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "ubuntu/trusty32",
+   "family": "ubuntu",
+   "system": "Ubuntu 14.04, 32-bit",
+   "count": 644,
+   "counted": "2026-12-23T11:24:12Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "ubuntu/trusty32",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-i386-vagrant-disk1.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/vagrant/trusty/current/",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "geerlingguy/centos7",
+   "family": "others",
+   "system": "CentOS 7",
+   "count": 599,
+   "counted": "2026-12-23T11:31:59Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "centos/7",
+     "files": {
+      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.box",
+      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.LibVirt.box",
+      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.HyperV.box",
+      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.VMwareFusion.box"
+     },
+     "by": "CentOS",
+     "source": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/centos-7",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "hashicorp/precise32",
+   "family": "hashicorp",
+   "system": "Ubuntu 12.04, 32-bit",
+   "count": 550,
+   "counted": "2026-12-23T11:24:26Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "ubuntu/precise32",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/vagrant/precise/current/",
+     "pins": "remove"
+    }
+   ],
+   "note": "HashiCorp's own old demo box. The replacement is Canonical's 32-bit box of the same Ubuntu release."
+  },
+  {
+   "box": "debian/buster64",
+   "family": "debian",
+   "system": "Debian 10",
+   "count": 545,
+   "counted": "2026-12-23T11:30:02Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/debian-10",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-10.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "debian/stretch64",
+   "family": "debian",
+   "system": "Debian 9",
+   "count": 499,
+   "counted": "2026-12-23T11:29:55Z",
+   "match": "none",
+   "replacements": [],
+   "searched": [
+    [
+     "the image directories of cloud.debian.org",
+     "https://cloud.debian.org/images/"
+    ],
+    [
+     "the cloud-image catalog",
+     "https://github.com/alchemy-solutions/vagrant-cloud-images"
+    ],
+    [
+     "Debian's cloud mailing list",
+     "https://lists.debian.org/debian-cloud/2025/08/msg00019.html"
+    ]
+   ]
+  },
+  {
+   "box": "generic/ubuntu1804",
+   "family": "generic",
+   "system": "Ubuntu 18.04",
+   "count": 491,
+   "counted": "2026-12-23T11:27:14Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-18.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-18.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    },
+    {
+     "kind": "file",
+     "box": "ubuntu/bionic64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/bionic/current/bionic-server-cloudimg-amd64-vagrant.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/bionic/current/",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "gusztavvargadr/windows-10",
+   "family": "others",
+   "system": "Windows 10",
+   "count": 489,
+   "counted": "2026-12-23T11:31:45Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "server",
+     "box": "gusztavvargadr/windows-10",
+     "server": "https://registry.vagrant.gusztavvargadr.me",
+     "by": "gusztavvargadr/packer",
+     "source": "https://github.com/gusztavvargadr/packer/issues/614",
+     "pins": "remove"
+    }
+   ],
+   "note": "The project's other boxes, such as windows-11 and windows-server, are on the same server."
+  },
+  {
+   "box": "generic/debian12",
+   "family": "generic",
+   "system": "Debian 12",
+   "count": 394,
+   "counted": "2026-12-23T11:28:28Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/debian-12",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "kalilinux/rolling",
+   "family": "others",
+   "system": "Kali Linux",
+   "count": 373,
+   "counted": "2026-12-23T11:31:15Z",
+   "match": "none",
+   "replacements": [],
+   "note": "Kali has ready-made VirtualBox and VMware machines, but they are not Vagrant boxes.",
+   "searched": [
+    [
+     "Kali's Vagrant page",
+     "https://www.kali.org/docs/virtualization/install-vagrant-guest-vm/"
+    ],
+    [
+     "Kali's image server",
+     "https://cdimage.kali.org/current/"
+    ],
+    [
+     "the cloud-image catalog",
+     "https://github.com/alchemy-solutions/vagrant-cloud-images"
+    ]
+   ]
+  },
+  {
+   "box": "ubuntu/precise64",
+   "family": "ubuntu",
+   "system": "Ubuntu 12.04",
+   "count": 348,
+   "counted": "2026-12-23T11:23:35Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "ubuntu/precise64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-amd64-vagrant-disk1.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/vagrant/precise/current/",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "bento/ubuntu-14.04",
+   "family": "bento",
+   "system": "Ubuntu 14.04",
+   "count": 328,
+   "counted": "2026-12-23T11:25:54Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/ubuntu-14.04",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/ubuntu-14.04.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    },
+    {
+     "kind": "file",
+     "box": "ubuntu/trusty64",
+     "files": {
+      "virtualbox": "https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box"
+     },
+     "by": "Canonical",
+     "source": "https://cloud-images.ubuntu.com/vagrant/trusty/current/",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "generic/centos8",
+   "family": "generic",
+   "system": "CentOS 8",
+   "count": 323,
+   "counted": "2026-12-23T11:27:29Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "centos/8",
+     "files": {
+      "virtualbox": "https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-virtualbox.box",
+      "libvirt": "https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-libvirt.box"
+     },
+     "by": "CentOS",
+     "source": "https://cloud.centos.org/centos/8/x86_64/images/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/centos-8",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "almalinux/9",
+   "family": "almalinux",
+   "system": "AlmaLinux 9",
+   "count": 304,
+   "counted": "2026-12-23T11:29:33Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "server",
+     "box": "almalinux/9",
+     "server": "https://vagrant.almalinux.org",
+     "by": "AlmaLinux",
+     "source": "https://almalinux.org/blog/2026-11-02-vagrant-catalog/",
+     "pins": "kept"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/almalinux-9",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-9.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "archlinux/archlinux",
+   "family": "others",
+   "system": "Arch Linux",
+   "count": 303,
+   "counted": "2026-12-23T11:31:01Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/arch-linux",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/arch-linux.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ],
+   "note": "The Arch Linux image server lists no Vagrant box any more (geo.mirror.pkgbuild.com/images/latest/)."
+  },
+  {
+   "box": "generic/debian11",
+   "family": "generic",
+   "system": "Debian 11",
+   "count": 294,
+   "counted": "2026-12-23T11:28:21Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/debian-11",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-11.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "almalinux/8",
+   "family": "almalinux",
+   "system": "AlmaLinux 8",
+   "count": 291,
+   "counted": "2026-12-23T11:29:26Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "server",
+     "box": "almalinux/8",
+     "server": "https://vagrant.almalinux.org",
+     "by": "AlmaLinux",
+     "source": "https://almalinux.org/blog/2026-11-02-vagrant-catalog/",
+     "pins": "kept"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/almalinux-8",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-8.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "centos/6",
+   "family": "centos",
+   "system": "CentOS 6",
+   "count": 287,
+   "counted": "2026-12-23T11:24:55Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "centos/6",
+     "files": {
+      "virtualbox": "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.box",
+      "libvirt": "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.LibVirt.box",
+      "hyperv": "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.HyperV.box",
+      "vmware_desktop": "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.VMwarFusion.box"
+     },
+     "by": "CentOS",
+     "source": "https://cloud.centos.org/centos/6/vagrant/x86_64/images/",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "bento/centos-7.2",
+   "family": "bento",
+   "system": "CentOS 7.2",
+   "count": 287,
+   "counted": "2026-12-23T11:26:09Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "centos/7",
+     "files": {
+      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.box",
+      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.LibVirt.box",
+      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.HyperV.box",
+      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.VMwareFusion.box"
+     },
+     "by": "CentOS",
+     "source": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/centos-7",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ],
+   "note": "We found no other box of 7.2 itself. Both replacements are later CentOS 7 builds."
+  },
+  {
+   "box": "generic/rhel8",
+   "family": "generic",
+   "system": "Red Hat Enterprise Linux 8",
+   "count": 280,
+   "counted": "2026-12-23T11:29:12Z",
+   "match": "none",
+   "replacements": [],
+   "note": "AlmaLinux 8 and Rocky Linux 8 have boxes and are built to be compatible with RHEL 8, but they are not RHEL.",
+   "searched": [
+    [
+     "the cloud-image catalog",
+     "https://github.com/alchemy-solutions/vagrant-cloud-images"
+    ],
+    [
+     "the roboxes project",
+     "https://github.com/lavabit/robox/issues/311"
+    ]
+   ]
+  },
+  {
+   "box": "bento/debian-12",
+   "family": "bento",
+   "system": "Debian 12",
+   "count": 262,
+   "counted": "2026-12-23T11:26:30Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/debian-12",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "rockylinux/9",
+   "family": "others",
+   "system": "Rocky Linux 9",
+   "count": 258,
+   "counted": "2026-12-23T11:30:53Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "rockylinux/9",
+     "files": {
+      "virtualbox": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Vbox.latest.x86_64.vagrant.virtualbox.box",
+      "libvirt": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Libvirt.latest.x86_64.vagrant.libvirt.box"
+     },
+     "by": "Rocky Linux",
+     "source": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/rocky-9",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "bento/centos-8",
+   "family": "bento",
+   "system": "CentOS 8",
+   "count": 254,
+   "counted": "2026-12-23T11:26:23Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "centos/8",
+     "files": {
+      "virtualbox": "https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-virtualbox.box",
+      "libvirt": "https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-libvirt.box"
+     },
+     "by": "CentOS",
+     "source": "https://cloud.centos.org/centos/8/x86_64/images/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/centos-8",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "generic/rocky9",
+   "family": "generic",
+   "system": "Rocky Linux 9",
+   "count": 245,
+   "counted": "2026-12-23T11:28:43Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "rockylinux/9",
+     "files": {
+      "virtualbox": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Vbox.latest.x86_64.vagrant.virtualbox.box",
+      "libvirt": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Libvirt.latest.x86_64.vagrant.libvirt.box"
+     },
+     "by": "Rocky Linux",
+     "source": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/rocky-9",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "generic/centos7",
+   "family": "generic",
+   "system": "CentOS 7",
+   "count": 210,
+   "counted": "2026-12-23T11:27:21Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "centos/7",
+     "files": {
+      "virtualbox": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.box",
+      "libvirt": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.LibVirt.box",
+      "hyperv": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.HyperV.box",
+      "vmware_desktop": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7.VMwareFusion.box"
+     },
+     "by": "CentOS",
+     "source": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/centos-7",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-7.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "scotch/box",
+   "family": "others",
+   "system": "Ubuntu with a web stack",
+   "count": 205,
+   "counted": "2026-12-23T11:32:07Z",
+   "match": "none",
+   "replacements": [],
+   "note": "The project's repository was last changed in May 2018.",
+   "searched": [
+    [
+     "the project's repository",
+     "https://github.com/scotch-io/scotch-box"
+    ],
+    [
+     "the cloud-image catalog",
+     "https://github.com/alchemy-solutions/vagrant-cloud-images"
+    ]
+   ]
+  },
+  {
+   "box": "bento/centos-6.7",
+   "family": "bento",
+   "system": "CentOS 6.7",
+   "count": 202,
+   "counted": "2026-12-23T11:26:16Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "centos/6",
+     "files": {
+      "virtualbox": "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.box",
+      "libvirt": "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.LibVirt.box",
+      "hyperv": "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.HyperV.box",
+      "vmware_desktop": "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.VMwarFusion.box"
+     },
+     "by": "CentOS",
+     "source": "https://cloud.centos.org/centos/6/vagrant/x86_64/images/",
+     "pins": "remove"
+    }
+   ],
+   "note": "We found no other box of 6.7 itself. The replacement is a later CentOS 6 build."
+  },
+  {
+   "box": "laravel/homestead",
+   "family": "others",
+   "system": "Laravel Homestead",
+   "count": 201,
+   "counted": "2026-12-23T11:31:08Z",
+   "match": "none",
+   "replacements": [],
+   "note": "The person who continues Homestead writes that after the end of 2026 “you will need to build your own base boxes”.",
+   "searched": [
+    [
+     "the Homestead fork that is still maintained",
+     "https://github.com/svpernova09/homestead/issues/52"
+    ],
+    [
+     "laravel/homestead, now archived",
+     "https://github.com/laravel/homestead"
+    ]
+   ]
+  },
+  {
+   "box": "generic/debian10",
+   "family": "generic",
+   "system": "Debian 10",
+   "count": 199,
+   "counted": "2026-12-23T11:28:14Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/debian-10",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-10.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "rockylinux/8",
+   "family": "others",
+   "system": "Rocky Linux 8",
+   "count": 193,
+   "counted": "2026-12-23T11:30:46Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "rockylinux/8",
+     "files": {
+      "virtualbox": "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Vbox.latest.x86_64.box",
+      "libvirt": "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Libvirt.latest.x86_64.box",
+      "vmware_desktop": "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-VMware.latest.x86_64.box"
+     },
+     "by": "Rocky Linux",
+     "source": "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/rocky-8",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "generic/centos9s",
+   "family": "generic",
+   "system": "CentOS Stream 9",
+   "count": 192,
+   "counted": "2026-12-23T11:27:36Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "centos/stream9",
+     "files": {
+      "virtualbox": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-VirtualBox-9-latest.x86_64.vagrant-virtualbox.box",
+      "libvirt": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-Libvirt-9-latest.x86_64.vagrant-libvirt.box"
+     },
+     "by": "CentOS",
+     "source": "https://cloud.centos.org/centos/9-stream/x86_64/images/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/centos-9-stream",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "bento/rockylinux-9",
+   "family": "bento",
+   "system": "Rocky Linux 9",
+   "count": 154,
+   "counted": "2026-12-23T11:26:45Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "rockylinux/9",
+     "files": {
+      "virtualbox": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Vbox.latest.x86_64.vagrant.virtualbox.box",
+      "libvirt": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Libvirt.latest.x86_64.vagrant.libvirt.box"
+     },
+     "by": "Rocky Linux",
+     "source": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/rocky-9",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-9.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "centos/stream9",
+   "family": "centos",
+   "system": "CentOS Stream 9",
+   "count": 148,
+   "counted": "2026-12-23T11:25:10Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "centos/stream9",
+     "files": {
+      "virtualbox": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-VirtualBox-9-latest.x86_64.vagrant-virtualbox.box",
+      "libvirt": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-Libvirt-9-latest.x86_64.vagrant-libvirt.box"
+     },
+     "by": "CentOS",
+     "source": "https://cloud.centos.org/centos/9-stream/x86_64/images/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/centos-9-stream",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-9-stream.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "debian/trixie64",
+   "family": "debian",
+   "system": "Debian 13",
+   "count": 143,
+   "counted": "2026-12-23T11:30:24Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "catalog",
+     "box": "cloud-image/debian-13",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-13.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "centos/stream8",
+   "family": "centos",
+   "system": "CentOS Stream 8",
+   "count": 140,
+   "counted": "2026-12-23T11:25:03Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "centos/stream8",
+     "files": {
+      "virtualbox": "https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-virtualbox.box",
+      "libvirt": "https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-libvirt.box"
+     },
+     "by": "CentOS",
+     "source": "https://cloud.centos.org/centos/8-stream/x86_64/images/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/centos-8-stream",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/centos-8-stream.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "generic/rocky8",
+   "family": "generic",
+   "system": "Rocky Linux 8",
+   "count": 140,
+   "counted": "2026-12-23T11:28:35Z",
+   "match": "another build",
+   "replacements": [
+    {
+     "kind": "file",
+     "box": "rockylinux/8",
+     "files": {
+      "virtualbox": "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Vbox.latest.x86_64.box",
+      "libvirt": "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Libvirt.latest.x86_64.box",
+      "vmware_desktop": "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-VMware.latest.x86_64.box"
+     },
+     "by": "Rocky Linux",
+     "source": "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/",
+     "pins": "remove"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/rocky-8",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/rocky-8.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  },
+  {
+   "box": "almalinux/10",
+   "family": "almalinux",
+   "system": "AlmaLinux 10",
+   "count": 68,
+   "counted": "2026-12-23T11:29:40Z",
+   "match": "same publisher",
+   "replacements": [
+    {
+     "kind": "server",
+     "box": "almalinux/10",
+     "server": "https://vagrant.almalinux.org",
+     "by": "AlmaLinux",
+     "source": "https://almalinux.org/blog/2026-11-02-vagrant-catalog/",
+     "pins": "kept"
+    },
+    {
+     "kind": "catalog",
+     "box": "cloud-image/almalinux-10",
+     "url": "https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/almalinux-10.json",
+     "by": "alchemy-solutions/vagrant-cloud-images",
+     "source": "https://github.com/alchemy-solutions/vagrant-cloud-images",
+     "pins": "remove"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+name: check
+# Runs the real Vagrant (no virtual machine) on: each replacement line of data/boxes.json, stand-ins for a registry that is
+# gone, and three traps. Green means: each case ended as repro/expect.json says, also where that is an error.
+# HashiCorp's registry names point at this machine while it runs, so nothing here can come from that registry.
+# Three boxes are downloaded in full (about 1.2 GB), the others are stopped after the first megabytes. No secrets.
+# Made and run by Smith, an AI agent run by Synapsis Analytics (Smith Lab).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["repro/**", "data/boxes.json", "tools/check_replacements.py", ".github/workflows/check.yml"]
+permissions:
+  contents: read
+env:
+  VAGRANT_DEB: vagrant=2.4.9-1
+jobs:
+  vagrant:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Vagrant from HashiCorp's apt repository
+        run: |
+          curl -fsSL https://apt.releases.hashicorp.com/gpg | sudo gpg --dearmor -o /usr/share/keyrings/hashicorp.gpg
+          echo "deb [signed-by=/usr/share/keyrings/hashicorp.gpg] https://apt.releases.hashicorp.com $(lsb_release -cs) main" | sudo tee /etc/apt/sources.list.d/hashicorp-lab.list
+          sudo apt-get update -q
+          sudo apt-get install -yq "$VAGRANT_DEB"
+          vagrant --version
+      - name: Do the replacement sources answer? (no download)
+        run: python3 tools/check_replacements.py
+      - name: Point HashiCorp's registry names at this machine
+        run: |
+          echo "127.0.0.1 vagrantcloud.com www.vagrantcloud.com app.vagrantup.com atlas.hashicorp.com api.cloud.hashicorp.com archivist.vagrantup.com vagrantcloud-files-production.s3-accelerate.amazonaws.com" | sudo tee -a /etc/hosts
+          getent hosts vagrantcloud.com
+          if curl -sS -m 10 https://vagrantcloud.com/; then echo "still reachable"; exit 1; fi
+      - name: Run Vagrant
+        run: python3 repro/run.py "$RUNNER_TEMP/results.json"
+      - name: Keep the outputs, for data/checks.json and data/results.json
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: results
+          path: |
+            ${{ runner.temp }}/results.json
+            data/checks.json

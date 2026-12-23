@@ -1,0 +1,307 @@
+{
+ "note": "Written on 23 December 2026 before the first run, from Vagrant's source (lib/vagrant/action/builtin/box_add.rb and templates/locales/en.yml). Changes after a run are listed in 'changed'. Each replacement line of data/boxes.json has the same expectation: Vagrant accepts it and the download starts.",
+ "changed": [],
+ "cases": [
+  {
+   "id": "standin-404",
+   "group": "standin",
+   "command": [
+    "vagrant",
+    "box",
+    "add",
+    "ubuntu/jammy64",
+    "--provider",
+    "virtualbox"
+   ],
+   "env": {
+    "VAGRANT_SERVER_URL": "http://127.0.0.1:8404"
+   },
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "The box 'ubuntu/jammy64' could not be found or could not be accessed in the remote catalog.",
+     "The requested URL returned error: 404"
+    ]
+   }
+  },
+  {
+   "id": "standin-410",
+   "group": "standin",
+   "command": [
+    "vagrant",
+    "box",
+    "add",
+    "ubuntu/jammy64",
+    "--provider",
+    "virtualbox"
+   ],
+   "env": {
+    "VAGRANT_SERVER_URL": "http://127.0.0.1:8410"
+   },
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "The box 'ubuntu/jammy64' could not be found or could not be accessed in the remote catalog.",
+     "The requested URL returned error: 410"
+    ]
+   }
+  },
+  {
+   "id": "standin-nothing-listens",
+   "group": "standin",
+   "command": [
+    "vagrant",
+    "box",
+    "add",
+    "ubuntu/jammy64",
+    "--provider",
+    "virtualbox"
+   ],
+   "env": {
+    "VAGRANT_SERVER_URL": "http://127.0.0.1:8499"
+   },
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "The box 'ubuntu/jammy64' could not be found or could not be accessed in the remote catalog.",
+     "Failed to connect to 127.0.0.1 port 8499"
+    ]
+   }
+  },
+  {
+   "id": "standin-no-such-name",
+   "group": "standin",
+   "command": [
+    "vagrant",
+    "box",
+    "add",
+    "ubuntu/jammy64",
+    "--provider",
+    "virtualbox"
+   ],
+   "env": {
+    "VAGRANT_SERVER_URL": "http://registry.invalid"
+   },
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "The box 'ubuntu/jammy64' could not be found or could not be accessed in the remote catalog.",
+     "Could not resolve host: registry.invalid"
+    ]
+   }
+  },
+  {
+   "id": "standin-web-page",
+   "group": "standin",
+   "command": [
+    "vagrant",
+    "box",
+    "add",
+    "ubuntu/jammy64",
+    "--provider",
+    "virtualbox"
+   ],
+   "env": {
+    "VAGRANT_SERVER_URL": "http://127.0.0.1:8200"
+   },
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "A name is required when adding a box file directly."
+    ]
+   }
+  },
+  {
+   "id": "standin-works",
+   "group": "standin",
+   "command": [
+    "vagrant",
+    "box",
+    "add",
+    "ubuntu/jammy64",
+    "--provider",
+    "virtualbox"
+   ],
+   "env": {
+    "VAGRANT_SERVER_URL": "http://127.0.0.1:8201"
+   },
+   "expect": {
+    "end": "added",
+    "contains": [
+     "Successfully added box 'ubuntu/jammy64' (v1.0.0) for 'virtualbox"
+    ]
+   }
+  },
+  {
+   "id": "up-404",
+   "group": "standin",
+   "config": [
+    "config.vm.box = \"ubuntu/jammy64\""
+   ],
+   "env": {
+    "VAGRANT_SERVER_URL": "http://127.0.0.1:8404"
+   },
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "Box 'ubuntu/jammy64' could not be found. Attempting to find and install...",
+     "could not be found or could not be accessed in the remote catalog.",
+     "The requested URL returned error: 404"
+    ]
+   }
+  },
+  {
+   "id": "up-web-page",
+   "group": "standin",
+   "config": [
+    "config.vm.box = \"ubuntu/jammy64\""
+   ],
+   "env": {
+    "VAGRANT_SERVER_URL": "http://127.0.0.1:8200"
+   },
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "Box file was not detected as metadata. Adding it directly..."
+    ]
+   }
+  },
+  {
+   "id": "up-works",
+   "group": "standin",
+   "config": [
+    "config.vm.box = \"ubuntu/jammy64\""
+   ],
+   "env": {
+    "VAGRANT_SERVER_URL": "http://127.0.0.1:8201"
+   },
+   "expect": {
+    "end": "added",
+    "contains": [
+     "Successfully added box 'ubuntu/jammy64' (v1.0.0) for 'virtualbox"
+    ]
+   }
+  },
+  {
+   "id": "up-registry-blocked",
+   "group": "standin",
+   "config": [
+    "config.vm.box = \"ubuntu/jammy64\""
+   ],
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "could not be found or could not be accessed in the remote catalog.",
+     "https://vagrantcloud.com/ubuntu/jammy64"
+    ]
+   }
+  },
+  {
+   "id": "trap-version-with-direct-file",
+   "group": "trap",
+   "config": [
+    "config.vm.box = \"ubuntu/xenial64\"",
+    "config.vm.box_version = \"20211001.0.0\"",
+    "config.vm.box_url = \"https://cloud-images.ubuntu.com/xenial/current/xenial-server-cloudimg-amd64-vagrant.box\""
+   ],
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "You specified a box version constraint with a direct box file path."
+    ]
+   }
+  },
+  {
+   "id": "full-direct-file",
+   "group": "full",
+   "config": [
+    "config.vm.box = \"ubuntu/xenial64\"",
+    "config.vm.box_url = \"https://cloud-images.ubuntu.com/xenial/current/xenial-server-cloudimg-amd64-vagrant.box\""
+   ],
+   "expect": {
+    "end": "added",
+    "contains": [
+     "Successfully added box 'ubuntu/xenial64' (v0) for 'virtualbox"
+    ]
+   }
+  },
+  {
+   "id": "trap-old-name-with-catalog",
+   "group": "trap",
+   "config": [
+    "config.vm.box = \"bento/debian-12\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json\""
+   ],
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "The box you're adding has a name different from the name you requested.",
+     "Requested name: bento/debian-12",
+     "Actual name: cloud-image/debian-12"
+    ]
+   }
+  },
+  {
+   "id": "full-catalog",
+   "group": "full",
+   "config": [
+    "config.vm.box = \"cloud-image/debian-12\"",
+    "config.vm.box_url = \"https://alchemy-solutions.github.io/vagrant-cloud-images/boxes/debian-12.json\""
+   ],
+   "expect": {
+    "end": "added",
+    "contains": [
+     "Successfully added box 'cloud-image/debian-12'"
+    ]
+   }
+  },
+  {
+   "id": "trap-environment-wins",
+   "group": "trap",
+   "config": [
+    "config.vm.box = \"almalinux/9\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\""
+   ],
+   "env": {
+    "VAGRANT_SERVER_URL": "http://127.0.0.1:8404"
+   },
+   "expect": {
+    "end": "failed",
+    "contains": [
+     "could not be found or could not be accessed in the remote catalog.",
+     "http://127.0.0.1:8404/almalinux/9"
+    ]
+   }
+  },
+  {
+   "id": "full-server",
+   "group": "full",
+   "format": "libvirt",
+   "config": [
+    "config.vm.box = \"almalinux/9\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\""
+   ],
+   "expect": {
+    "end": "added",
+    "contains": [
+     "Successfully added box 'almalinux/9'"
+    ]
+   }
+  },
+  {
+   "id": "pinned-version-at-almalinux",
+   "group": "trap",
+   "config": [
+    "config.vm.box = \"almalinux/9\"",
+    "config.vm.box_version = \"9.4.20240805\"",
+    "config.vm.box_server_url = \"https://vagrant.almalinux.org\""
+   ],
+   "expect": {
+    "end": "downloading",
+    "contains": [
+     "Adding box 'almalinux/9' (v9.4.20240805)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,2180 @@
+{
+ "source": "https://vagrantcloud.com/api/v2/vagrant/<owner>/<box>",
+ "first_read": "2026-12-23T11:25:06Z",
+ "last_read": "2026-12-23T11:36:42Z",
+ "requests": 56,
+ "note": "What the registry's public API answered. The answer has no date for a box or a version. A missing checksum is recorded as it came: empty, with type none.",
+ "boxes": {
+  "ubuntu/trusty64": {
+   "read": "2026-12-23T11:33:51Z",
+   "status": 200,
+   "name": "ubuntu/trusty64",
+   "versions": 1,
+   "newest": "20191107.0.0",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "centos/7": {
+   "read": "2026-12-23T11:33:54Z",
+   "status": 200,
+   "name": "centos/7",
+   "versions": 35,
+   "newest": "2004.01",
+   "providers": [
+    {
+     "name": "libvirt",
+     "architecture": "unknown",
+     "checksum_type": "sha256",
+     "checksum": "48e14597e88a0663b1748ac2239de6fea5e9976687f5c57b1ba2480612a0b154"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "sha256",
+     "checksum": "7e83943defcb5c4e9bebbe4184cce4585c82805a15e936b01b1e893b63dee2c5"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "unknown",
+     "checksum_type": "sha256",
+     "checksum": "7a23242c7b42be2b2ada25b09973601cc31aff6ef7deea5499ad7737ff3f3481"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "unknown",
+     "checksum_type": "sha256",
+     "checksum": "51bb0495a2c01f25ed511ab02608d05c868285d17372be4efedd798f9ac1c81f"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "ubuntu/xenial64": {
+   "read": "2026-12-23T11:33:57Z",
+   "status": 200,
+   "name": "ubuntu/xenial64",
+   "versions": 6,
+   "newest": "20211001.0.5",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "ubuntu/bionic64": {
+   "read": "2026-12-23T11:34:00Z",
+   "status": 200,
+   "name": "ubuntu/bionic64",
+   "versions": 510,
+   "newest": "20230607.0.5",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "ubuntu/focal64": {
+   "read": "2026-12-23T11:34:04Z",
+   "status": 200,
+   "name": "ubuntu/focal64",
+   "versions": 411,
+   "newest": "20240821.0.1",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "ubuntu/jammy64": {
+   "read": "2026-12-23T11:25:06Z",
+   "status": 200,
+   "name": "ubuntu/jammy64",
+   "versions": 206,
+   "newest": "20241002.0.0",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "bento/ubuntu-16.04": {
+   "read": "2026-12-23T11:34:07Z",
+   "status": 200,
+   "name": "bento/ubuntu-16.04",
+   "versions": 24,
+   "newest": "202212.11.0",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "bento/ubuntu-22.04": {
+   "read": "2026-12-23T11:34:10Z",
+   "status": 200,
+   "name": "bento/ubuntu-22.04",
+   "versions": 14,
+   "newest": "202510.26.0",
+   "providers": [
+    {
+     "name": "parallels",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "utm",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "utm",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "generic/ubuntu2204": {
+   "read": "2026-12-23T11:34:14Z",
+   "status": 200,
+   "name": "generic/ubuntu2204",
+   "versions": 30,
+   "newest": "4.3.12",
+   "providers": [
+    {
+     "name": "qemu",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "c6252ddb99513c8a4cfc729ea496d2d793e9f7e3eb68f47504b4fa955664a399"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "c6252ddb99513c8a4cfc729ea496d2d793e9f7e3eb68f47504b4fa955664a399"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "54841dc185756c1f704b9170fd7c9b69c9c5dc85a3ea72d436c7575e0445824b"
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "e6634fc0406aa5aa7d5efbd0798b1b5ebb67bc884b60f74ad1086935ac3fe43d"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "c3a76ebd98221eee3d3760d703f4f36a1e55006774dfc09026612deae27d084e"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "10c2a460ef7dde13cdf5ed2b8d8cca657a7fadcb1486a4b241d8edd637a02e8e"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "bento/ubuntu-18.04": {
+   "read": "2026-12-23T11:34:17Z",
+   "status": 200,
+   "name": "bento/ubuntu-18.04",
+   "versions": 33,
+   "newest": "202303.13.0",
+   "providers": [
+    {
+     "name": "parallels",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "bento/ubuntu-24.04": {
+   "read": "2026-12-23T11:34:20Z",
+   "status": 200,
+   "name": "bento/ubuntu-24.04",
+   "versions": 6,
+   "newest": "202510.26.0",
+   "providers": [
+    {
+     "name": "utm",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "utm",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "parallels",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "debian/bookworm64": {
+   "read": "2026-12-23T11:34:23Z",
+   "status": 200,
+   "name": "debian/bookworm64",
+   "versions": 12,
+   "newest": "12.20260519.1",
+   "providers": [
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "a7d25c16b12f22214cfd8f612e1d207334be275a57da1011b1f2d00ec77815b2"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "bento/centos-7": {
+   "read": "2026-12-23T11:34:26Z",
+   "status": 200,
+   "name": "bento/centos-7",
+   "versions": 47,
+   "newest": "202404.23.0",
+   "providers": [
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "bento/ubuntu-20.04": {
+   "read": "2026-12-23T11:34:30Z",
+   "status": 200,
+   "name": "bento/ubuntu-20.04",
+   "versions": 24,
+   "newest": "202407.23.0",
+   "providers": [
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "hashicorp/precise64": {
+   "read": "2026-12-23T11:34:33Z",
+   "status": 200,
+   "name": "hashicorp/precise64",
+   "versions": 2,
+   "newest": "1.1.0",
+   "providers": [
+    {
+     "name": "vmware_fusion",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "hyperv",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "generic/ubuntu2004": {
+   "read": "2026-12-23T11:34:36Z",
+   "status": 200,
+   "name": "generic/ubuntu2004",
+   "versions": 97,
+   "newest": "4.3.12",
+   "providers": [
+    {
+     "name": "qemu",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "968e9f933e8dfd0f66743f915a852cb1a93d4d5a1dd05ed04a066fc67323f484"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "968e9f933e8dfd0f66743f915a852cb1a93d4d5a1dd05ed04a066fc67323f484"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "b4d6a24608f65242abb19189de1703304c8a15f2090b46da02b0de9d234ca388"
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "d4ac14403b61fe0cdd41b1fd0d5c9c57b1d3339f10fe4b365bd316d6aae8b96a"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "4b48cac718f1b302491d19ca3b4868fa38df27d81bba7cfe67ccd2af24d22730"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "b73d73460828c89820acf21c491c3c2283a90356e16b9fff955a2dbafb28f213"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "debian/jessie64": {
+   "read": "2026-12-23T11:34:39Z",
+   "status": 200,
+   "name": "debian/jessie64",
+   "versions": 19,
+   "newest": "8.11.1",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "debian/bullseye64": {
+   "read": "2026-12-23T11:34:42Z",
+   "status": 200,
+   "name": "debian/bullseye64",
+   "versions": 18,
+   "newest": "11.20241217.1",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "hashicorp/bionic64": {
+   "read": "2026-12-23T11:34:45Z",
+   "status": 200,
+   "name": "hashicorp/bionic64",
+   "versions": 1,
+   "newest": "1.0.282",
+   "providers": [
+    {
+     "name": "hyperv",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "centos/8": {
+   "read": "2026-12-23T11:34:48Z",
+   "status": 200,
+   "name": "centos/8",
+   "versions": 2,
+   "newest": "2011.0",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "sha256",
+     "checksum": "fee51a026c1caa9d88a8c74f09352ef4b7606952285cdf2888ea062a8eee499f"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "unknown",
+     "checksum_type": "sha256",
+     "checksum": "9f26496a13bb560ae55d21c4e4b6f93bfb994a7b56923e6fc858845ac4c69e30"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "ubuntu/trusty32": {
+   "read": "2026-12-23T11:34:51Z",
+   "status": 200,
+   "name": "ubuntu/trusty32",
+   "versions": 1,
+   "newest": "20191107.0.0",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "geerlingguy/centos7": {
+   "read": "2026-12-23T11:34:54Z",
+   "status": 200,
+   "name": "geerlingguy/centos7",
+   "versions": 47,
+   "newest": "1.2.27",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "hashicorp/precise32": {
+   "read": "2026-12-23T11:34:58Z",
+   "status": 200,
+   "name": "hashicorp/precise32",
+   "versions": 1,
+   "newest": "1.0.0",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "debian/buster64": {
+   "read": "2026-12-23T11:35:01Z",
+   "status": 200,
+   "name": "debian/buster64",
+   "versions": 18,
+   "newest": "10.20231211.1",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "libvirt",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "debian/stretch64": {
+   "read": "2026-12-23T11:35:04Z",
+   "status": 200,
+   "name": "debian/stretch64",
+   "versions": 14,
+   "newest": "9.12.0",
+   "providers": [
+    {
+     "name": "libvirt",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "generic/ubuntu1804": {
+   "read": "2026-12-23T11:35:07Z",
+   "status": 200,
+   "name": "generic/ubuntu1804",
+   "versions": 155,
+   "newest": "4.3.12",
+   "providers": [
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "766d26500c42886e3a544fec448f5a654affe41233ee00dd2f8e706332e6b9b7"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "93b376bed09efca6e6f7a7ff8eae5366c3d0bfba4ba73a372630dcf4610bd514"
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "b0784d52550e57bfdd04c278e1f2462884ee175cfb264bb939dae17306cd1f94"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "4ff5ab17857c3409a46ca7ed453ce9e704b4911beb83315b51a29d55375a439e"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "f63c18cdc1691cbebeb21471931899932a2abe082bd27e8816d39ab43e2cabb8"
+    },
+    {
+     "name": "qemu",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "766d26500c42886e3a544fec448f5a654affe41233ee00dd2f8e706332e6b9b7"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "gusztavvargadr/windows-10": {
+   "read": "2026-12-23T11:35:10Z",
+   "status": 200,
+   "name": "gusztavvargadr/windows-10",
+   "versions": 2,
+   "newest": "2511.0.0",
+   "providers": [
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "c05b43e9f5e3b46ddc9df4239275a16d137226f4f70c39ca98a1c08042ab5077"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "fbe4effc7afd74e3b5c2ee6a4c6ee8f88eda438cc83b5cde52e823d6b92a74ff"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "a161645840ef2c3817470fa9742c4d5ed15651a4bd1d41c2bc027f8a1393d0c7"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "020211c2edd44d5715e4deb3d4cd9b8e8391707ea730e045f9239615e18edc90"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "generic/debian12": {
+   "read": "2026-12-23T11:35:13Z",
+   "status": 200,
+   "name": "generic/debian12",
+   "versions": 7,
+   "newest": "4.3.12",
+   "providers": [
+    {
+     "name": "docker",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "65f6f409c1f790470e93091b8b5cf44b3c6d73d4de149d9b587470ae4f2ce50d"
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "53345c6ef4ae47dce5271dde9b14dfaf636b9be4731ce1e7d51b41c7a73d829c"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "1e53241aa745809673e7ec81423530824fe666d6ad1ee10c19771c91aea65f64"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "i386",
+     "checksum_type": "sha256",
+     "checksum": "e99538a3c34de33cf31507f449632f459a731f7ee3cc488e03b17b787ab8e4e3"
+    },
+    {
+     "name": "qemu",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "923e4d14bbf207fbb40e97b27349030f9f54b2c3fb82edd8ae5d4ac900d3705c"
+    },
+    {
+     "name": "qemu",
+     "architecture": "i386",
+     "checksum_type": "sha256",
+     "checksum": "c804c5825ed6cf0644da005856d97d6cb72ec7b8fa444ebf051dd71825845419"
+    },
+    {
+     "name": "qemu",
+     "architecture": "arm",
+     "checksum_type": "sha256",
+     "checksum": "2848f61814ca4e190b94ae0d22a1290d2e6a1c785eefc0ae27a1507781c4cda9"
+    },
+    {
+     "name": "qemu",
+     "architecture": "arm64",
+     "checksum_type": "sha256",
+     "checksum": "07379a96502dec102b4eaa7bab1d727ee01084da0fb8f11e64cd421c2743e4c8"
+    },
+    {
+     "name": "qemu",
+     "architecture": "ppc64le",
+     "checksum_type": "sha256",
+     "checksum": "ac3c48eba5528423cb4934c5157c08def541a7077433243490d3d8d7e32307d8"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "331df10982e0d62807601bde9595a98076a441e1fbc7d28bab88271d5acf4748"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "i386",
+     "checksum_type": "sha256",
+     "checksum": "5e40e5dadae6d4d6fa37e43702bf0ba40901222d98e5dedf5c4520dcd8cf23cb"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "0de132959647f73b9e5240903d23162854caeec987e75f9371ed5a188a6f14ec"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "i386",
+     "checksum_type": "sha256",
+     "checksum": "c804c5825ed6cf0644da005856d97d6cb72ec7b8fa444ebf051dd71825845419"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "arm",
+     "checksum_type": "sha256",
+     "checksum": "2848f61814ca4e190b94ae0d22a1290d2e6a1c785eefc0ae27a1507781c4cda9"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "923e4d14bbf207fbb40e97b27349030f9f54b2c3fb82edd8ae5d4ac900d3705c"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "arm64",
+     "checksum_type": "sha256",
+     "checksum": "07379a96502dec102b4eaa7bab1d727ee01084da0fb8f11e64cd421c2743e4c8"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "ppc64le",
+     "checksum_type": "sha256",
+     "checksum": "ac3c48eba5528423cb4934c5157c08def541a7077433243490d3d8d7e32307d8"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "kalilinux/rolling": {
+   "read": "2026-12-23T11:35:17Z",
+   "status": 200,
+   "name": "kalilinux/rolling",
+   "versions": 31,
+   "newest": "2026.2.0",
+   "providers": [
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "614e30dfa5aa938b98db8348e6b02b6de374af516d1a078c4ccc16e84eeccb99"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "503366b477184fcfcbb3888f7e887d267d3b588dd697053ba99a3e9527370626"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "608d8733e2d31132c20a4d36312e19df793f59d5fb39bac84b8bb9ee5575daef"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "ee631b9fd3216558dbe2255b94e785e13ba07f8461f72f872067e16e9e6d2613"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "ubuntu/precise64": {
+   "read": "2026-12-23T11:35:20Z",
+   "status": 404,
+   "location": null
+  },
+  "bento/ubuntu-14.04": {
+   "read": "2026-12-23T11:35:23Z",
+   "status": 200,
+   "name": "bento/ubuntu-14.04",
+   "versions": 1,
+   "newest": "201808.24.0",
+   "providers": [
+    {
+     "name": "parallels",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "hyperv",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "generic/centos8": {
+   "read": "2026-12-23T11:35:26Z",
+   "status": 200,
+   "name": "generic/centos8",
+   "versions": 113,
+   "newest": "4.3.12",
+   "providers": [
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "6b04e4bcbd0a1cae2ace8127ff36d366effc13b85c3e62524adf7ae699c5cbb6"
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "e79a38419932b344368aeade5c7340cdc5ecacc8eef310090112e79e1965899d"
+    },
+    {
+     "name": "qemu",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "5b91ec83f539958a9da4c101c44c2c38315cb419f5b94f0ed97bc7f5e8719311"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "5b91ec83f539958a9da4c101c44c2c38315cb419f5b94f0ed97bc7f5e8719311"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "3635197d3fe5ee8d9257925533f796be0d895f33e394165278defcac8333f0d0"
+    },
+    {
+     "name": "docker",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "ceb89b560dd9cd87780be9193f0db6b13ed1f76a3625cb649c8023072d7508af"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "fac6ca684269b0645b7227c274107c71e934d93d84c429e7046d1e040adf56e1"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "almalinux/9": {
+   "read": "2026-12-23T11:35:29Z",
+   "status": 200,
+   "name": "almalinux/9",
+   "versions": 24,
+   "newest": "9.8.20260907",
+   "providers": [
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "a7c14477a3011c650a5d7224f5796c5ad34b21c677d5f188ec42bf2c5fa10faf"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "cf34952c305987daf864ca39b60b6ac957dc1a62315cd354db7596615ba01916"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "arm64",
+     "checksum_type": "sha256",
+     "checksum": "8accaaae98cc3b3bce03b8af1dd2da7d0f127cdbdd707c2ab173bff286a871cf"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "e38891c03747b2530efe719954662996d37e929784bf62003d38633208053f41"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "8993febf5c58f01478012e7ed234de4be7c4a5e8f2949cef0868eec368248fb7"
+    },
+    {
+     "name": "parallels",
+     "architecture": "arm64",
+     "checksum_type": "sha256",
+     "checksum": "99276fff5f82d04c2e620029d662b7b0adf27df5fa35bca69a48390bbdbd718f"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "archlinux/archlinux": {
+   "read": "2026-12-23T11:35:32Z",
+   "status": 200,
+   "versions": 0
+  },
+  "generic/debian11": {
+   "read": "2026-12-23T11:35:35Z",
+   "status": 200,
+   "name": "generic/debian11",
+   "versions": 45,
+   "newest": "4.3.12",
+   "providers": [
+    {
+     "name": "vmware_desktop",
+     "architecture": "i386",
+     "checksum_type": "sha256",
+     "checksum": "c6e2478f6bc2f41e8de42a0c25ca76b1c96224608eb81c3f6c3e3b2fcb521dc1"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "9a65daa606a89c6158e0da690e6adde8ca1fcdd2b777c1d003fe201b4164f1bf"
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "fc6a79550ff0a8c70af9be6c85df2808ff45b7a2a8c9d8c4a276d1b25e358b36"
+    },
+    {
+     "name": "qemu",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "49fb1fa375727d47038446b616be8e383946a0eb832c9a3c607bdbc968ea2666"
+    },
+    {
+     "name": "qemu",
+     "architecture": "i386",
+     "checksum_type": "sha256",
+     "checksum": "fbbe0f0afcb6dcaf720a01432d42027e63a8d71a169d0c34dc14b9117e055c81"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "i386",
+     "checksum_type": "sha256",
+     "checksum": "fbbe0f0afcb6dcaf720a01432d42027e63a8d71a169d0c34dc14b9117e055c81"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "49fb1fa375727d47038446b616be8e383946a0eb832c9a3c607bdbc968ea2666"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "37b9f5763e07e40eeb58c8ca3f021d115a5fdbb729c77d056c6e88d58fd29c4d"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "i386",
+     "checksum_type": "sha256",
+     "checksum": "8690514183762f8971153542902e98605ab560aec12d7a96f38bd23f9f1fe150"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "212e4436861acf3817d51cb3d3177a9dab7c5f16127e1a5c16e6ab43f7413f00"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "almalinux/8": {
+   "read": "2026-12-23T11:35:39Z",
+   "status": 200,
+   "name": "almalinux/8",
+   "versions": 35,
+   "newest": "8.10.20260928",
+   "providers": [
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "f85e252d220d8ca7ce92bd75b76110590ec0d7ccb1c9686b5b920bee28c56e2c"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "450ea1cff5260cd10e77a2b57cd90f53ef209c9f7afcb5e121b72c01cfae677c"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "9979227ccf48917abb0fdbbae3d46e8f0fe125325afc070c52af8bdfc82e0399"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "f76e0688431f9f297dbf7dba95481b859bdbc575669e58156291532d0594844a"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "centos/6": {
+   "read": "2026-12-23T11:35:42Z",
+   "status": 404,
+   "location": null
+  },
+  "bento/centos-7.2": {
+   "read": "2026-12-23T11:35:45Z",
+   "status": 200,
+   "name": "bento/centos-7.2",
+   "versions": 1,
+   "newest": "2.3.1",
+   "providers": [
+    {
+     "name": "vmware_desktop",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "parallels",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "generic/rhel8": {
+   "read": "2026-12-23T11:35:48Z",
+   "status": 200,
+   "name": "generic/rhel8",
+   "versions": 127,
+   "newest": "4.3.12",
+   "providers": [
+    {
+     "name": "qemu",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "d414cab75f7a41bdfcd73932ccf4cecf36e73066c896879b129cb270bbb69b26"
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "ac61846259a06a7047dd98cf3a070e112817c219033519a55f09e3428dd672d4"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "b437fffe25a1201573cf187a7c1ccc27186359f0031d8724ce19a1f786d5f30e"
+    },
+    {
+     "name": "docker",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "2aeab743994e80a11badc47a25c9fc0bd2572b666c43e1d73b0b3788769823c1"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "d414cab75f7a41bdfcd73932ccf4cecf36e73066c896879b129cb270bbb69b26"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "f4ceb913b33e65222ef206e88acb4f8e63ec0c52e20ae1222d1da8fc4cdeb804"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "38f2ea71aef1a13268c884ee7a418b01459938e687ed049124c5444ef6168729"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "bento/debian-12": {
+   "read": "2026-12-23T11:35:52Z",
+   "status": 200,
+   "name": "bento/debian-12",
+   "versions": 8,
+   "newest": "202510.26.0",
+   "providers": [
+    {
+     "name": "parallels",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "rockylinux/9": {
+   "read": "2026-12-23T11:35:55Z",
+   "status": 200,
+   "name": "rockylinux/9",
+   "versions": 6,
+   "newest": "6.0.0",
+   "providers": [
+    {
+     "name": "vmware_desktop",
+     "architecture": "arm64",
+     "checksum_type": "sha256",
+     "checksum": "08b43196c9a50dec64cd37f7d40220ee39170b86d0c4f41a52cb2ee40a3a2cca"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "2e4d6249cd431f90415eee228209d917556fa9e7c2e9cb4b3c93ab61271ec195"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "arm64",
+     "checksum_type": "sha256",
+     "checksum": "33556664c904c3d7b1f1c874bdfe55f883daa56a4cf302e1148308d206abc15a"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "b512430b42672a3ff0f72415848d96371527e82455865b6a70a865c512cf31b3"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "arm64",
+     "checksum_type": "sha256",
+     "checksum": "f3d6b5aab0ebe5a0703f53af7c8d04d27f428a8f7d91d5bbb7734fc19c7b3b06"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "926d6715617aed44ca71839f2aaedefbf676234192dec7b0cbb0eea056ff585c"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "bento/centos-8": {
+   "read": "2026-12-23T11:35:58Z",
+   "status": 200,
+   "name": "bento/centos-8",
+   "versions": 28,
+   "newest": "202112.19.0",
+   "providers": [
+    {
+     "name": "parallels",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "generic/rocky9": {
+   "read": "2026-12-23T11:36:01Z",
+   "status": 200,
+   "name": "generic/rocky9",
+   "versions": 27,
+   "newest": "4.3.12",
+   "providers": [
+    {
+     "name": "qemu",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "17c5134c2972fbd01de9b06e9f2eaffaa3bf47ff4d480c946e3c0feab21f95fb"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "17c5134c2972fbd01de9b06e9f2eaffaa3bf47ff4d480c946e3c0feab21f95fb"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "aeeb6e3b818443a6595c83477716bad840cb50aadcc13774a63f9c379bc383dd"
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "78e088ac12f04b315a0ab0fa2b6690331973478f49935d130b000dc615e67267"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "545fa964ccd2d6317486fbf2aa29635eed9e1494717ff3c714afbcdd011b5e8c"
+    },
+    {
+     "name": "docker",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "09d66d4ecf25ce58058514da1415a29a43b866fd79d1821dc95c01267f2f32d4"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "4edd5b06e0e23997f9265877f0a22fe6332af446cd18db287e8acb17d85571ab"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "generic/centos7": {
+   "read": "2026-12-23T11:36:04Z",
+   "status": 200,
+   "name": "generic/centos7",
+   "versions": 213,
+   "newest": "4.3.12",
+   "providers": [
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "8259f9e30052f93994beb52846a9e8a61836a4f5f176d6577e9b07c44383a1f1"
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "575a28f9a23d84332080bd105456b12a2e970d1bb08aa9601f12a620e12ab764"
+    },
+    {
+     "name": "qemu",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "e1173cae307e0d9c589af65beccdf589a791975d43485b3ca5eadeaea60f503c"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "e1173cae307e0d9c589af65beccdf589a791975d43485b3ca5eadeaea60f503c"
+    },
+    {
+     "name": "docker",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "93f49516d7259d615f04da86297badaa551d143208300da0d78111d70b4b328d"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "861aaf7ddbf6a0f82a2052a4d84528bbcccb156b7c89187523362ed0237b08b3"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "cc3f526b61b3647dd5c35922824cf8cad04bca2fb25577bca8992eb5c84ab4b6"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "scotch/box": {
+   "read": "2026-12-23T11:36:08Z",
+   "status": 200,
+   "name": "scotch/box",
+   "versions": 8,
+   "newest": "3.5",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "bento/centos-6.7": {
+   "read": "2026-12-23T11:36:11Z",
+   "status": 200,
+   "name": "bento/centos-6.7",
+   "versions": 2,
+   "newest": "2.2.7",
+   "providers": [
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "parallels",
+     "architecture": "unknown",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "laravel/homestead": {
+   "read": "2026-12-23T11:36:14Z",
+   "status": 200,
+   "name": "laravel/homestead",
+   "versions": 83,
+   "newest": "14.0.2",
+   "providers": [
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "sha512",
+     "checksum": "8e05492f4d029463c4d5b5ba9f1f4fd37c5e6c61dcf0a5fd2aece919f0750300ed3eb5b979405b53a66517b26ee2f8cccab57f5155a66c812fdb13f3bf42be31"
+    },
+    {
+     "name": "parallels",
+     "architecture": "arm64",
+     "checksum_type": "sha512",
+     "checksum": "da723261ce23faa742185278e9971dfbea724629771ff39af2d3078742efb152c84f0630147a5fa747a545cc15c9559ff7e995705da17f2ed99b49562e46ed43"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha512",
+     "checksum": "1e3f93500cb39e108956f81030e35b4662586793d8e9eaad918973b541db1d74f5a04e868c3f0d6bc2f7c5ecd2316d9d1dccfe06cc0c43620693f3860813d501"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "generic/debian10": {
+   "read": "2026-12-23T11:36:17Z",
+   "status": 200,
+   "name": "generic/debian10",
+   "versions": 124,
+   "newest": "4.3.12",
+   "providers": [
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "79844d8501e23fbca2ec5f2351b56e9e026eeeb2a9b5ba0c1a5d67f8a9aa7554"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "i386",
+     "checksum_type": "sha256",
+     "checksum": "2cf5948bc72327c1723c43fbec9912f332225ab14c44873f63097bb3df4c6823"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "6c19275312dc6507a65c75bd6f2c26b0ebf8028c8423f723cf36739765b64cbc"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "i386",
+     "checksum_type": "sha256",
+     "checksum": "ed53856dc7ebc17c08b55e11f7e1c4f5bf528c159f92643d8d8c52c3db8e3f42"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "693199cd33f303b79b0b44586e111adc483b01f01133d438adc7efa65b4ed976"
+    },
+    {
+     "name": "qemu",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "79844d8501e23fbca2ec5f2351b56e9e026eeeb2a9b5ba0c1a5d67f8a9aa7554"
+    },
+    {
+     "name": "qemu",
+     "architecture": "i386",
+     "checksum_type": "sha256",
+     "checksum": "2cf5948bc72327c1723c43fbec9912f332225ab14c44873f63097bb3df4c6823"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "cb8be6bd34c063fc9b2cf293dedbf02013030c3a16e5243c159873e09ffe5bb7"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "i386",
+     "checksum_type": "sha256",
+     "checksum": "9da9e1adda3e7ae8a360e4926721ead86f8c199b7ffba6f770dcb18cb6041d9f"
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "50aa875a4c59e1d3818fbaa534c34d3140b16927cd7f97220f19308814d302ec"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "rockylinux/8": {
+   "read": "2026-12-23T11:36:20Z",
+   "status": 200,
+   "name": "rockylinux/8",
+   "versions": 6,
+   "newest": "10.0.0",
+   "providers": [
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "e611a6da42f20218b8597c8f0814c9ddcf7f11ebd58d42d268b2e39916dadaac"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "arm64",
+     "checksum_type": "sha256",
+     "checksum": "be690355a177c166f5188d3569f84f4481e714c9f49057247cbbf9a78d53ec23"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "arm64",
+     "checksum_type": "sha256",
+     "checksum": "f2df78c6332fe22f1090e1769b83d4707e92c213c1a46e3f2ec37211e7aa4e4f"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "bd10f82844e7525da9aa2b295ff902332433b2b9c415110b4a4f8c8a1d4656c7"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "05fa64d55b1d34585c08f55837715c1d5c57662cf644af3a1784c4653b08c565"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "arm64",
+     "checksum_type": "sha256",
+     "checksum": "2b4b457b993106b4d0e25c8a005ebc5553f0992ee5da150a5976a80572a6a5ae"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "generic/centos9s": {
+   "read": "2026-12-23T11:36:23Z",
+   "status": 200,
+   "name": "generic/centos9s",
+   "versions": 30,
+   "newest": "4.3.12",
+   "providers": [
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "89cab4b9784845218120ddfe0426a631e128961ac03e3fe3a716083083cd8604"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "a9088adc5cd13f05624ff17468d8f148b13e580b5028e61609ef9ea1986437f8"
+    },
+    {
+     "name": "qemu",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "a9088adc5cd13f05624ff17468d8f148b13e580b5028e61609ef9ea1986437f8"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "dcc7b1ccb2692caa4bbd1ab345dbd84713e7914c5701d9d3ff774880cb305343"
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "5f56960730cde9be074c979986f8549e1b069b44c5a3405c742639476dfb454d"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "f75a6b49cc1c1b27f9bb9e26dcd4715ed8c8f272d1a39801c94ad5457821390a"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "bento/rockylinux-9": {
+   "read": "2026-12-23T11:36:27Z",
+   "status": 200,
+   "name": "bento/rockylinux-9",
+   "versions": 13,
+   "newest": "202510.26.0",
+   "providers": [
+    {
+     "name": "parallels",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "utm",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "utm",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "arm64",
+     "checksum_type": "none",
+     "checksum": ""
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "none",
+     "checksum": ""
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "centos/stream9": {
+   "read": "2026-12-23T11:36:30Z",
+   "status": 200,
+   "name": "centos/stream9",
+   "versions": 88,
+   "newest": "20260930.0",
+   "providers": [
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "b001b158a78f78b56a9680ea586fa47f7ebc0f731f1fc8dbbb44b4aa3f3973e3"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "a1705d6e0d1237c19118405d27ed0f125373a4711b5b4bf924dd1437d7323a59"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "debian/trixie64": {
+   "read": "2026-12-23T11:36:33Z",
+   "status": 200,
+   "name": "debian/trixie64",
+   "versions": 2,
+   "newest": "13.20260519.1",
+   "providers": [
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "69ece6e82bed2511b053c305d256cba6772abecbd424de59675630d44bc8b022"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "centos/stream8": {
+   "read": "2026-12-23T11:36:36Z",
+   "status": 200,
+   "name": "centos/stream8",
+   "versions": 2,
+   "newest": "20230710.0",
+   "providers": [
+    {
+     "name": "libvirt",
+     "architecture": "unknown",
+     "checksum_type": "sha256",
+     "checksum": "fd9d9ff306d1fd7ebcf685f1303c97f079534adbd23569bd1c614693e20f5ba3"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "unknown",
+     "checksum_type": "sha256",
+     "checksum": "ed09593d55b0f5551ad6546d063e9d92ab272899ac2f16d4ed15ee6d39a24345"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "generic/rocky8": {
+   "read": "2026-12-23T11:36:39Z",
+   "status": 200,
+   "name": "generic/rocky8",
+   "versions": 49,
+   "newest": "4.3.12",
+   "providers": [
+    {
+     "name": "qemu",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "db59d9b9e55d71b253fa058a1aed0c1163028d95c1dab83dd95959f3cfb1f121"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "1c079be51779269cabc378070afaa7fae53ce98044b93f06e065a338dd43b8ee"
+    },
+    {
+     "name": "docker",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "bc06261ce7485d6d6b00a169d3ddb5eae3ae5926ea1817a16c8d63b109a623b8"
+    },
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "db59d9b9e55d71b253fa058a1aed0c1163028d95c1dab83dd95959f3cfb1f121"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "3537d6facbef90653b65b9d3865ebe79cc3fde30335b17b65009a8c1cd6dbafd"
+    },
+    {
+     "name": "parallels",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "085d2456e7ccef1c806d77280b9134e2f5e8835c6971e854a911ddff4f1c7b04"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "646ec6bc3956797279b777f923e92b05f0d0e70b49a0fa459383c2e839ce3ad0"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  },
+  "almalinux/10": {
+   "read": "2026-12-23T11:36:42Z",
+   "status": 200,
+   "name": "almalinux/10",
+   "versions": 11,
+   "newest": "10.2.20260914",
+   "providers": [
+    {
+     "name": "libvirt",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "24b3ff7cd6810e5bf63614ab5c31496cb5496c329c3074ad29885ab370e2f9c1"
+    },
+    {
+     "name": "hyperv",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "f0e2c723d140b719fda6274993422bdd054095a7e6b2f9309a489236f3e3963e"
+    },
+    {
+     "name": "vmware_desktop",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "aac2498fe9525ee5f5099d9839bd74f490f5232843e6a88b0ad33e5f6c35ce28"
+    },
+    {
+     "name": "virtualbox",
+     "architecture": "amd64",
+     "checksum_type": "sha256",
+     "checksum": "709b59d1b51c311521e19c3df7a205b80ff5ef0e3471f96d111caaad2ce6fc38"
+    }
+   ],
+   "version_fields": [
+    "description_html",
+    "description_markdown",
+    "providers",
+    "status",
+    "version"
+   ]
+  }
+ }
+}
