@@ -77,6 +77,12 @@ def test_the_expected_errors_and_their_controls():
     for case in D["expect"]["cases"]:
         got = re.sub(r"\s+", " ", D["case"][case["id"]]["output"])
         assert end[case["id"]] == case["expect"]["end"] and all(re.sub(r"\s+", " ", t) in got for t in case["expect"]["contains"]), case["id"]
+    for bad in ("machines-file-at-top", "machines-catalog-at-top", "machines-version-at-top"):
+        assert end[bad] == ("added" if "file" in bad else "failed") and end[bad + "-fixed"] == "downloading", bad
+        broken, fixed = D["case"][bad]["config"], D["case"][bad + "-fixed"]["config"]
+        assert [x for x in fixed if not x.endswith("= nil")] == broken and len(fixed) == len(broken) + 1      # the fix is only the added line
+    wrong_box = D["case"]["machines-file-at-top"]
+    assert "almalinux/9" in wrong_box["box_list"] and "trusty" in wrong_box["system_in_box"] and wrong_box["status"] == 0      # the wrong system, and no error
     trap, full = D["case"]["trap-version-with-direct-file"]["config"], D["case"]["full-direct-file"]["config"]
     assert [x for x in trap if "box_version" not in x] == full      # the fix is only the removed line
 
@@ -120,7 +126,7 @@ def test_every_page(site):
     for p, text in pages.items():
         assert "Made by Smith, an AI agent run by Synapsis Analytics. No person has reviewed it." in shown(text), p
         assert "Not affiliated with HashiCorp" in text.split("<footer>")[1], p
-        assert text.count("<h1>") == 1 and text.count('id="limits"') == 1 and "Added, not booted" in shown(text) and "None," not in shown(text), p
+        assert text.count("<h1>") == 1 and text.count('id="limits"') == 1 and "Not booted, and mostly not downloaded in full." in shown(text) and "None," not in shown(text), p
         assert f'<link rel="canonical" href="{b.BASE}{p}">' in text and text.count(b.METER) == 1, p
         assert (ROOT / "meter" / re.search(re.escape(b.METER) + r"([a-z]+\.css)", text)[1]).exists(), p
         titles.add(re.search("<title>(.*)</title>", text)[1])
@@ -174,7 +180,7 @@ def test_no_page_says_that_the_registry_is_gone(site):
 def test_the_error_texts_are_labelled_as_stand_ins(site):
     pages, _ = site
     t = shown(pages[b.ERRORS])
-    assert "These texts are stand-ins" in t and "The real text will be recorded on the day" in t
+    assert "The texts in the first part are stand-ins" in t and "We plan to record the real text on the day" in t and "will be recorded" not in t
     part = pages[b.ERRORS].split('id="standins"')[1].split('id="traps"')[0]
     assert part.count("<pre") == part.count("Stand-in, <code>") == 6
     for up_id, add_id, *_ in b.STANDINS:
@@ -186,7 +192,7 @@ def test_careful_words(site):
     pages, _ = site
     for p, text in pages.items():
         t = shown(text)
-        for fine in ("That was the first date.", "(the only one)", "before the first run"):
+        for fine in ("That was the first date on this page.", "(the only one)", "before the first run", "The texts in the first part"):
             t = t.replace(fine, "")
         for word in ("nobody", "no one", "everyone", "everybody", "every box", "always", "never", "guaranteed", "the only", "the first", "drop-in", "identical"):
             assert not re.search(rf"\b{word}\b", t, re.I), (p, word)
@@ -206,3 +212,57 @@ def test_the_checks_can_fail():
     next(iter(broken["boxes"]["centos/7"]["providers"].values()))["result"] = "different"
     assert b.same_file(D, row) and not b.same_file({"same": broken}, row)
     assert b.checked({**D, "results": {**D["results"], "results": []}}, row["replacements"][0]) == "Not run"
+
+
+# ------------------------------------------------------------------ what a blind check of this repository found (23 December 2026)
+
+def test_the_fourth_trap(site):
+    pages, _ = site
+    home, errors = shown(pages[""]), shown(pages[b.ERRORS])
+    part = pages[""].split('id="traps"')[1].split("<h2")[0]
+    assert "Four traps" in home and part.count("<li>") == 4 and "box_url = nil next to box_server_url" in home
+    for i in ("machines-file-at-top", "machines-file-at-top-fixed"):
+        assert b.esc(b.shown(D, i)) in pages[b.ERRORS] and b.esc("\n".join(D["case"][i]["config"])) in pages[b.ERRORS], i
+    assert "This one gives no error" in errors and "ubuntu-cloudimg-trusty" in errors
+    assert "db.vm.box_url = nil" in pages[b.CHECK] and "also used by the machines below" in shown(pages[b.CHECK])
+
+
+def test_a_virtualbox_file_is_not_offered_for_other_providers(site):
+    pages, _ = site
+    rows = re.findall(r'<tr><th scope="row">(.*?)</tr>', pages[""].split('id="boxes"')[1].split("</table>")[0], re.S)
+    assert len(rows) == 56
+    more = 0
+    for row, text in zip(D["rows"], rows):
+        rep = next(iter(row["replacements"]), None)
+        if rep and rep["kind"] == "file":
+            cell = shown("<main>" + text.split('data-label="For"')[1].split(">", 1)[1] + "</main>").strip()
+            assert re.match(r"VirtualBox \((x86-64|32-bit x86)\)", cell), (row["box"], cell)
+            assert ("Files for " in cell) == (len(rep["files"]) > 1), (row["box"], cell)
+            more += "Files for " in cell
+            assert "This file: VirtualBox (" in pages[b.PAGE_OF[row["family"]]]
+    assert more == 18
+    assert "The `.box` lines are for VirtualBox." in b.readme(D)
+
+
+def test_old_systems_are_marked_beside_the_line(site):
+    pages, _ = site
+    marked = [r["box"] for r in D["rows"] if r["replacements"] and b.ended(r, D["about"])]
+    assert len(marked) == 31 and {"ubuntu/trusty64", "centos/7", "debian/bullseye64", "centos/stream8", "gusztavvargadr/windows-10"} <= set(marked)
+    assert not {"ubuntu/jammy64", "debian/bookworm64", "centos/stream9", "rockylinux/8", "almalinux/8"} & set(marked)
+    assert "31 of the 50 boxes with a line are marked" in shown(pages[""]) and shown(pages[""]).index("Use them only for machines") < shown(pages[""]).index("trusty-server-cloudimg")
+    for r in D["rows"]:
+        section = pages[b.PAGE_OF[r["family"]]].split(f'<h2 id="{b.anchor(r["box"])}">')[1].split("<h2")[0]
+        assert ("Old: no standard updates" in section) == bool(b.ended(r, D["about"])), r["box"]
+    assert all(date < "2026-12-23" for date in D["about"]["ended"]["systems"].values())
+
+
+@pytest.mark.parametrize("gone", ["Added, not booted", "most people need", "has not published", "is not published", "will be recorded", "every three hours and keep", "any more (geo", "only recent versions",
+                                  "in January 2025", "trixie64 only", "says that it does not know them", "name the box. The numbers", "same two commands"])
+def test_sentences_that_were_wrong_or_too_strong(site, gone):
+    pages, _ = site
+    for p, text in [*pages.items(), ("README", f"<main>{b.readme(D)}</main>")]:
+        assert gone not in shown(text), p
+
+
+def test_the_draft_note_is_in_the_readme_until_it_is_published():
+    assert bool(b.DRAFT) == ("Draft, not yet published" in (ROOT / "README.md").read_text(encoding="utf-8"))

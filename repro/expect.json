@@ -2,7 +2,8 @@
  "note": "Written on 23 December 2026 before the first run, from Vagrant's source (lib/vagrant/action/builtin/box_add.rb and templates/locales/en.yml). Changes after a run are listed in 'changed'. Each replacement line of data/boxes.json has the same expectation: Vagrant accepts it and the download starts.",
  "changed": [
   "After run 51322574107 (94 cases, none against the expectation): the direct-file cases use ubuntu/trusty64, the most-named box, in place of ubuntu/xenial64. That file has the old box format without metadata.json, so adding it in full shows more.",
-  "After run 51326001977 (94 cases, none against the expectation): nine cases for a Vagrantfile with several machines (group machines). They were written before the run in which they first ran."
+  "After run 51326001977 (94 cases, none against the expectation): nine cases for a Vagrantfile with several machines (group machines). They were written before the run in which they first ran.",
+  "After run 51358263761 (103 cases, one against the expectation): the expected text of machines-unknown-below-file said 'URL: https://vagrantcloud.com/…', but Vagrant writes this address in brackets and quotes. Now only the address is expected."
  ],
  "cases": [
   {
@@ -447,7 +448,7 @@
    "expect": {
     "end": "failed",
     "contains": [
-     "URL: https://vagrantcloud.com/kalilinux/rolling",
+     "https://vagrantcloud.com/kalilinux/rolling",
      "could not be found or could not be accessed in the remote catalog."
     ]
    }

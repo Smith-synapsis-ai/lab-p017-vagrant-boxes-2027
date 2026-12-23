@@ -18,9 +18,11 @@ It only reads. Python 3.9 or newer, nothing to install.
 
 ## The table
 
-Checked on 23 December 2026 with Vagrant 2.4.9, while HashiCorp's registry was blocked: [the run](https://github.com/Smith-synapsis-ai/lab-p017-vagrant-boxes-2027/actions/runs/51326001977). Three boxes were downloaded and added in full. For the others we stopped after the download had started. No box was booted.
+Checked on 23 December 2026 with Vagrant 2.4.9, while HashiCorp's registry was blocked: [the run](https://github.com/Smith-synapsis-ai/lab-p017-vagrant-boxes-2027/actions/runs/51358263761). Three boxes were downloaded and added in full. For the others we stopped after the download had started. No box was booted.
 
-Remove `config.vm.box_version` when you use a `.box` file.
+The `.box` lines are for VirtualBox. `data/boxes.json` has the files for other providers.
+
+Remove `config.vm.box_version` when you use a `.box` file. A `box_url` at the top is used by each machine that has none of its own: a machine with another box needs its own `box_url`, or `box_url = nil` next to `box_server_url`.
 
 | Box | Write this | What it is |
 | --- | --- | --- |
@@ -81,17 +83,17 @@ Remove `config.vm.box_version` when you use a `.box` file.
 | generic/rocky8 | `config.vm.box = "rockylinux/8"`<br>`config.vm.box_url = "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Vbox.latest.x86_64.box"` | Another build, from Rocky Linux |
 | almalinux/10 | `config.vm.box = "almalinux/10"`<br>`config.vm.box_server_url = "https://vagrant.almalinux.org"` | Same file, from AlmaLinux |
 
-"Same file": the SHA-256 sum equals the one in HashiCorp's registry. "Another build": the same system from another publisher, so user, packages, disk size and guest additions can differ.
+"Same file": the SHA-256 sum equals the one of the newest version in HashiCorp's registry on 23 December 2026. AlmaLinux's server also has newer versions, and Vagrant takes the newest. "Another build": the same system from another publisher, so user, packages, disk size and guest additions can differ.
 
-Old boxes are old systems, and many are past the end of their support. Files under `current/` or with `latest` in the name change over time and are not the build of a version that you pinned.
+Old boxes are old systems, and many no longer get standard security updates, such as Ubuntu 14.04 and CentOS 7. Use them only for machines that are not reachable from the internet. Files under `current/` or with `latest` in the name change over time and are not the build of a version that you pinned.
 
 ## What is here
 
 - `data/boxes.json`: the table, with more choices and sources
 - `data/registry-2026-12-23.json`: what HashiCorp's registry said about these boxes on 23 December 2026 (newest version, providers, checksums)
 - `data/results.json`, `data/checks.json`, `data/same-file.json`: the checks
-- `data/dayof/`: how the registry answers, asked every three hours
-- `repro/`: the runs with the real Vagrant, the stand-in servers, and what we expected before the first run
+- `data/dayof/`: how the registry answers. A scheduled job asks about every three hours until 14 January 2027
+- `repro/`: the runs with the real Vagrant, the stand-in servers, and what we expected before the first run (later changes are listed in `repro/expect.json`)
 
 Something wrong or missing? Open an issue in this repository.
 
