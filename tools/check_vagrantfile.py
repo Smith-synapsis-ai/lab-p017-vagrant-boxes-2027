@@ -42,6 +42,9 @@ def lines(rep: dict, var: str = "config", provider: str = "virtualbox") -> list[
     return out
 
 
+FOLDER = 'synced_folder ".", "/vagrant"'      # switches the shared folder on again, where the box switches it off
+
+
 def kinds(rep: dict) -> dict:
     """{provider: processors} that a replacement has a box for. A direct file is for x86."""
     return {p: ["amd64"] for p in rep["files"]} if rep["kind"] == "file" else rep["providers"]
@@ -93,12 +96,27 @@ class Scope:
         return None if s is None or s.own[field]["source"] == "nil" else s.own[field]
 
 
-def read(text: str) -> tuple[list[Scope], list[tuple[int, str]]]:
-    """The scopes (config, each vm.define block, each provider override) with their settings, and all strings with their line."""
-    top = Scope("", None, "config")
-    scopes, names, strings = [top], {}, []
-    in_comment = False
-    for number, raw in enumerate(text.splitlines(), 1):
+TOKEN = re.compile(r"(?<![\w.:@$?!])(do|end|if|unless|while|until|for|case|begin|def|class|module)(?![\w?!]|\s*=>|:(?!:))|[{}]")
+HEREDOC = re.compile(r"""<<[-~](["'`]?)(\w+)\1|<<(["'`]?)([A-Z]\w*)\3""")
+STARTS = re.compile(r"(?:^|[;=(\[,{|&]|\b(?:then|else|do|return|and|or|not))\s*$")      # what can stand before an "if" that opens a block
+
+
+def blank(line: str) -> str:
+    """The line with the inside of its strings replaced by spaces, so that a word or a bracket in a string does not count."""
+    return PATTERN.sub(lambda m: m["q"] + " " * len(m["text"]) + m["q"], line)
+
+
+def code_lines(text: str) -> list[tuple[int, str, bool]]:
+    """(number, line without comment, is it Ruby). Lines inside a here-document are text for another program, not Ruby."""
+    out, waiting, in_comment = [], [], False
+    rows = text.splitlines()
+    for number, raw in enumerate(rows, 1):
+        if waiting:
+            if raw.strip() == waiting[0]:
+                waiting.pop(0)
+            else:
+                out.append((number, strip_comment(raw), False))
+            continue
         if raw.startswith("=begin"):
             in_comment = True
         if in_comment:
@@ -107,10 +125,66 @@ def read(text: str) -> tuple[list[Scope], list[tuple[int, str]]]:
         if raw.strip() == "__END__":
             break
         line = strip_comment(raw)
+        out.append((number, line, True))
+        waiting = [tag for m in HEREDOC.finditer(line) for tag in [m[2] or m[4]] if any(x.strip() == tag for x in rows[number:])]
+    return out
+
+
+def read(text: str, by_indentation: bool = False) -> tuple[list[Scope], list[tuple[int, str]], bool]:
+    """The scopes (config, each vm.define block, each provider override) with their settings, all strings with their line, and
+    True if it is not sure which machine a line belongs to.
+
+    A block variable has its meaning only inside its block, and two blocks can use the same name (config.vm.define "web" do |config|).
+    So the end of each block matters. It is found by counting do, if, end and so on. If that does not come out even, for example because
+    of a string over several lines, the file is read again and a block ends at the first "end" that is not indented further.
+    """
+    top = Scope("", None, "config")
+    scopes, names, strings = [top], {}, []
+    opened, even, reused = [], True, False      # opened: (what ends it, indentation, the variables with what they meant before)
+
+    def close(word: str, indent: int) -> bool:
+        if by_indentation:
+            while opened and opened[-1][1] >= indent and any(b[0] == word for b in opened):
+                forget(opened.pop())
+            return True
+        if not opened or opened[-1][0] != word:
+            return False
+        forget(opened.pop())
+        return True
+
+    def forget(block: tuple) -> None:
+        for name, meant in reversed(block[2]):
+            if meant:
+                names[name] = meant
+
+    for number, line, ruby in code_lines(text):
         strings += [(number, m["text"]) for m in PATTERN.finditer(line)]
-        block = BLOCK.search(line)
+        if not ruby:
+            continue
+        plain, indent = blank(line), len(line.expandtabs(2)) - len(line.expandtabs(2).lstrip())
+        block, loop, ends = BLOCK.search(plain), False, []
+        start = block.start() if block else len(line)
+        before = []      # what the variables of this block meant before it
+        for m in TOKEN.finditer(plain):
+            word = m[0]
+            if word in ("end", "}"):
+                if m.start() > start:
+                    ends.append(word)      # after the settings on this line
+                elif not by_indentation or not plain[:m.start()].strip():
+                    even = close(word, indent) and even
+            elif word in ("do", "{"):
+                if word == "do" and loop:
+                    loop = False      # while … do is one block
+                elif m.start() == start:
+                    opened.append(("end" if word == "do" else "}", indent, before))
+                elif not by_indentation:
+                    opened.append(("end" if word == "do" else "}", indent, []))
+            elif not by_indentation and STARTS.search(plain[:m.start()]):
+                loop = word in ("while", "until", "for")
+                opened.append(("end", indent, []))
         if block:
             args = [a.strip() for a in block[1].split(",") if a.strip()]
+            before += [(a, names.get(a)) for a in args]
             owner = OWNER.search(line[:block.start()])
             if owner:
                 parent = names.get(owner[1], top)
@@ -125,13 +199,18 @@ def read(text: str) -> tuple[list[Scope], list[tuple[int, str]]]:
             elif "Vagrant.configure" in line or "Vagrant::Config" in line:
                 for a in args:
                     names[a] = top
+            reused = reused or any(meant and names[a] is not meant for a, meant in before)
         rest = line[block.end():] if block else line
         for part in re.split(r";(?=\s*\w+\.vm\.)", rest):
             m = ASSIGN.search(part)
             if m:
                 text_value, source = value(re.sub(r"\s*(?:;\s*)?(?:\bend|\})\s*$", "", m[3]) if block else m[3])
                 names.get(m[1], top).own[m[2]] = {"field": m[2], "line": number, "value": text_value, "source": source, "var": m[1]}
-    return scopes, strings
+        for word in ends:
+            even = close(word, indent) and even
+    if by_indentation:
+        return scopes, strings, reused
+    return (scopes, strings, False) if even and not opened else read(text, by_indentation=True)
 
 
 # ------------------------------------------------------------------ judging
@@ -151,6 +230,20 @@ def other_box(scope: Scope, holder: Scope, scopes: list) -> bool:
     if there:
         return name(mine) != name(there)
     return len({name(s.get("box")) for s in scopes if s.get("box") and s.holder("box_url") is holder}) > 1      # one address, several names
+
+
+def relative(name: str, table: dict) -> dict | None:
+    """A row for a box that has none of its own, but is a replacement in the table (such as cloud-image/ubuntu-22.04)."""
+    for row in table.values():
+        for rep in row["replacements"]:
+            if rep["box"].lower() == name.lower():
+                return {"box": rep["box"], "system": row["system"], "match": "same publisher", "replacements": [rep], "own": True}
+    return None
+
+
+def on_server(name: str, table: dict) -> dict | None:
+    """The replacement with a server for other boxes of the same owner (such as gusztavvargadr/windows-11)."""
+    return next((rep for row in table.values() for rep in row["replacements"] if rep["kind"] == "server" and rep["box"].split("/")[0] == name.lower().split("/")[0]), None)
 
 
 def judge(scope: Scope, table: dict, provider: str, scopes: list) -> dict | None:
@@ -179,14 +272,15 @@ def judge(scope: Scope, table: dict, provider: str, scopes: list) -> dict | None
     if server and not REGISTRY.match(server["value"]):
         return {**out, "state": "ok", "text": f"box_server_url on line {server['line']} does not point at HashiCorp's registry."}
     name = box["value"]
-    row = table.get(name.lower())
+    row = table.get(name.lower()) or relative(name, table)
     out["remove"] = [x for x in (url, server) if x]      # they point at the registry
     if not re.fullmatch(r"[^/\s:]+/[^/\s:]+", name):
         if REGISTRY.match(name):
             return {**out, "state": "unknown", "text": "The name is an address at HashiCorp's registry. Write the short name and look it up here."}
         return {**out, "state": "ok" if not url else "unknown", "text": "This is not a name in HashiCorp's registry (those look like owner/box)." if not url else f"box_url on line {url['line']} points at HashiCorp's registry, and the box is not in our table."}
     if not row:
-        return {**out, "state": "unknown", "text": "This box is not in our table, so we do not know a replacement."}
+        near = on_server(name, table)
+        return {**out, "state": "unknown", "text": "This box is not in our table, so we do not know a replacement." + (f" {near['by']} has its own server for its boxes, {near['server']}. We did not check whether this one is there. If it is, write: {box['var']}.vm.box_server_url = \"{near['server']}\"" if near else "")}
     out["row"] = row
     if not row["replacements"]:
         return {**out, "state": "none", "text": "No replacement found. We looked at: " + "; ".join(f"{n} ({u})" for n, u in row["searched"]) + "."}
@@ -195,7 +289,7 @@ def judge(scope: Scope, table: dict, provider: str, scopes: list) -> dict | None
         there = sorted({p for r in row["replacements"] for p in kinds(r)}, key=PROVIDERS.index)
         return {**out, "state": "none", "text": f"We know no box for the provider {provider}. The replacements that we know are for: {', '.join(there)}."}
     first = fit[0]
-    out.update(state="replace", lines=lines(first, box["var"], provider), first=first, others=fit[1:], provider=provider)
+    out.update(state="replace", lines=lines(first, box["var"], provider), first=first, others=fit[1:], provider=provider, own=row.get("own", False))
     out["match"] = row["match"] if first is row["replacements"][0] else "another build"      # "match" in the table is about the first replacement
     if kinds(first)[provider] == ["arm64"]:
         out["text"] = f"For {provider} this source has ARM64 only. "
@@ -210,7 +304,7 @@ def inherited(results: list, scopes: list, table: dict) -> None:
     """A setting at the top is used by each machine below that does not set it. Adds the lines with nil that stop this where it does harm.
 
     box_url wins over the name and over box_server_url. So a machine with another box gets the file of the box at the top, and
-    Vagrant stores that file under the machine's own box name, without an error.
+    Vagrant stores that file under the machine's own box name, without an error (with a box_version of its own, it stops).
     """
     of = {id(r["scope"]): r for r in results}
     before = {id(r): list(r["remove"]) for r in results}
@@ -220,8 +314,9 @@ def inherited(results: list, scopes: list, table: dict) -> None:
         users = [of[id(holder)]] if id(holder) in of else [r for r in results if r["scope"].get(item["field"]) is item]
         return all(any(x is item for x in before[id(r)]) for r in users)
 
-    for r in results:
-        scope, nil = r["scope"], []
+    nils = {id(r): [] for r in results}
+    for r in results:      # the versions first: whether one stays decides what a box_url from the top does
+        scope, nil = r["scope"], nils[id(r)]
         for item in before[id(r)]:
             holder = scope.holder(item["field"])
             if holder is not scope and not goes(item, holder):
@@ -229,6 +324,8 @@ def inherited(results: list, scopes: list, table: dict) -> None:
                 if item["field"] == "box_version":
                     nil.append("box_version")
                     r["why"].append(f"Line {item['line']} pins a version for another box, which can keep it. Without the line with box_version = nil, that version is used here too.")
+    for r in results:
+        scope, nil = r["scope"], nils[id(r)]
         if scope.parent and scope.holder("box") is scope:
             for field in ("box_url", "box_server_url"):
                 if any(f".vm.{field} = " in x for x in r["lines"]) or (field in scope.own and not any(x is scope.own[field] for x in r["remove"])):
@@ -248,7 +345,10 @@ def inherited(results: list, scopes: list, table: dict) -> None:
                 place = f"line {item['line']}" if item["line"] else "the lines for the box at the top"
                 nil.append(field)
                 if field == "box_url":
+                    version = scope.get("box_version")
+                    pinned = version and "box_version" not in nil and not any(x is version for q in results for x in q["remove"])
                     effect = ("Vagrant then stops, because that catalog is for a box with another name." if (item["value"] or "").endswith(".json") else
+                              f"Vagrant then stops, because a direct .box file has no version, and line {version['line']} asks for one." if pinned else
                               "Vagrant then stores that other box under the name of this one, without an error.")
                     r["why"].append(f"Without box_url = nil, this machine also uses the box_url from {place}" + (f" (for {top['box']})" if top else "") + ". " + effect)
                     if top and scope.name:
@@ -295,6 +395,9 @@ def explain(result: dict, path: str, about: dict) -> str:
             body.append("Another choice: " + "; ".join(f"{r['box']} from {r['by']}" for r in result["others"]) + ".")
         if result["match"] == "another build":
             body.append("Not the same build: user, packages, disk size and guest additions can differ.")
+        if first["kind"] == "catalog":
+            var = result["scope"].get("box")["var"]
+            body.append(f"These boxes switch off the /vagrant folder. If you need it, add: {var}.vm.{FOLDER}")
     else:
         body.append(result["text"])
         if result["lines"]:
@@ -325,6 +428,10 @@ def reason(result: dict) -> str:
     kind = result.get("first", {}).get("kind", "file")
     if kind == "file":
         return "\n    A direct .box file has no version. With box_version, Vagrant stops: “You specified a box version constraint with a direct box file path”."
+    if kind == "server":
+        return "\n    This server has only its newest version. Remove the line, unless it names that version."
+    if result.get("own"):
+        return "\n    The catalog has only a few versions. Remove the line, unless it names one of them."
     return "\n    The new source has other version numbers, so the old one would not be found."
 
 
@@ -341,9 +448,12 @@ def mentions(strings, results, table) -> list[tuple[int, str]]:
 
 def check(text: str, data: dict, provider: str = "virtualbox"):
     table = {r["box"].lower(): r for r in data["boxes"]}
-    scopes, strings = read(text)
+    scopes, strings, doubt = read(text)
     results = [r for r in (judge(s, table, provider, scopes) for s in scopes) if r]
     inherited(results, scopes, table)
+    for r in results if doubt else []:
+        r["state"] = "unclear" if r["state"] == "ok" else r["state"]
+        r["text"] = (r["text"] + " We could not match each block in this file with its end, and one variable name is used for several blocks. So check by hand which machine this line belongs to.").strip()
     return results, mentions(strings, results, table)
 
 
@@ -354,7 +464,8 @@ def by_hand(row: dict, provider: str) -> list[str]:
     if not rep:
         return out + ["No replacement found." if not row["replacements"] else f"We know no box for the provider {provider}."]
     out.append("In the block of the machine that uses it (its variable can have another name than node):")
-    return out + ["    " + x for x in lines(rep, "node", provider) + (["node.vm.box_url = nil"] if rep["kind"] == "server" else [])]
+    out += ["    " + x for x in lines(rep, "node", provider) + (["node.vm.box_url = nil"] if rep["kind"] == "server" else [])]
+    return out + ([f"These boxes switch off the /vagrant folder. If you need it, add: node.vm.{FOLDER}"] if rep["kind"] == "catalog" else [])
 
 
 def main(argv=None) -> int:
@@ -377,7 +488,7 @@ def main(argv=None) -> int:
         if status == 0 and (also or any(r["state"] != "ok" for r in results)):
             status = 1
         if args.json:
-            dump.append({"file": path, "boxes": [{k: v for k, v in r.items() if k not in ("row", "first", "others", "scope", "below")} for r in results], "also": also})
+            dump.append({"file": path, "boxes": [{k: v for k, v in r.items() if k not in ("row", "first", "others", "scope", "below", "own")} for r in results], "also": also})
             continue
         for r in results:
             print(explain(r, path, data["about"]) + "\n")

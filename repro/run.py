@@ -33,6 +33,8 @@ import standin  # noqa: E402
 from check_vagrantfile import lines  # noqa: E402
 
 ENOUGH = 3_000_000      # bytes that we wait for before we stop a download
+RATE = "4M"             # the speed limit of such a download, for each second, so that it cannot run far past ENOUGH
+MOST = 20_000           # and no file of such a case can grow past this many KiB (ulimit -f), whatever goes wrong
 
 
 def now() -> str:
@@ -81,6 +83,14 @@ def flat(text: str) -> str:
     return re.sub(r"\s+", " ", text)
 
 
+def folder(path: Path):
+    """What Vagrant would do with the /vagrant folder: "shared" or "off"."""
+    if not path.exists():
+        return None
+    found = json.loads(path.read_text()).get("/vagrant")
+    return "off" if found is None or found.get("disabled") else "shared"
+
+
 def run(case: dict) -> dict:
     work = Path(tempfile.mkdtemp(prefix="case-")).resolve()
     home = work / "home"
@@ -94,6 +104,10 @@ def run(case: dict) -> dict:
     else:
         command = case["command"]
     want = case["expect"]["end"]
+    if want != "added":
+        env["LAB_RATE"] = RATE
+        command = ["bash", "-c", f'ulimit -f {MOST}; exec "$@"', "limited", *command]
+    env["LAB_FOLDERS"] = str(work / "folders.json")
     started, log = now(), work / "out.txt"
     size, half, stopped, limit = 0, {}, False, time.monotonic() + (120 if want == "downloading" else 1500)
     with log.open("wb") as sink:
@@ -119,6 +133,12 @@ def run(case: dict) -> dict:
     for ovf in sorted((home / "boxes").glob("*/*/**/box.ovf")):      # which system is really in the box that was added
         found = re.search(r'<VirtualSystem ovf:id="([^"]+)"', ovf.read_text(errors="replace"))
         system = found[1] if found else None
+    folders = [folder(work / "folders.json")]
+    if "again" in case and proc.returncode == 0:      # the same box, now with these lines too. It is already there, so nothing is downloaded
+        (work / "folders.json").unlink()
+        (work / "Vagrantfile").write_text(vagrantfile(case["config"] + case["again"]))
+        subprocess.run(command, cwd=work, env=env, stdout=subprocess.DEVNULL, stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, timeout=300)
+        folders.append(folder(work / "folders.json"))
     has_box = bool(listed) and "no installed boxes" not in listed.lower()
     if stopped:
         end = "downloading"
@@ -137,8 +157,13 @@ def run(case: dict) -> dict:
         out["box_list"] = listed
     if system:
         out["system_in_box"] = system
+    if want == "added" and "config" in case:
+        out["folder"] = folders[0]
+    if "again" in case:
+        out.update(again=case["again"], folder_again=folders[-1] if len(folders) > 1 else None)
     out["wrong"] = [] if end == want else [f"ended: {end}, expected: {want}"]
     out["wrong"] += [f"missing text: {t}" for t in case["expect"].get("contains", []) if flat(t) not in flat(text)]
+    out["wrong"] += [f"{k}: {out.get(k)}, expected: {case['expect'][k]}" for k in ("folder", "folder_again") if k in case["expect"] and out.get(k) != case["expect"][k]]
     return out
 
 
@@ -156,7 +181,7 @@ def replacement_cases(data: dict, checks: dict) -> list:
 
 
 def show(r: dict) -> None:
-    print("WRONG" if r["wrong"] else "ok   ", r["id"], "|", r["end"], *[f"{k}={r[k]}" for k in ("received", "archive", "provider") if k in r], *r["wrong"], flush=True)
+    print("WRONG" if r["wrong"] else "ok   ", r["id"], "|", r["end"], *[f"{k}={r[k]}" for k in ("received", "archive", "provider", "folder", "folder_again") if k in r], *r["wrong"], flush=True)
     if "machine" in r:      # what the machine got, so that the log of the run shows it too
         for line in r["output"].split("\n"):
             if re.search(r"URL: |Adding box|Downloading: |Successfully added|different from|name: |version constraint|returned error|Failed to connect", line):

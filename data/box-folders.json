@@ -1,0 +1,1146 @@
+{
+ "read": "2026-12-23T16:54:23Z",
+ "files": [
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-hyperv-10.3-20261207.0.x86_64.box",
+   "box": "almalinux/10",
+   "for": "hyperv amd64",
+   "folder": "unread",
+   "bytes_read": 3000000
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-libvirt-10.3-20261207.0.x86_64.box",
+   "box": "almalinux/10",
+   "for": "libvirt amd64",
+   "folder": "rsync",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-parallels-10.3-20261207.0.aarch64.box",
+   "box": "almalinux/10",
+   "for": "parallels arm64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-virtualbox-10.3-20261207.0.aarch64.box",
+   "box": "almalinux/10",
+   "for": "virtualbox arm64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-virtualbox-10.3-20261207.0.x86_64.box",
+   "box": "almalinux/10",
+   "for": "virtualbox amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-vmware-10.3-20261207.0.aarch64.box",
+   "box": "almalinux/10",
+   "for": "vmware_desktop arm64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/10/10.3/vagrant/20261207122839/AlmaLinux-10-Vagrant-vmware-10.3-20261207.0.x86_64.box",
+   "box": "almalinux/10",
+   "for": "vmware_desktop amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/8/8.10/vagrant/20261123122834/AlmaLinux-8-Vagrant-8.10-20261123.x86_64.hyperv.box",
+   "box": "almalinux/8",
+   "for": "hyperv amd64",
+   "folder": "unread",
+   "bytes_read": 3000000
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/8/8.10/vagrant/20261123122834/AlmaLinux-8-Vagrant-8.10-20261123.x86_64.libvirt.box",
+   "box": "almalinux/8",
+   "for": "libvirt amd64",
+   "folder": "rsync",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/8/8.10/vagrant/20261123122834/AlmaLinux-8-Vagrant-8.10-20261123.x86_64.virtualbox.box",
+   "box": "almalinux/8",
+   "for": "virtualbox amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/8/8.10/vagrant/20261123122834/AlmaLinux-8-Vagrant-8.10-20261123.x86_64.vmware.box",
+   "box": "almalinux/8",
+   "for": "vmware_desktop amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-hyperv-9.9-20261130.x86_64.box",
+   "box": "almalinux/9",
+   "for": "hyperv amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-libvirt-9.9-20261130.x86_64.box",
+   "box": "almalinux/9",
+   "for": "libvirt amd64",
+   "folder": "rsync",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-parallels-9.9-20261130.aarch64.box",
+   "box": "almalinux/9",
+   "for": "parallels arm64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-virtualbox-9.9-20261130.aarch64.box",
+   "box": "almalinux/9",
+   "for": "virtualbox arm64",
+   "folder": "unread",
+   "bytes_read": 3000000
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-virtualbox-9.9-20261130.x86_64.box",
+   "box": "almalinux/9",
+   "for": "virtualbox amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-vmware-9.9-20261130.aarch64.box",
+   "box": "almalinux/9",
+   "for": "vmware_desktop arm64",
+   "folder": "unread",
+   "bytes_read": 3000000
+  },
+  {
+   "url": "https://almalinux-cloud.s3.amazonaws.com/images/9/9.9/vagrant/20261130122906/AlmaLinux-9-Vagrant-vmware-9.9-20261130.x86_64.box",
+   "box": "almalinux/9",
+   "for": "vmware_desktop amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud-images.ubuntu.com/bionic/current/bionic-server-cloudimg-amd64-vagrant.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud-images.ubuntu.com/focal/current/focal-server-cloudimg-amd64-vagrant.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud-images.ubuntu.com/jammy/current/jammy-server-cloudimg-amd64-vagrant.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-amd64-vagrant-disk1.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud-images.ubuntu.com/vagrant/precise/current/precise-server-cloudimg-i386-vagrant-disk1.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-amd64-vagrant-disk1.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud-images.ubuntu.com/vagrant/trusty/current/trusty-server-cloudimg-i386-vagrant-disk1.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud-images.ubuntu.com/xenial/current/xenial-server-cloudimg-amd64-vagrant.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.HyperV.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.LibVirt.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "rsync",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.VMwarFusion.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "rsync",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud.centos.org/centos/6/vagrant/x86_64/images/CentOS-6.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "rsync",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.HyperV.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.LibVirt.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "rsync",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VMwareFusion.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "rsync",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud.centos.org/centos/7/vagrant/x86_64/images/CentOS-7-x86_64-Vagrant-2004_01.VirtualBox.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "rsync",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-libvirt.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "unread",
+   "bytes_read": 3000000
+  },
+  {
+   "url": "https://cloud.centos.org/centos/8-stream/x86_64/images/CentOS-Stream-Vagrant-8-latest.x86_64.vagrant-virtualbox.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "unread",
+   "bytes_read": 3000000
+  },
+  {
+   "url": "https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-libvirt.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "unread",
+   "bytes_read": 3000000
+  },
+  {
+   "url": "https://cloud.centos.org/centos/8/x86_64/images/CentOS-8-Vagrant-8.4.2105-20210603.0.x86_64.vagrant-virtualbox.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "unread",
+   "bytes_read": 3000000
+  },
+  {
+   "url": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-Libvirt-9-latest.x86_64.vagrant-libvirt.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://cloud.centos.org/centos/9-stream/x86_64/images/CentOS-Stream-Vagrant-VirtualBox-9-latest.x86_64.vagrant-virtualbox.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "unread",
+   "bytes_read": 3000000
+  },
+  {
+   "url": "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Libvirt.latest.x86_64.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-VMware.latest.x86_64.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://dl.rockylinux.org/pub/rocky/8/images/x86_64/Rocky-8-Vagrant-Vbox.latest.x86_64.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Libvirt.latest.x86_64.vagrant.libvirt.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "rsync",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9-Vagrant-Vbox.latest.x86_64.vagrant.virtualbox.box",
+   "box": "direct file",
+   "for": "",
+   "folder": "rsync",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-10-10.3.20261207.0/almalinux-10-10.3.20261207.0-amd64-libvirt.box",
+   "box": "cloud-image/almalinux-10",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-10-10.3.20261207.0/almalinux-10-10.3.20261207.0-amd64-qemu.box",
+   "box": "cloud-image/almalinux-10",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-10-10.3.20261207.0/almalinux-10-10.3.20261207.0-amd64-virtualbox.box",
+   "box": "cloud-image/almalinux-10",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-10-10.3.20261207.0/almalinux-10-10.3.20261207.0-arm64-libvirt.box",
+   "box": "cloud-image/almalinux-10",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-10-10.3.20261207.0/almalinux-10-10.3.20261207.0-arm64-qemu.box",
+   "box": "cloud-image/almalinux-10",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-10-10.3.20261207.0/almalinux-10-10.3.20261207.0-arm64-virtualbox.box",
+   "box": "cloud-image/almalinux-10",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-amd64-libvirt.box",
+   "box": "cloud-image/almalinux-8",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-amd64-qemu.box",
+   "box": "cloud-image/almalinux-8",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-amd64-virtualbox.box",
+   "box": "cloud-image/almalinux-8",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-arm64-libvirt.box",
+   "box": "cloud-image/almalinux-8",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-arm64-qemu.box",
+   "box": "cloud-image/almalinux-8",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-8-8.10.20261123/almalinux-8-8.10.20261123-arm64-virtualbox.box",
+   "box": "cloud-image/almalinux-8",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-amd64-libvirt.box",
+   "box": "cloud-image/almalinux-9",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-amd64-qemu.box",
+   "box": "cloud-image/almalinux-9",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-amd64-virtualbox.box",
+   "box": "cloud-image/almalinux-9",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-arm64-libvirt.box",
+   "box": "cloud-image/almalinux-9",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-arm64-qemu.box",
+   "box": "cloud-image/almalinux-9",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/almalinux-9-9.9.20261130/almalinux-9-9.9.20261130-arm64-virtualbox.box",
+   "box": "cloud-image/almalinux-9",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/arch-linux-20261215.640028.0/arch-linux-20261215.640028.0-amd64-libvirt.box",
+   "box": "cloud-image/arch-linux",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/arch-linux-20261215.640028.0/arch-linux-20261215.640028.0-amd64-qemu.box",
+   "box": "cloud-image/arch-linux",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/arch-linux-20261215.640028.0/arch-linux-20261215.640028.0-amd64-virtualbox.box",
+   "box": "cloud-image/arch-linux",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-7-2211.0.0/centos-7-2211.0.0-amd64-libvirt.box",
+   "box": "cloud-image/centos-7",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-7-2211.0.0/centos-7-2211.0.0-amd64-qemu.box",
+   "box": "cloud-image/centos-7",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-7-2211.0.0/centos-7-2211.0.0-amd64-virtualbox.box",
+   "box": "cloud-image/centos-7",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-8.4.2105/centos-8-8.4.2105-amd64-libvirt.box",
+   "box": "cloud-image/centos-8",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-8.4.2105/centos-8-8.4.2105-amd64-qemu.box",
+   "box": "cloud-image/centos-8",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-8.4.2105/centos-8-8.4.2105-amd64-virtualbox.box",
+   "box": "cloud-image/centos-8",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-stream-20240603.0.0/centos-8-stream-20240603.0.0-amd64-libvirt.box",
+   "box": "cloud-image/centos-8-stream",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-stream-20240603.0.0/centos-8-stream-20240603.0.0-amd64-qemu.box",
+   "box": "cloud-image/centos-8-stream",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-8-stream-20240603.0.0/centos-8-stream-20240603.0.0-amd64-virtualbox.box",
+   "box": "cloud-image/centos-8-stream",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-amd64-libvirt.box",
+   "box": "cloud-image/centos-9-stream",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-amd64-qemu.box",
+   "box": "cloud-image/centos-9-stream",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-amd64-virtualbox.box",
+   "box": "cloud-image/centos-9-stream",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-arm64-libvirt.box",
+   "box": "cloud-image/centos-9-stream",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-arm64-qemu.box",
+   "box": "cloud-image/centos-9-stream",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/centos-9-stream-20261215.0.0/centos-9-stream-20261215.0.0-arm64-virtualbox.box",
+   "box": "cloud-image/centos-9-stream",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-10-20240703.1797.0/debian-10-20240703.1797.0-amd64-libvirt.box",
+   "box": "cloud-image/debian-10",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-10-20240703.1797.0/debian-10-20240703.1797.0-amd64-qemu.box",
+   "box": "cloud-image/debian-10",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-10-20240703.1797.0/debian-10-20240703.1797.0-amd64-virtualbox.box",
+   "box": "cloud-image/debian-10",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-10-20240703.1797.0/debian-10-20240703.1797.0-arm64-libvirt.box",
+   "box": "cloud-image/debian-10",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-10-20240703.1797.0/debian-10-20240703.1797.0-arm64-qemu.box",
+   "box": "cloud-image/debian-10",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-10-20240703.1797.0/debian-10-20240703.1797.0-arm64-virtualbox.box",
+   "box": "cloud-image/debian-10",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-11-20260618.2513.0/debian-11-20260618.2513.0-amd64-libvirt.box",
+   "box": "cloud-image/debian-11",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-11-20260618.2513.0/debian-11-20260618.2513.0-amd64-qemu.box",
+   "box": "cloud-image/debian-11",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-11-20260618.2513.0/debian-11-20260618.2513.0-amd64-virtualbox.box",
+   "box": "cloud-image/debian-11",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-11-20260618.2513.0/debian-11-20260618.2513.0-arm64-libvirt.box",
+   "box": "cloud-image/debian-11",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-11-20260618.2513.0/debian-11-20260618.2513.0-arm64-qemu.box",
+   "box": "cloud-image/debian-11",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-11-20260618.2513.0/debian-11-20260618.2513.0-arm64-virtualbox.box",
+   "box": "cloud-image/debian-11",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-amd64-libvirt.box",
+   "box": "cloud-image/debian-12",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-amd64-qemu.box",
+   "box": "cloud-image/debian-12",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-amd64-virtualbox.box",
+   "box": "cloud-image/debian-12",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-arm64-libvirt.box",
+   "box": "cloud-image/debian-12",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-arm64-qemu.box",
+   "box": "cloud-image/debian-12",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-12-20261217.2695.0/debian-12-20261217.2695.0-arm64-virtualbox.box",
+   "box": "cloud-image/debian-12",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-amd64-libvirt.box",
+   "box": "cloud-image/debian-13",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-amd64-qemu.box",
+   "box": "cloud-image/debian-13",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-amd64-virtualbox.box",
+   "box": "cloud-image/debian-13",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-arm64-libvirt.box",
+   "box": "cloud-image/debian-13",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-arm64-qemu.box",
+   "box": "cloud-image/debian-13",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/debian-13-20261217.2695.0/debian-13-20261217.2695.0-arm64-virtualbox.box",
+   "box": "cloud-image/debian-13",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-amd64-libvirt.box",
+   "box": "cloud-image/rocky-8",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-amd64-qemu.box",
+   "box": "cloud-image/rocky-8",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-amd64-virtualbox.box",
+   "box": "cloud-image/rocky-8",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-arm64-libvirt.box",
+   "box": "cloud-image/rocky-8",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-arm64-qemu.box",
+   "box": "cloud-image/rocky-8",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-8-8.10.20240528.0/rocky-8-8.10.20240528.0-arm64-virtualbox.box",
+   "box": "cloud-image/rocky-8",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-amd64-libvirt.box",
+   "box": "cloud-image/rocky-9",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-amd64-qemu.box",
+   "box": "cloud-image/rocky-9",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-amd64-virtualbox.box",
+   "box": "cloud-image/rocky-9",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-arm64-libvirt.box",
+   "box": "cloud-image/rocky-9",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-arm64-qemu.box",
+   "box": "cloud-image/rocky-9",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/rocky-9-9.9.20261112.0/rocky-9-9.9.20261112.0-arm64-virtualbox.box",
+   "box": "cloud-image/rocky-9",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-14.04-20191107.0.1/ubuntu-14.04-20191107.0.1-amd64-libvirt.box",
+   "box": "cloud-image/ubuntu-14.04",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-14.04-20191107.0.1/ubuntu-14.04-20191107.0.1-amd64-qemu.box",
+   "box": "cloud-image/ubuntu-14.04",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-14.04-20191107.0.1/ubuntu-14.04-20191107.0.1-amd64-virtualbox.box",
+   "box": "cloud-image/ubuntu-14.04",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-14.04-20191107.0.1/ubuntu-14.04-20191107.0.1-arm64-libvirt.box",
+   "box": "cloud-image/ubuntu-14.04",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-14.04-20191107.0.1/ubuntu-14.04-20191107.0.1-arm64-qemu.box",
+   "box": "cloud-image/ubuntu-14.04",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-14.04-20191107.0.1/ubuntu-14.04-20191107.0.1-arm64-virtualbox.box",
+   "box": "cloud-image/ubuntu-14.04",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-16.04-20211001.0.0/ubuntu-16.04-20211001.0.0-amd64-libvirt.box",
+   "box": "cloud-image/ubuntu-16.04",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-16.04-20211001.0.0/ubuntu-16.04-20211001.0.0-amd64-qemu.box",
+   "box": "cloud-image/ubuntu-16.04",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-16.04-20211001.0.0/ubuntu-16.04-20211001.0.0-amd64-virtualbox.box",
+   "box": "cloud-image/ubuntu-16.04",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-16.04-20211001.0.0/ubuntu-16.04-20211001.0.0-arm64-libvirt.box",
+   "box": "cloud-image/ubuntu-16.04",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-16.04-20211001.0.0/ubuntu-16.04-20211001.0.0-arm64-qemu.box",
+   "box": "cloud-image/ubuntu-16.04",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-16.04-20211001.0.0/ubuntu-16.04-20211001.0.0-arm64-virtualbox.box",
+   "box": "cloud-image/ubuntu-16.04",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-18.04-20230607.0.0/ubuntu-18.04-20230607.0.0-amd64-libvirt.box",
+   "box": "cloud-image/ubuntu-18.04",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-18.04-20230607.0.0/ubuntu-18.04-20230607.0.0-amd64-qemu.box",
+   "box": "cloud-image/ubuntu-18.04",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-18.04-20230607.0.0/ubuntu-18.04-20230607.0.0-amd64-virtualbox.box",
+   "box": "cloud-image/ubuntu-18.04",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-18.04-20230607.0.0/ubuntu-18.04-20230607.0.0-arm64-libvirt.box",
+   "box": "cloud-image/ubuntu-18.04",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-18.04-20230607.0.0/ubuntu-18.04-20230607.0.0-arm64-qemu.box",
+   "box": "cloud-image/ubuntu-18.04",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-18.04-20230607.0.0/ubuntu-18.04-20230607.0.0-arm64-virtualbox.box",
+   "box": "cloud-image/ubuntu-18.04",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-20.04-20250624.0.0/ubuntu-20.04-20250624.0.0-amd64-libvirt.box",
+   "box": "cloud-image/ubuntu-20.04",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-20.04-20250624.0.0/ubuntu-20.04-20250624.0.0-amd64-qemu.box",
+   "box": "cloud-image/ubuntu-20.04",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-20.04-20250624.0.0/ubuntu-20.04-20250624.0.0-amd64-virtualbox.box",
+   "box": "cloud-image/ubuntu-20.04",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-20.04-20250624.0.0/ubuntu-20.04-20250624.0.0-arm64-libvirt.box",
+   "box": "cloud-image/ubuntu-20.04",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-20.04-20250624.0.0/ubuntu-20.04-20250624.0.0-arm64-qemu.box",
+   "box": "cloud-image/ubuntu-20.04",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-20.04-20250624.0.0/ubuntu-20.04-20250624.0.0-arm64-virtualbox.box",
+   "box": "cloud-image/ubuntu-20.04",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-22.04-20261216.0.0/ubuntu-22.04-20261216.0.0-amd64-libvirt.box",
+   "box": "cloud-image/ubuntu-22.04",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-22.04-20261216.0.0/ubuntu-22.04-20261216.0.0-amd64-qemu.box",
+   "box": "cloud-image/ubuntu-22.04",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-22.04-20261216.0.0/ubuntu-22.04-20261216.0.0-amd64-virtualbox.box",
+   "box": "cloud-image/ubuntu-22.04",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-22.04-20261216.0.0/ubuntu-22.04-20261216.0.0-arm64-libvirt.box",
+   "box": "cloud-image/ubuntu-22.04",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-22.04-20261216.0.0/ubuntu-22.04-20261216.0.0-arm64-qemu.box",
+   "box": "cloud-image/ubuntu-22.04",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-22.04-20261216.0.0/ubuntu-22.04-20261216.0.0-arm64-virtualbox.box",
+   "box": "cloud-image/ubuntu-22.04",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-24.04-20261215.0.0/ubuntu-24.04-20261215.0.0-amd64-libvirt.box",
+   "box": "cloud-image/ubuntu-24.04",
+   "for": "libvirt amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-24.04-20261215.0.0/ubuntu-24.04-20261215.0.0-amd64-qemu.box",
+   "box": "cloud-image/ubuntu-24.04",
+   "for": "qemu amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-24.04-20261215.0.0/ubuntu-24.04-20261215.0.0-amd64-virtualbox.box",
+   "box": "cloud-image/ubuntu-24.04",
+   "for": "virtualbox amd64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-24.04-20261215.0.0/ubuntu-24.04-20261215.0.0-arm64-libvirt.box",
+   "box": "cloud-image/ubuntu-24.04",
+   "for": "libvirt arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-24.04-20261215.0.0/ubuntu-24.04-20261215.0.0-arm64-qemu.box",
+   "box": "cloud-image/ubuntu-24.04",
+   "for": "qemu arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://github.com/alchemy-solutions/vagrant-cloud-images/releases/download/ubuntu-24.04-20261215.0.0/ubuntu-24.04-20261215.0.0-arm64-virtualbox.box",
+   "box": "cloud-image/ubuntu-24.04",
+   "for": "virtualbox arm64",
+   "folder": "off",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://images.packer.gusztavvargadr.me/ubuntu-server-2404-lts/2611.0.0/hyperv/amd64/vagrant.box",
+   "box": "gusztavvargadr/ubuntu-server-2404-lts",
+   "for": "hyperv amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://images.packer.gusztavvargadr.me/ubuntu-server-2404-lts/2611.0.0/libvirt/amd64/vagrant.box",
+   "box": "gusztavvargadr/ubuntu-server-2404-lts",
+   "for": "libvirt amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://images.packer.gusztavvargadr.me/ubuntu-server-2404-lts/2611.0.0/virtualbox/amd64/vagrant.box",
+   "box": "gusztavvargadr/ubuntu-server-2404-lts",
+   "for": "virtualbox amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://images.packer.gusztavvargadr.me/ubuntu-server-2404-lts/2611.0.0/virtualbox/arm64/vagrant.box",
+   "box": "gusztavvargadr/ubuntu-server-2404-lts",
+   "for": "virtualbox arm64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://images.packer.gusztavvargadr.me/ubuntu-server-2404-lts/2611.0.0/vmware_desktop/amd64/vagrant.box",
+   "box": "gusztavvargadr/ubuntu-server-2404-lts",
+   "for": "vmware_desktop amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://images.packer.gusztavvargadr.me/ubuntu-server-2404-lts/2611.0.0/vmware_desktop/arm64/vagrant.box",
+   "box": "gusztavvargadr/ubuntu-server-2404-lts",
+   "for": "vmware_desktop arm64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://images.packer.gusztavvargadr.me/windows-10-22h2-enterprise/2511.0.0/hyperv/amd64/vagrant.box",
+   "box": "gusztavvargadr/windows-10",
+   "for": "hyperv amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://images.packer.gusztavvargadr.me/windows-10-22h2-enterprise/2511.0.0/libvirt/amd64/vagrant.box",
+   "box": "gusztavvargadr/windows-10",
+   "for": "libvirt amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://images.packer.gusztavvargadr.me/windows-10-22h2-enterprise/2511.0.0/virtualbox/amd64/vagrant.box",
+   "box": "gusztavvargadr/windows-10",
+   "for": "virtualbox amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  },
+  {
+   "url": "https://images.packer.gusztavvargadr.me/windows-10-22h2-enterprise/2511.0.0/vmware_desktop/amd64/vagrant.box",
+   "box": "gusztavvargadr/windows-10",
+   "for": "vmware_desktop amd64",
+   "folder": "default",
+   "bytes_read": 65536
+  }
+ ]
+}
