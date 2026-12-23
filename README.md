@@ -1,5 +1,7 @@
 # Vagrant boxes after 31 December 2026: tested replacement lines
 
+> **Draft, not yet published (23 December 2026).** An independent check of this repository found mistakes that are being fixed, including one in the Vagrantfile script's advice for files with several machines. Do not rely on the script or the table yet.
+
 HashiCorp says that it will switch off its Vagrant box registry on 31 December 2026 ([its page](https://developer.hashicorp.com/hcp/docs/vagrant/hcp-vagrant-eol)). Web searches can still show 7 June 2027: HashiCorp [moved the date forward](https://github.com/hashicorp/web-unified-docs/commit/abea142ed5930b84b26ca8c82fd14b62f5ed82c5) on 31 August 2026. A Vagrantfile that only names a box, such as `ubuntu/jammy64`, asks that registry.
 
 This repository has replacement lines for 50 of 56 common boxes, a script that reads your Vagrantfile, and the runs behind both.
