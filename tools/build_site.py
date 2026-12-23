@@ -174,7 +174,7 @@ def folder_line(d, row, rep) -> str:
     if rep["kind"] == "catalog":
         return f'<li>This box switches off the <code>/vagrant</code> folder. If you need it, add {code(SHARE)}: <a href="../#limits">more</a>.</li>'
     if rep["kind"] == "file" and row["match"] == "another build" and d["folder"][rep["files"]["virtualbox"]] == "rsync":
-        return "<li>This box fills the <code>/vagrant</code> folder with rsync: a copy in one direction, made when the machine starts.</li>"
+        return "<li>This box fills the <code>/vagrant</code> folder with rsync, which your computer needs too: a copy in one direction, made when the machine starts.</li>"
     return ""
 
 
@@ -204,7 +204,7 @@ def limits(d) -> str:
 <li><strong>Not booted, and mostly not downloaded in full.</strong> {esc(d["results"]["vagrant"])} accepted each line and the download started. Three boxes were downloaded and added in full; the others we stopped. No box was booted: we used a Linux runner without a virtual machine. We do not know whether these boxes boot on your computer or whether your provisioning works in them.</li>
 <li><strong>Old boxes are old systems.</strong> Ubuntu 14.04, CentOS 7 and Debian 10, for example, no longer get standard security updates. Use them only for machines that are not reachable from the internet.</li>
 <li><strong>Not the same build.</strong> Files under <code>current/</code> or with <code>latest</code> in the name change over time, so they may not be the build of a version that you pinned. “Another build” means another publisher: user, packages, disk size, guest additions and shared folders can differ.</li>
-<li><strong>The <code>cloud-image/…</code> boxes come from a third-party project</strong>, {link("https://github.com/alchemy-solutions/vagrant-cloud-images", "alchemy-solutions/vagrant-cloud-images")}, not from the publishers of the systems. We read only the small Vagrantfile inside them: it switches off the <code>/vagrant</code> folder that Vagrant shares by default. If you need that folder, add {code(SHARE)}. With that line, Vagrant had the folder on again in {link(d["results"]["run"], "our run")} of <code>cloud-image/debian-12</code>, but we did not test it in a running machine. With VirtualBox, sharing needs guest additions in the box; <code>type: "rsync"</code> at the end of the line copies the files in one direction without them, if the box has rsync. We did not examine the rest of these boxes.</li>
+<li><strong>The <code>cloud-image/…</code> boxes come from a third-party project</strong>, {link("https://github.com/alchemy-solutions/vagrant-cloud-images", "alchemy-solutions/vagrant-cloud-images")}, not from the publishers of the systems. We read only the small Vagrantfile inside them: it switches off the <code>/vagrant</code> folder that Vagrant shares by default. If you need that folder, add {code(SHARE)}. With that line, Vagrant had the folder on again in {link(d["results"]["run"], "our run")} of <code>cloud-image/debian-12</code>, but we did not test it in a running machine. With VirtualBox, sharing needs guest additions in the box; <code>type: "rsync"</code> at the end of the line copies the files in one direction without them, if your computer and the box have rsync. We did not examine the rest of these boxes.</li>
 <li><strong>We do not know what happens on the day.</strong> We found nothing from HashiCorp about how the old addresses will answer. A job is set to ask the registry every three hours until 14 January 2027, but GitHub can start it late or skip it. {link(REPO + "/tree/main/data/dayof", "The answers")} have the time of each run.</li>
 </ul></section>"""
 
@@ -486,7 +486,8 @@ def check_page(d) -> str:
 <ul>
 <li>A Vagrantfile is a Ruby program, and the script does not run it. If the name of a box is computed, for example from a list or an environment variable, the script says so and shows the known box names that it sees in the file.</li>
 <li>It knows the {len(d["rows"])} boxes of <a href="../#table">our table</a>. It also knows the boxes that we use as replacements. For another box in <code>config.vm.box</code> it says that it does not know it. A name in a list that is not in our table is not shown.</li>
-<li>It matches each block with its <code>end</code> by counting words such as <code>do</code>, <code>if</code> and <code>end</code>. If that does not come out even, it goes by the indentation. If one variable name is then used for several blocks, it says that you should check by hand.</li>
+<li>It matches each block with its <code>end</code> by counting words such as <code>do</code>, <code>if</code> and <code>end</code>. If that does not come out even, or if a string runs over several lines, it goes by the indentation. If one variable name is then used for several blocks, it says that you should check by hand.</li>
+<li>It does not follow conditions. A setting behind an <code>if</code> counts as set, whether or not the condition holds, and if a setting stands there several times, the last one counts. If two blocks begin on one line, it does not see the inner one.</li>
 <li>It does not look at boxes inside other tools' files, such as <code>kitchen.yml</code> or a Packer template.</li>
 </ul>"""
     return page(d, CHECK, "check", title, desc, body)

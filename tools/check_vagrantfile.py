@@ -98,6 +98,7 @@ class Scope:
 
 TOKEN = re.compile(r"(?<![\w.:@$?!])(do|end|if|unless|while|until|for|case|begin|def|class|module)(?![\w?!]|\s*=>|:(?!:))|[{}]")
 HEREDOC = re.compile(r"""<<[-~](["'`]?)(\w+)\1|<<(["'`]?)([A-Z]\w*)\3""")
+OVER = re.compile(r"[\"']|%[qQwWi]?[(\[{<|][^)\]}>|]*$")      # what is left of a line, without its strings, if a string goes on in the next line
 STARTS = re.compile(r"(?:^|[;=(\[,{|&]|\b(?:then|else|do|return|and|or|not))\s*$")      # what can stand before an "if" that opens a block
 
 
@@ -140,6 +141,7 @@ def read(text: str, by_indentation: bool = False) -> tuple[list[Scope], list[tup
     """
     top = Scope("", None, "config")
     scopes, names, strings = [top], {}, []
+    head = ""      # the start of a config.vm.define or provider call whose block opens on a later line
     opened, even, reused = [], True, False      # opened: (what ends it, indentation, the variables with what they meant before)
 
     def close(word: str, indent: int) -> bool:
@@ -162,6 +164,7 @@ def read(text: str, by_indentation: bool = False) -> tuple[list[Scope], list[tup
         if not ruby:
             continue
         plain, indent = blank(line), len(line.expandtabs(2)) - len(line.expandtabs(2).lstrip())
+        even = even and not OVER.search(PATTERN.sub("", line))      # a string over several lines can hide or show an end
         block, loop, ends = BLOCK.search(plain), False, []
         start = block.start() if block else len(line)
         before = []      # what the variables of this block meant before it
@@ -185,7 +188,7 @@ def read(text: str, by_indentation: bool = False) -> tuple[list[Scope], list[tup
         if block:
             args = [a.strip() for a in block[1].split(",") if a.strip()]
             before += [(a, names.get(a)) for a in args]
-            owner = OWNER.search(line[:block.start()])
+            owner = OWNER.search(head + line[:block.start()])
             if owner:
                 parent = names.get(owner[1], top)
                 label = PATTERN.search(owner[3]) or re.match(r":?(\w+)", owner[3])
@@ -201,6 +204,8 @@ def read(text: str, by_indentation: bool = False) -> tuple[list[Scope], list[tup
                     names[a] = top
             around = {name for b in opened if b[2] is not before for name, _ in b[2]}
             reused = reused or any(meant and names[a] is not meant and (meant is top or a in around) for a, meant in before)
+        if line.strip():
+            head = head + line.rstrip().rstrip("\\") + " " if not block and re.search(r"[,(\\]\s*$", line) and OWNER.search(head + line) else ""
         rest = line[block.end():] if block else line
         for part in re.split(r";(?=\s*\w+\.vm\.)", rest):
             m = ASSIGN.search(part)

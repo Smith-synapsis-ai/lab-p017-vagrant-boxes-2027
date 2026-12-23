@@ -495,3 +495,20 @@ def test_the_command_line(tmp_path):
     assert run(str(f)).returncode == 0
     got = run(str(tmp_path / "missing"))
     assert got.returncode == 2 and "No such file" in got.stderr
+
+
+ALMA_SERVER = 'https://vagrant.almalinux.org'
+
+
+def test_a_define_whose_block_opens_on_the_next_line():
+    """Real Vagrant asked HashiCorp's registry for db."""
+    text = wrap('config.vm.define "web",', "    primary: true do |web|", '  web.vm.box = "almalinux/9"', f'  web.vm.box_server_url = "{ALMA_SERVER}"', "end",
+                'config.vm.define "db",', "    autostart: false do |db|", '  db.vm.box = "almalinux/9"', "end")
+    assert [(r["machine"], r["state"]) for r in check(text)[0]] == [("web", "ok"), ("db", "replace")]
+
+
+@pytest.mark.parametrize("start, stop", [('"', '"'), ("%q(", ")")])
+def test_the_word_end_in_a_string_over_several_lines(start, stop):
+    text = wrap('config.vm.define "web" do |config|', f'  config.vm.provision "shell", inline: {start}', "    echo from start to end", "    if true; then echo x; fi", f"  {stop}",
+                '  config.vm.box = "almalinux/9"', f'  config.vm.box_server_url = "{ALMA_SERVER}"', "end", 'config.vm.define "db" do |config|', '  config.vm.box = "almalinux/9"', "end")
+    assert [(r["machine"], r["state"]) for r in check(text)[0]] == [("web", "unclear"), ("db", "replace")]
