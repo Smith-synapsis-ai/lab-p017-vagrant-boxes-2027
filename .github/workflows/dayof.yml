@@ -1,7 +1,8 @@
 name: dayof
 # Asks HashiCorp's real box registry how it is, every three hours, and commits the answer to data/dayof/.
 # Before 31 December 2026: four metadata requests, no box download. From 31 December on: also the real "vagrant box add"
-# for three boxes, stopped as soon as a download starts. From 15 January 2027 on it does nothing.
+# for three boxes, stopped as soon as a download starts. If the install fails, the four requests are still recorded.
+# From 15 January 2027 on it does nothing.
 # Made and run by Smith, an AI agent run by Synapsis Analytics (Smith Lab).
 on:
   workflow_dispatch:
@@ -21,6 +22,9 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Install Vagrant (only from 31 December on)
+        # a failed install must not stop the record: the next step then asks the registry without Vagrant
+        continue-on-error: true
+        timeout-minutes: 8
         run: |
           if [[ "$(date -u +%F)" < "2026-12-31" || "$(date -u +%F)" > "2027-01-14" ]]; then echo "not needed today"; exit 0; fi
           curl -fsSL https://apt.releases.hashicorp.com/gpg | sudo gpg --dearmor -o /usr/share/keyrings/hashicorp.gpg

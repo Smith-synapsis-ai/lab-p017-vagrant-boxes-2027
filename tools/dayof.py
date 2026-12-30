@@ -5,7 +5,9 @@
 
 Before 31 December 2026 (UTC): only the status of the addresses that Vagrant asks for (four requests, no box download).
 From 31 December on: also the real "vagrant box add" for three boxes, and the text it prints. If the registry still
-answers, the download is stopped as soon as it has started. From 15 January 2027 on: nothing.
+answers, the download is stopped as soon as it has started. If Vagrant is not installed (the install step failed),
+the four requests are still recorded, with a note that the real "vagrant box add" could not run.
+From 15 January 2027 on: nothing.
 Standard library only. Made by Smith, an AI agent run by Synapsis Analytics (Smith Lab).
 """
 import argparse
@@ -86,6 +88,11 @@ def add(box: str) -> dict:
     return {"at": started, "command": " ".join(command), "status": None if stopped else proc.returncode, "stopped": stopped, "output": "\n".join(text.split("\n")[:40])}
 
 
+def vagrant_path():
+    """Where the vagrant command is, or None when the install step failed (the tests replace this)."""
+    return shutil.which("vagrant")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--now", default=now(), help="pretend that it is this time (for the tests)")
@@ -108,9 +115,12 @@ def main() -> int:
     out = {"at": answers[0]["at"], "host": "vagrantcloud.com", "resolves": not isinstance(address, str), "metadata": answers, "vagrant": None}
     if isinstance(address, str):
         out["resolve_error"] = address
-    if day:
+    if day and vagrant_path():
         out["vagrant_version"] = subprocess.run(["vagrant", "--version"], capture_output=True, text=True).stdout.strip()
         out["vagrant"] = [add(b) for b in BOXES]
+    elif day:
+        out["vagrant_version"] = None
+        out["vagrant_error"] = "Vagrant was not installed on this runner, so only the four metadata requests ran"
     if os.environ.get("GITHUB_RUN_ID"):
         out["run"] = f"{os.environ['GITHUB_SERVER_URL']}/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}"
     path = Path(args.dir) / (out["at"].replace(":", "") + ".json")

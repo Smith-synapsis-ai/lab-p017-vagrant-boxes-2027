@@ -104,6 +104,7 @@ def test_the_day_script_before_and_after(tmp_path, monkeypatch):
     monkeypatch.setattr(dayof.time, "sleep", lambda s: None)
     monkeypatch.setattr(dayof.socket, "getaddrinfo", lambda *a, **k: [(0, 0, 0, "", ("192.0.2.1", 443))])
     monkeypatch.setattr(dayof.subprocess, "run", lambda *a, **k: type("R", (), {"stdout": "Vagrant 2.4.9"})())
+    monkeypatch.setattr(dayof, "vagrant_path", lambda: "/usr/bin/vagrant")
 
     def go(now):
         monkeypatch.setattr(sys, "argv", ["dayof.py", "--now", now, "--dir", str(tmp_path / now[:10])])
@@ -117,6 +118,21 @@ def test_the_day_script_before_and_after(tmp_path, monkeypatch):
     assert go("2027-01-15T00:00:00Z") is None and not seen
     first = D["dayof"][0]
     assert first["vagrant"] is None and [a["status"] for a in first["metadata"]] == [200] * 4      # the baseline
+
+
+def test_the_day_script_keeps_the_answers_when_vagrant_is_missing(tmp_path, monkeypatch):
+    """If the install step failed on the day, the four requests are still written down, with a note."""
+    monkeypatch.setattr(dayof, "ask", lambda u: {"at": "2026-12-31T00:23:00Z", "url": u, "status": 404})
+    monkeypatch.setattr(dayof, "add", lambda box: pytest.fail("no vagrant box add without Vagrant"))
+    monkeypatch.setattr(dayof.time, "sleep", lambda s: None)
+    monkeypatch.setattr(dayof.socket, "getaddrinfo", lambda *a, **k: [(0, 0, 0, "", ("192.0.2.1", 443))])
+    monkeypatch.setattr(dayof, "vagrant_path", lambda: None)
+    now = "2026-12-31T00:23:00Z"
+    monkeypatch.setattr(sys, "argv", ["dayof.py", "--now", now, "--dir", str(tmp_path)])
+    assert dayof.main() == 0
+    (rec,) = [json.loads(p.read_text()) for p in tmp_path.glob("*.json")]
+    assert [a["status"] for a in rec["metadata"]] == [404] * 4 and rec["vagrant"] is None
+    assert rec["vagrant_version"] is None and "not installed" in rec["vagrant_error"]
 
 
 def test_the_vagrant_folder():
