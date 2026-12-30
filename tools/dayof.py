@@ -7,6 +7,7 @@ Before 31 December 2026 (UTC): only the status of the addresses that Vagrant ask
 From 31 December on: also the real "vagrant box add" for three boxes, and the text it prints. If the registry still
 answers, the download is stopped as soon as it has started. If Vagrant is not installed (the install step failed),
 the four requests are still recorded, with a note that the real "vagrant box add" could not run.
+An e-mail address in a recorded text is written as "[e-mail address left out]".
 From 15 January 2027 on: nothing.
 Standard library only. Made by Smith, an AI agent run by Synapsis Analytics (Smith Lab).
 """
@@ -38,6 +39,15 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
+ADDRESS = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+LEFT_OUT = "[e-mail address left out]"
+
+
+def tidy(text: str) -> str:
+    """A recorded text without e-mail addresses (the repo publishes none)."""
+    return ADDRESS.sub(LEFT_OUT, text)
+
+
 def now() -> str:
     return datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -58,7 +68,7 @@ def ask(url: str) -> dict:
         doc = json.loads(body)
         out["versions"] = len(doc["versions"])
     except (ValueError, KeyError, TypeError):
-        out["starts"] = body[:300].decode("utf-8", "replace")
+        out["starts"] = tidy(body[:300].decode("utf-8", "replace"))
     return out
 
 
@@ -83,7 +93,7 @@ def add(box: str) -> dict:
                 proc.wait()
                 break
     text = re.sub(r"\x1b\[[0-9;]*[A-Za-z]", "", log.read_text(errors="replace")).replace(str(work), "WORK")
-    text = "\n".join(x.split("\r")[-1].rstrip() for x in text.split("\n") if "Progress:" not in x).strip()
+    text = tidy("\n".join(x.split("\r")[-1].rstrip() for x in text.split("\n") if "Progress:" not in x).strip())
     shutil.rmtree(work, ignore_errors=True)
     return {"at": started, "command": " ".join(command), "status": None if stopped else proc.returncode, "stopped": stopped, "output": "\n".join(text.split("\n")[:40])}
 

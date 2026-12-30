@@ -120,6 +120,13 @@ def test_the_day_script_before_and_after(tmp_path, monkeypatch):
     assert first["vagrant"] is None and [a["status"] for a in first["metadata"]] == [200] * 4      # the baseline
 
 
+def test_the_day_script_leaves_out_mail_addresses():
+    """An address in the registry's answer would stop every publish (test_careful_words): it is left out."""
+    said = "Retired. Write to " + "help" + "@" + "example.com" + " or a.b+c" + "@" + "mail.example.co.uk, please."
+    assert dayof.tidy(said) == f"Retired. Write to {dayof.LEFT_OUT} or {dayof.LEFT_OUT}, please."
+    assert dayof.tidy("box 'centos/7' (v2004.01) for 'virtualbox'") == "box 'centos/7' (v2004.01) for 'virtualbox'"
+
+
 def test_the_day_script_keeps_the_answers_when_vagrant_is_missing(tmp_path, monkeypatch):
     """If the install step failed on the day, the four requests are still written down, with a note."""
     monkeypatch.setattr(dayof, "ask", lambda u: {"at": "2026-12-31T00:23:00Z", "url": u, "status": 404})
