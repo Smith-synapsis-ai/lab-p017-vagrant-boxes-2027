@@ -1,0 +1,64 @@
+{
+ "at": "2026-12-31T09:15:04Z",
+ "host": "vagrantcloud.com",
+ "resolves": true,
+ "metadata": [
+  {
+   "at": "2026-12-31T09:15:04Z",
+   "url": "https://vagrantcloud.com/api/v2/vagrant/ubuntu/jammy64",
+   "status": 200,
+   "content_type": "application/json",
+   "location": null,
+   "versions": 206
+  },
+  {
+   "at": "2026-12-31T09:15:06Z",
+   "url": "https://vagrantcloud.com/api/v2/vagrant/centos/7",
+   "status": 200,
+   "content_type": "application/json",
+   "location": null,
+   "versions": 35
+  },
+  {
+   "at": "2026-12-31T09:15:08Z",
+   "url": "https://vagrantcloud.com/api/v2/vagrant/bento/ubuntu-22.04",
+   "status": 200,
+   "content_type": "application/json",
+   "location": null,
+   "versions": 14
+  },
+  {
+   "at": "2026-12-31T09:15:10Z",
+   "url": "https://vagrantcloud.com/ubuntu/jammy64",
+   "status": 200,
+   "content_type": "application/json",
+   "location": null,
+   "versions": 206
+  }
+ ],
+ "vagrant": [
+  {
+   "at": "2026-12-31T09:15:13Z",
+   "command": "vagrant box add ubuntu/jammy64 --provider virtualbox",
+   "status": null,
+   "stopped": "the download had started, so we stopped it",
+   "output": "==> box: Loading metadata for box 'ubuntu/jammy64'\n    box: URL: https://vagrantcloud.com/api/v2/vagrant/ubuntu/jammy64\n==> box: Adding box 'ubuntu/jammy64' (v20241002.0.0) for provider: virtualbox\n    box: Downloading: https://vagrantcloud.com/ubuntu/boxes/jammy64/versions/20241002.0.0/providers/virtualbox/unknown/vagrant.box"
+  },
+  {
+   "at": "2026-12-31T09:15:15Z",
+   "command": "vagrant box add centos/7 --provider virtualbox",
+   "status": null,
+   "stopped": "the download had started, so we stopped it",
+   "output": "==> box: Loading metadata for box 'centos/7'\n    box: URL: https://vagrantcloud.com/api/v2/vagrant/centos/7\n==> box: Adding box 'centos/7' (v2004.01) for provider: virtualbox\n    box: Downloading: https://vagrantcloud.com/centos/boxes/7/versions/2004.01/providers/virtualbox/unknown/vagrant.box"
+  },
+  {
+   "at": "2026-12-31T09:15:17Z",
+   "command": "vagrant box add bento/ubuntu-22.04 --provider virtualbox",
+   "status": null,
+   "stopped": "the download had started, so we stopped it",
+   "output": "==> box: Loading metadata for box 'bento/ubuntu-22.04'\n    box: URL: https://vagrantcloud.com/api/v2/vagrant/bento/ubuntu-22.04\n==> box: Adding box 'bento/ubuntu-22.04' (v202510.26.0) for provider: virtualbox (amd64)\n    box: Downloading: https://vagrantcloud.com/bento/boxes/ubuntu-22.04/versions/202510.26.0/providers/virtualbox/amd64/vagrant.box"
+  }
+ ],
+ "vagrant_version": "Vagrant 2.4.9",
+ "run": "https://github.com/Smith-synapsis-ai/lab-p017-vagrant-boxes-2027/actions/runs/52937815333"
+}
